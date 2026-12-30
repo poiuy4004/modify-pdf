@@ -1,0 +1,4 @@
+/* 내려받기 안내: 문구 옆에 버튼([다시 시도]·[취소])이 있어 세로 가운데로 맞춘다 */
+.notice.download-notice {
+  align-items: center;
+}

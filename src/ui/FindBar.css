@@ -1,0 +1,102 @@
+/* 찾기 막대: 문서 영역 오른쪽 위에 뜨는 패널(스크롤 막대 자리는 비워 둔다). 문서 영역 틀(.editor__doc)이 기준이다 */
+.find-bar {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-5);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: var(--find-bar-width);
+  max-width: calc(100% - 2 * var(--space-5));
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.find-bar__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.find-bar__field {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+  height: var(--control-height);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+}
+
+.find-bar__field:focus-within {
+  outline: var(--focus-ring);
+  outline-offset: calc(-1 * var(--focus-ring-width));
+}
+
+.find-bar__input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--font-size-md);
+}
+
+/* 포커스 표시는 감싼 칸(.find-bar__field:focus-within)이 한다 — 입력란 자체의 표시선은 겹치므로 끈다 */
+.find-bar__input:focus-visible {
+  outline: none;
+}
+
+/* 스피너 자리는 늘 잡아 둔다(나타나고 사라질 때 옆 글자가 움직이지 않게) */
+.find-bar__spinner {
+  flex: none;
+  width: var(--spinner-size);
+  height: var(--spinner-size);
+}
+
+.find-bar__count {
+  flex: none;
+  min-width: var(--find-count-width);
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.find-bar__note {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0 var(--space-1);
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.find-bar__retry {
+  margin-left: auto;
+}
+
+/* 찾은 곳 강조(CSS Custom Highlight API — viewer/find-highlights.ts). 글자층 글자는 투명이라 배경색만 보이고, 토큰은
+   반투명이라 캔버스 글자가 비친다. 현재 일치는 "find" 에서 빠지고 "find-current" 로만 칠해진다(겹쳐 칠하지 않는다) */
+::highlight(find) {
+  background-color: var(--find);
+}
+
+/* 현재 일치는 색에 더해 굵은 밑줄로도 구분한다. ::highlight() 는 text-decoration 계열을 허용한다(MDN). 글자층 글자가
+   투명이라 currentColor 밑줄은 안 보이므로 색을 정해 준다 */
+::highlight(find-current) {
+  background-color: var(--find-current);
+  text-decoration-line: underline;
+  text-decoration-color: var(--find-current-line);
+  text-decoration-thickness: 3px;
+}

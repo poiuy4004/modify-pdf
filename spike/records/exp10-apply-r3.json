@@ -1,0 +1,3138 @@
+{
+ "note": "1A-2 Task 1 수정 3차: commit 5a126df 의 상수로 exp10 apply 를 돌린 결과(spike/out/exp10 에서 옮김, 값은 그대로). 칸마다 limits·spanLimits·positionSuspect 포함.",
+ "constantsCommit": "5a126df",
+ "results": {
+  "at": "2026-12-03T11:18:24.942Z",
+  "checks": [
+   {
+    "name": "위치 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 en-times",
+    "status": "PASS",
+    "detail": "줄 글자 27개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (1:계) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0047pt (4:은) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0062pt (4:은) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 en-times",
+    "status": "PASS",
+    "detail": "줄 글자 28개 원점 차 최대 0.0521pt (27:.) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (3:지) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 [renderer-warning]"
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 [renderer-warning]"
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 [rendered-shift] 위치의심"
+   },
+   {
+    "name": "판정 pdfjs@150 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs@150 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "VISIBLE hiInkRatio 1.1016 (기준 1/1.07445~1.07445 밖); hiStrokeRatio 1.0939 (기준 1/1.05333~1.05333 밖); hiResidual 0.0483 (기준 0.0441613 밖); dsResidual 0.0483 (기준 0.0425775 밖) 구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "판정 pdfjs-ff1@150 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE  구간 한계 []"
+   },
+   {
+    "name": "기대 칸: pdfjs exp5 ko-chrome-pretendard = VISIBLE",
+    "status": "PASS",
+    "detail": "pdfjs@150 VISIBLE hiInkRatio 1.1016 (기준 1/1.07445~1.07445 밖); hiStrokeRatio 1.0939 (기준 1/1.05333~1.05333 밖); hiResidual 0.0483 (기준 0.0441613 밖); dsResidual 0.0483 (기준 0.0425775 밖)"
+   }
+  ]
+ },
+ "cells": [
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 488,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp4-ko-nanumgothic.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 490,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp4-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 473,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp4-ko-pretendard.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 299,
+    "y0": 42,
+    "x1": 483,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 120,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "mert",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp4-en-times.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 489,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp4-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated",
+    "renderer-warning"
+   ],
+   "spanLimits": [
+    "renderer-warning"
+   ],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 474,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp4-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 488,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp5-ko-nanumgothic.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 490,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp5-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 0.9989104380039224
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 473,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 76,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 0.999261525477371
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp5-ko-pretendard.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0.019427328153794946,
+    "dsStrokeRatio": 1.0010007866019242,
+    "dsResidual": 0.01934962348026475,
+    "natInkRatio": 0.9999163755296216
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 639,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 159,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0.019427328153794946,
+    "dsStrokeRatio": 1.0010007866019242,
+    "dsResidual": 0.01934962348026475,
+    "natInkRatio": 0.9999163755296216
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp5-en-times.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 489,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp5-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated",
+    "renderer-warning"
+   ],
+   "spanLimits": [
+    "renderer-warning"
+   ],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 0.9844266958885635,
+    "hiStrokeRatio": 0.9895608679763682,
+    "hiResidual": 0.010801892575762403,
+    "dsStrokeRatio": 0.9889206217702055,
+    "dsResidual": 0.01046689778411082,
+    "natInkRatio": 0.9845488825531132
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 474,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 76,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 0.9894368416299412,
+    "hiStrokeRatio": 0.9928437812890205,
+    "hiResidual": 0.00730832387324836,
+    "dsStrokeRatio": 0.9924078824971442,
+    "dsResidual": 0.0070816737361478884,
+    "natInkRatio": 0.9897883721165828
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/poppler-exp5-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 272,
+    "y0": 37,
+    "x1": 445,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 69,
+     "y0": 10,
+     "x1": 111,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp4-ko-nanumgothic.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 271,
+    "y0": 37,
+    "x1": 447,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 112,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp4-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 269,
+    "y0": 38,
+    "x1": 431,
+    "y1": 174,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 108,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp4-ko-pretendard.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 266,
+    "y0": 38,
+    "x1": 442,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 67,
+     "y0": 10,
+     "x1": 110,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "mert",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp4-en-times.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 272,
+    "y0": 37,
+    "x1": 445,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 111,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp4-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 270,
+    "y0": 37,
+    "x1": 432,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 108,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp4-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 269,
+    "y0": 37,
+    "x1": 440,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 110,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp5-ko-nanumgothic.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 270,
+    "y0": 37,
+    "x1": 441,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 110,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp5-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 269,
+    "y0": 38,
+    "x1": 427,
+    "y1": 174,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 107,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp5-ko-pretendard.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 267,
+    "y0": 38,
+    "x1": 584,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 67,
+     "y0": 10,
+     "x1": 146,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp5-en-times.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 268,
+    "y0": 37,
+    "x1": 438,
+    "y1": 173,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 68,
+     "y0": 10,
+     "x1": 109,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp5-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "size5",
+    "gothic",
+    "serif",
+    "oneglyph",
+    "latin1-uncalibrated",
+    "rendered-shift"
+   ],
+   "spanLimits": [
+    "rendered-shift"
+   ],
+   "positionSuspect": true,
+   "metrics": {
+    "hiInkRatio": 0.9996870496960412,
+    "hiStrokeRatio": 0.998575626996792,
+    "hiResidual": 0.018442431490530604,
+    "dsStrokeRatio": 0.9984347636794477,
+    "dsResidual": 0.01779190686636332,
+    "natInkRatio": 0.9974392523364486
+   },
+   "window": {
+    "x0": 268,
+    "y0": 37,
+    "x1": 426,
+    "y1": 173,
+    "shift": [
+     -1,
+     1
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0.186,
+    "nat": {
+     "x0": 67,
+     "y0": 10,
+     "x1": 106,
+     "y1": 43,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 0.9997883614596742,
+    "hiStrokeRatio": 0.9990534119403522,
+    "hiResidual": 0.06121423877881116,
+    "dsStrokeRatio": 1.0005336519263046,
+    "dsResidual": 0.06066218282450465,
+    "natInkRatio": 0.9982674237729693
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/mac-exp5-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 488,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp4-ko-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 490,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp4-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 473,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp4-ko-pretendard.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 299,
+    "y0": 42,
+    "x1": 484,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 120,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "mert",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp4-en-times.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 489,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp4-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 474,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp4-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 488,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp5-ko-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 490,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp5-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 473,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 76,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1.000040889269453,
+    "hiStrokeRatio": 0.999865511387124,
+    "hiResidual": 0.0035230195867622495,
+    "dsStrokeRatio": 0.9999764067732397,
+    "dsResidual": 0.0035230195867622495,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp5-ko-pretendard.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1.000327407486296,
+    "hiStrokeRatio": 1.0006424295567822,
+    "hiResidual": 0.012832958053630689,
+    "dsStrokeRatio": 0.9989293474011053,
+    "dsResidual": 0.012815562435903078,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 639,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 159,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "hiInkRatio": 1.000327407486296,
+    "hiStrokeRatio": 1.0006424295567822,
+    "hiResidual": 0.012832958053630689,
+    "dsStrokeRatio": 0.9989293474011053,
+    "dsResidual": 0.012815562435903078,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp5-en-times.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 489,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp5-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@150",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "VISIBLE",
+   "reasons": [
+    "hiInkRatio 1.1016 (기준 1/1.07445~1.07445 밖)",
+    "hiStrokeRatio 1.0939 (기준 1/1.05333~1.05333 밖)",
+    "hiResidual 0.0483 (기준 0.0441613 밖)",
+    "dsResidual 0.0483 (기준 0.0425775 밖)"
+   ],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1.1015865881877294,
+    "hiStrokeRatio": 1.0939144491065405,
+    "hiResidual": 0.048338045531272106,
+    "dsStrokeRatio": 1.0864587540383834,
+    "dsResidual": 0.048338045531272106,
+    "natInkRatio": 1.2037096670316223
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 474,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 76,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1.068583705829625,
+    "hiStrokeRatio": 1.0636489968477243,
+    "hiResidual": 0.03315490963036412,
+    "dsStrokeRatio": 1.0588418286881993,
+    "dsResidual": 0.03315490963036412,
+    "natInkRatio": 1.1375725811713024
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-exp5-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 488,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp4-ko-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 490,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp4-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 473,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp4-ko-pretendard.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 484,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 120,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "mert",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp4-en-times.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 489,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp4-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 474,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "약계",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp4-ko-chrome-pretendard.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 488,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp5-ko-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 0.9999395892066049,
+    "hiStrokeRatio": 0.9999096829799539,
+    "hiResidual": 0.0010714355518781514,
+    "dsStrokeRatio": 0.9992810345048476,
+    "dsResidual": 0.0010382678399349912,
+    "natInkRatio": 1.0001345248390507
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 490,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 0.9998885570738607,
+    "hiStrokeRatio": 0.9998903925055644,
+    "hiResidual": 0.0016176884024604282,
+    "dsStrokeRatio": 0.999493338204828,
+    "dsResidual": 0.0015674105966341522,
+    "natInkRatio": 1.000242934650579
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp5-ko-nanummyeongjo.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 0.9999204917873834,
+    "hiStrokeRatio": 0.9998366212459795,
+    "hiResidual": 0.0012188511770107409,
+    "dsStrokeRatio": 0.9999437272682682,
+    "dsResidual": 0.0011946099045960484,
+    "natInkRatio": 0.9999529876357482
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 473,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 76,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 0.9999273674291996,
+    "hiStrokeRatio": 0.9999343215841269,
+    "hiResidual": 0.0015544589020501124,
+    "dsStrokeRatio": 0.9999471025480754,
+    "dsResidual": 0.0015380996208245797,
+    "natInkRatio": 0.9999480551861702
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp5-ko-pretendard.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 0.9999407882133714,
+    "hiStrokeRatio": 1.000812763126136,
+    "hiResidual": 0.015173179285246134,
+    "dsStrokeRatio": 0.9992987703520135,
+    "dsResidual": 0.015013534938020259,
+    "natInkRatio": 1.0005970478281236
+   },
+   "window": {
+    "x0": 300,
+    "y0": 42,
+    "x1": 639,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 159,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "hiInkRatio": 0.9999407882133714,
+    "hiStrokeRatio": 1.000812763126136,
+    "hiResidual": 0.015173179285246134,
+    "dsStrokeRatio": 0.9992987703520135,
+    "dsResidual": 0.015013534938020259,
+    "natInkRatio": 1.0005970478281236
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp5-en-times.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 489,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 75,
+     "y0": 11,
+     "x1": 122,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1,
+    "hiStrokeRatio": 1,
+    "hiResidual": 0,
+    "dsStrokeRatio": 1,
+    "dsResidual": 0,
+    "natInkRatio": 1
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp5-ko-chrome-nanumgothic.png"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@150",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic",
+    "oneglyph",
+    "latin1-uncalibrated"
+   ],
+   "spanLimits": [],
+   "positionSuspect": false,
+   "metrics": {
+    "hiInkRatio": 1.0126353967746178,
+    "hiStrokeRatio": 1.0106654455876958,
+    "hiResidual": 0.006319967234855873,
+    "dsStrokeRatio": 1.0108194420823533,
+    "dsResidual": 0.00631216601006358,
+    "natInkRatio": 1.024892123397952
+   },
+   "window": {
+    "x0": 301,
+    "y0": 42,
+    "x1": 474,
+    "y1": 189,
+    "shift": [
+     0,
+     0
+    ],
+    "valleyInk": 0,
+    "renderedShiftPt": 0,
+    "nat": {
+     "x0": 76,
+     "y0": 11,
+     "x1": 118,
+     "y1": 47,
+     "shift": [
+      0,
+      0
+     ]
+    }
+   },
+   "wordText": "해지은",
+   "wordMetrics": {
+    "hiInkRatio": 1.0085304797699235,
+    "hiStrokeRatio": 1.0072317835641849,
+    "hiResidual": 0.004275491820095537,
+    "dsStrokeRatio": 1.007334694327334,
+    "dsResidual": 0.004270214249572352,
+    "natInkRatio": 1.0168105604245048
+   },
+   "wordStatus": "OK",
+   "sheet": "spike/out/exp10/sheets/pdfjs-ff1-exp5-ko-chrome-pretendard.png"
+  }
+ ]
+}

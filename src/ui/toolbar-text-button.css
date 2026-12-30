@@ -1,0 +1,30 @@
+/* 글자가 있는 도구 모음 버튼([다른 파일 열기]·[내려받기]): 그림 칸 + 이름. Toolbar.css 보다 먼저 읽히므로 선택자를 한 단계 높인다 */
+.toolbar__btn.toolbar__btn--text {
+  gap: var(--space-1);
+  font-size: var(--font-size-md);
+  white-space: nowrap; /* 좁은 창에서 이름이 여러 줄로 꺾이지 않게 */
+}
+
+/* 좁은 창(200% 확대한 데스크톱 포함): 이름을 화면에서만 숨기고 그림만 보인다. 보조기기 이름은 글자 그대로 남는다.
+   폭 기준은 Editor.css 의 좁은 창 규칙과 같다 */
+@media (max-width: 860px) {
+  .toolbar__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* 그림 칸: 그림과 스피너가 같은 칸을 번갈아 차지해 버튼 폭이 변하지 않는다 */
+.toolbar__slot {
+  --spinner-size: var(--icon-size);
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--icon-size);
+  height: var(--icon-size);
+}
+

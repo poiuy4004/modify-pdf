@@ -1,0 +1,60 @@
+/* 끌어 옮기기의 놓일 자리 줄(과제 11). 위치는 useThumbDrag 가 transform 으로 준다(목록 내용 좌표, 스크롤 영역 기준) */
+.drop-line {
+  position: absolute;
+  top: 0;
+  left: var(--space-2);
+  right: var(--space-2);
+  display: none;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 2px;
+  background: var(--accent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 줄 양 끝의 둥근 점: 줄이 얇아도 자리가 눈에 띄게 */
+.drop-line::before,
+.drop-line::after {
+  content: "";
+  position: absolute;
+  top: -3px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.drop-line::before {
+  left: -4px;
+}
+
+.drop-line::after {
+  right: -4px;
+}
+
+.drop-line[data-on] {
+  display: block;
+}
+
+/* 포인터 옆의 끄는 장수 */
+.drag-badge {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  padding: 2px var(--space-2);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+  white-space: nowrap;
+  box-shadow: var(--shadow);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.drag-badge[data-on] {
+  display: block;
+}

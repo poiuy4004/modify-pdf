@@ -1,0 +1,209 @@
+/* 왼쪽 쪽 목록. 스크롤은 이 영역 안에서만 한다(position: relative — 항목의 offsetTop 기준) */
+.thumbs-pane {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  /* 썸네일 끌어 옮기기(과제 11)가 글자 선택에 걸리지 않게 — 패널에는 고를 글자가 없다 */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 끄는 동안: 잡은 손 커서(포인터 캡처 중이라 캡처한 패널의 커서가 쓰인다). 패널 자신에만 건다 — 조상 속성에 매인 자손 규칙은
+   켜고 끌 때 3,000개 항목의 스타일을 다시 계산하게 한다(과제 11 검토 Minor 3) */
+.thumbs-pane[data-dragging] {
+  cursor: grabbing;
+}
+
+/* 끄는 쪽은 흐리게: drag-view.ts 가 끄는 항목(li)에만 data-dragged 를 단다(붙어 있는 항목만 — 붙지 않은 자리는 보이지 않는다) */
+.thumbs__item[data-dragged] .thumb {
+  opacity: 0.4;
+}
+
+.thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3) 0;
+  list-style: none;
+}
+
+/* 항목은 목록 폭을 채우고 버튼을 가운데에 둔다.
+   화면 밖 항목은 안을 계산하지 않는다(content-visibility — 3,000쪽에서 편집 한 번의 레이아웃이 모든 항목의 안을 다시 재지 않게,
+   최종 검토 Ruling(100ms)). 높이는 안을 재지 않고 식으로 정한다: 그림 높이(--thumb-h, 항목마다 인라인) + 항목 꼴(.thumb 의 위아래
+   padding, .thumb__frame 의 위아래 테두리 1px, 그림과 번호 사이 gap, .thumb__num 한 줄 — .thumbs__rest 와 같은 식).
+   contain-intrinsic-block-size 로 주지 않는 까닭: Chrome 은 content-visibility: auto 에 기억된 크기(auto)를 함께 써서, 건너뛰는 동안
+   회전으로 그림 높이가 바뀌면 옛 높이가 남는다(브라우저 확인 — 끌기·따라가기의 자리 계산이 어긋난다). height 를 정하면 기억된 크기를
+   쓰지 않는다. 위 규칙을 바꾸면 여기도 고친다. 칠하기 가둠(paint containment)이 버튼의 포커스 고리(outline-offset 2px + 2px)를
+   위아래에서 자르지 않게 가둠 가장자리를 넓힌다(overflow-clip-margin — 설치된 Chrome 에서 화면으로 확인) */
+.thumbs__item {
+  display: flex;
+  flex: none;
+  justify-content: center;
+  height: calc(var(--thumb-h) + 3 * var(--space-1) + 2px + var(--font-size-sm) * 1.2);
+  content-visibility: auto;
+  overflow-clip-margin: var(--space-2);
+}
+
+.thumb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+
+.thumb:hover .thumb__frame {
+  border-color: var(--text-muted);
+}
+
+/* 선택(스펙 4.1): 버튼 바탕색 + 강조색 테두리(바탕 대비 3:1 이상) + 그림 모서리의 체크(색이 아닌 표시).
+   지금 쪽 표시(그림 테두리·번호 강조)와 함께 보여도 구분된다 */
+.thumb[aria-selected="true"] {
+  background: var(--info-bg);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.thumb[aria-selected="true"] .thumb__num {
+  color: var(--info-text);
+}
+
+.thumb__check {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  display: grid;
+  place-items: center;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  border: 1px solid var(--on-accent);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.thumb__check svg {
+  width: var(--space-3);
+  height: var(--space-3);
+}
+
+/* 쪽 그림 자리: 크기는 썸네일 크기(정수 px, 인라인). 층은 자리를 꽉 채우며 겹친다.
+   화면 밖 자리는 안을 그리지 않는다(수천 개 스켈레톤의 반짝임이 돌지 않게). 크기가 인라인으로 정해져 있어
+   건너뛰는 동안에도 자리는 그대로다(어림 높이가 필요 없다) */
+.thumb__frame {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  content-visibility: auto;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-sizing: content-box;
+}
+
+/* 현재 쪽: 굵은 강조 테두리와 강조색 번호 */
+.thumb[aria-current="page"] .thumb__frame {
+  border-color: var(--accent);
+  outline: var(--focus-ring-width) solid var(--accent);
+}
+
+.thumb[aria-current="page"] .thumb__num {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.thumb__layer,
+.thumb__skeleton,
+.thumb__error {
+  position: absolute;
+  inset: 0;
+}
+
+.thumb__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.thumb__skeleton {
+  display: block;
+  width: auto;
+  border: 0;
+  border-radius: 0;
+}
+
+.thumb__error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1);
+  color: var(--danger);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.thumb__num {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+/* 여는 중: 실제 쪽 수·크기를 아직 모른다. A4 비율 자리 몇 개 */
+.thumbs__placeholder {
+  align-self: center;
+  width: var(--thumb-width);
+  aspect-ratio: 210 / 297;
+}
+
+/* 아직 붙이지 않은 항목들의 자리(useStagedMount). 높이 = 썸네일 높이 합 + 개수 × 항목 꼴(.thumb 의 위아래 padding,
+   .thumb__frame 의 위아래 테두리 1px, 그림과 번호 사이 gap, .thumb__num 한 줄) + 항목 사이 gap(.thumbs).
+   위 규칙을 바꾸면 여기도 고친다 — 어긋나면 나머지가 붙을 때 스크롤 막대 길이가 조금 바뀐다 */
+.thumbs__rest {
+  flex: none;
+  height: calc(
+    var(--rest-thumbs) + var(--rest-count) * (3 * var(--space-1) + 2px + var(--font-size-sm) * 1.2) +
+      (var(--rest-count) - 1) * var(--space-2)
+  );
+}
+
+/* 미리보기 기다림·실패(3단계 과제 9): 보이던 그림 위 오른쪽 아래에 작게 덧씌운다(선택 체크는 오른쪽 위) */
+.thumb__preview-wait,
+.thumb__preview-error {
+  position: absolute;
+  right: var(--space-1);
+  bottom: var(--space-1);
+  display: grid;
+  place-items: center;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface) 85%, transparent);
+}
+
+.thumb__preview-wait .spinner {
+  width: 100%;
+  height: 100%;
+}
+
+.thumb__preview-error {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+}
+
+/* 메모 아이콘(과제 16 — ThumbNotes): 그림 위에 겹치고 누르기는 받지 않는다(버튼이 받는다) */
+.thumb__notes,
+.thumb__notes svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}

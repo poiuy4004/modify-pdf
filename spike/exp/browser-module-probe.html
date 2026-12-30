@@ -1,0 +1,55 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>편집 모듈 브라우저 시도 (Task 8 수정 1차)</title>
+<!--
+  새 도구 없이 spike 편집 모듈을 브라우저에서 돌릴 수 있는지 시도한다.
+  - bare import 는 import map 으로 설치본의 브라우저용 파일에 잇는다: @cantoo/pdf-lib → dist/pdf-lib.esm.js,
+    @cantoo/fontkit → 어댑터(먼저 불러 둔 UMD 를 ESM 이름으로).
+  - node:* 는 이름만 내주고 부르면 던지는 어댑터에 잇는다(파일 읽기·Buffer 를 흉내 내지 않음). spike/lib 는 고치지 않는다.
+  - 모듈마다 불러오기 성공/오류, 그리고 d1 쪽 1에서 편집 경로 함수들을 차례로 불러 본 결과를 POST /result 로 보낸다.
+-->
+<script src="/node_modules/@cantoo/fontkit/dist/fontkit.umd.js"></script>
+<script type="importmap">
+{ "imports": {
+  "@cantoo/pdf-lib": "/node_modules/@cantoo/pdf-lib/dist/pdf-lib.esm.js",
+  "@cantoo/fontkit": "/spike/exp/browser-adapters/fontkit.mjs",
+  "node:fs": "/spike/exp/browser-adapters/node-stub.mjs",
+  "node:fs/promises": "/spike/exp/browser-adapters/node-stub.mjs",
+  "node:path": "/spike/exp/browser-adapters/node-stub.mjs",
+  "node:child_process": "/spike/exp/browser-adapters/node-stub.mjs",
+  "node:url": "/spike/exp/browser-adapters/node-stub.mjs",
+  "node:util": "/spike/exp/browser-adapters/node-stub.mjs"
+} }
+</script>
+<script type="module">
+const post = (path, obj) => fetch(path, { method: 'POST', body: JSON.stringify(obj) });
+const attempt = async (label, fn) => { const t = performance.now(); try { const v = await fn(); return { step: label, ok: true, ms: performance.now() - t, value: v }; } catch (e) { return { step: label, ok: false, error: String(e && e.message || e) }; } };
+try {
+  const plan = await (await fetch('/plan')).json();
+  const out = { userAgent: navigator.userAgent, modules: [], steps: [] };
+  const mods = {};
+  for (const m of plan.probeModules) {
+    try { mods[m] = await import('/spike/lib/' + m); out.modules.push({ module: m, ok: true }); } catch (e) { out.modules.push({ module: m, ok: false, error: String(e && e.message || e) }); }
+  }
+  const PL = await import('@cantoo/pdf-lib');
+  const bytes = new Uint8Array(await (await fetch(plan.probeDocUrl)).arrayBuffer());
+  const doc = await PL.PDFDocument.load(bytes);
+  const page = doc.getPage(0);
+  const io = mods['pdf-io.mjs'], cs = mods['content-stream.mjs'], fi = mods['font-info.mjs'], tr = mods['text-run.mjs'], ed = mods['edit.mjs'];
+  let parsed = null, fonts = null, runs = null;
+  out.steps.push(await attempt('pdf-io readPageContent', () => io.readPageContent(page).length));
+  // 내용 스트림을 pdf-lib 만으로 풀어 parseContent 에 넘긴다(readPageContent 가 막혀도 파서 자체를 시험하려고).
+  const contents = page.node.Contents();
+  const raw = contents instanceof PL.PDFArray ? contents.asArray().map((r) => doc.context.lookup(r)) : [contents];
+  const decoded = raw.map((s) => (s instanceof PL.PDFRawStream ? PL.decodePDFRawStream(s).decode() : s.getContents()));
+  const joined = new Uint8Array(decoded.reduce((a, b) => a + b.length + 1, 0)); { let o = 0; for (const d of decoded) { joined.set(d, o); o += d.length + 1; joined[o - 1] = 10; } }
+  out.steps.push(await attempt('content-stream parseContent', () => { parsed = cs.parseContent(joined); return parsed.ops.length; }));
+  out.steps.push(await attempt('font-info pageFonts', () => { fonts = fi.pageFonts(page); return fonts.size; }));
+  out.steps.push(await attempt('text-run extractRuns', () => { runs = tr.extractRuns(parsed.ops, fonts); return runs.length; }));
+  out.steps.push(await attempt('edit findSpan', () => !!ed.findSpan(runs, plan.probeFind)));
+  out.steps.push(await attempt('content-stream serializeContent', () => cs.serializeContent(parsed).length));
+  await post('/result', out);
+} catch (e) {
+  await post('/error', { where: 'probe', message: String((e && e.stack) || e) });
+}
+</script>

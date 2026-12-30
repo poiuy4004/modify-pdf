@@ -1,0 +1,113 @@
+/* 글꼴 고르기 자리(4단계 C 과제 11): 줄 입력 칸 아래 안내 상자(.line-editor__notes) 안, 판정 자리 아래 */
+.line-font {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+  padding-top: var(--space-1);
+  border-top: 1px solid var(--border);
+  white-space: normal;
+}
+
+.line-font__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.line-font__row > .progress {
+  flex: 1;
+  min-width: 200px;
+}
+
+.line-font__text {
+  margin: 0;
+}
+
+.line-font__text--muted,
+.line-font__note {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.line-font__note {
+  font-size: 0.92em;
+}
+
+.line-font__text--error {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--danger);
+}
+
+.line-font__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+/* 단추 안 스피너: 라벨은 자리만 지키고(visibility) 스피너를 위에 얹는다 — 너비가 흔들리지 않는다 */
+.line-font__btn {
+  position: relative;
+  min-height: 0;
+  padding: 2px var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.line-font__btn[aria-disabled="true"] {
+  opacity: var(--disabled-opacity);
+  cursor: not-allowed;
+}
+
+.line-font__btn[data-spin] > .line-font__label {
+  visibility: hidden;
+}
+
+.line-font__spin {
+  --spinner-size: 14px;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.line-font__list {
+  display: flex;
+  flex-direction: column;
+  max-height: 10em;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.line-font__option {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 100%;
+  padding: 2px var(--space-2);
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.line-font__option:hover,
+.line-font__option:focus-visible {
+  background: var(--hover-tint);
+}
+
+.line-font__option:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: calc(-1 * var(--focus-ring-width));
+}
+
+.line-font__sub {
+  color: var(--text-muted);
+}

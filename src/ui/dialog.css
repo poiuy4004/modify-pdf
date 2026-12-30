@@ -1,0 +1,32 @@
+/* 문서 위에 뜨는 대화상자(암호 창·큰 파일 질문)가 함께 쓰는 덮개와 상자 */
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  /* 모달은 앱의 모든 겹침 층(좁은 창에서 겹쳐 뜨는 속성 패널 z-index 2, 메모 창 3, 표시 막대 4, 놓기 틀 10) 위에 —
+     과제 17 수정 1회차 브라우저 확인: 640×400 에서 열린 속성 패널이 서명 창을 덮었다 */
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: var(--space-5);
+  background: var(--backdrop);
+}
+
+.dialog {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: min(var(--dialog-width), 100%);
+  padding: var(--space-5);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+/* 확인 창 안의 항목 목록(내려받기 전 결과 안내) */
+.dialog__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: var(--space-5);
+}

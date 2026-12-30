@@ -1,0 +1,64 @@
+.drop-overlay {
+  position: fixed;
+  inset: var(--space-3);
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  border: 3px dashed var(--accent);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  pointer-events: none; /* 끌어 오는 동안 아래 요소의 drag 이벤트를 가로채지 않는다 */
+}
+
+.drop-overlay__label {
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.drop-overlay--blocked {
+  border-color: var(--warn-text);
+  background: color-mix(in srgb, var(--warn-bg) 70%, transparent);
+}
+
+.drop-overlay--blocked .drop-overlay__label {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+
+/* 썸네일 패널 위의 끼워 넣기 자리(과제 12). 화면 기준 위치는 DropOverlay 가 패널을 재어 준다 */
+.drop-overlay__zone {
+  position: fixed;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: var(--space-5);
+  box-sizing: border-box;
+  border: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.drop-overlay__zone-label {
+  max-width: calc(100% - 2 * var(--space-2));
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-align: center;
+}
+
+.drop-overlay__zone--blocked {
+  border-color: var(--warn-text);
+  background: color-mix(in srgb, var(--warn-bg) 80%, transparent);
+}
+
+.drop-overlay__zone--blocked .drop-overlay__zone-label {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}

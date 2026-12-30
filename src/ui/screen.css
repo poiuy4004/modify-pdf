@@ -1,0 +1,38 @@
+/* 화면 한 장을 차지하는 안내 화면들이 함께 쓰는 배치 */
+.screen {
+  display: grid;
+  min-height: 100%;
+  place-items: center;
+  padding: var(--space-5);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: min(var(--panel-width), 100%);
+  padding: var(--space-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.panel__title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.panel__title:focus {
+  outline: none; /* 포커스는 화면 전환을 알리는 용도라 표시선을 두지 않는다 */
+}
+
+.panel__muted {
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.panel__actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}

@@ -1,0 +1,10 @@
+# 실제 샘플 PDF는 저장소에 올리지 않는다
+samples/
+node_modules/
+dist/
+.DS_Store
+spike/out/
+spike/node_modules/
+public/pdfjs/
+verification-out/
+.playwright-mcp/

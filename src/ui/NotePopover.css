@@ -1,0 +1,48 @@
+/* 메모 창(과제 16): 문서 영역에 fixed 로 뜬다(자리는 useNotePlace 가 인라인으로) */
+.note-popover {
+  position: fixed;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 240px;
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: var(--font-size-md);
+}
+
+.note-popover__input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: calc(5 * 1.4em);
+  max-height: 240px;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  font: inherit;
+  line-height: 1.4;
+  resize: vertical;
+  /* 칸 안의 스크롤·Home·End 가 문서 영역으로 넘어가지 않게(덧붙임 A13 — 텍스트 상자와 같다) */
+  overscroll-behavior: contain;
+}
+
+.note-popover__input:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 1px;
+}
+
+.note-popover__row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* 글이 상한에서 잘렸다는 한 줄(검토 Minor 4) */
+.note-popover__note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}

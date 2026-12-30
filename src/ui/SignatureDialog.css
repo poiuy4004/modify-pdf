@@ -1,0 +1,227 @@
+/* 서명 창(과제 17). 그리기 칸·미리보기 자리는 480×180 CSS px(좁은 창에서는 같은 비율로 줄어든다) */
+/* 위쪽에 붙인다: 탭을 바꾸거나 알림·까닭 줄이 생기고 사라져 창 높이가 바뀌어도 그리기 칸·그림 자리가 움직이지 않게
+   (가운데 맞춤이면 높이 차의 절반만큼 위아래로 밀린다 — 브라우저 확인) */
+.signature-backdrop {
+  align-items: start;
+}
+
+.signature-dialog {
+  width: min(560px, 100%);
+  max-height: calc(100vh - 2 * var(--space-5));
+  overflow-y: auto;
+}
+
+.signature-dialog__notice {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-left: 3px solid var(--accent);
+  background: var(--bg);
+  font-size: var(--font-size-sm);
+}
+
+.signature-dialog__hint {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.signature-dialog__error {
+  margin: 0;
+  color: var(--danger);
+}
+
+.signature-dialog__reason {
+  min-height: 1lh; /* 까닭이 없어도 한 줄 자리를 지킨다 */
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* 탭 목록 */
+.signature-dialog__tabs {
+  display: flex;
+  gap: var(--space-1);
+  border-bottom: 1px solid var(--border);
+}
+
+.signature-dialog__tab {
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--text-muted);
+  font-size: var(--font-size-md);
+  cursor: pointer;
+}
+
+.signature-dialog__tab[aria-selected="true"] {
+  border-bottom-color: var(--accent);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.signature-dialog__tab:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.signature-dialog__panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.signature-dialog__panel[hidden] {
+  display: none;
+}
+
+/* 그리기 칸·미리보기·그림 자리가 함께 쓰는 480×180 자리 */
+.signature-pad__canvas,
+.signature-preview,
+.signature-upload__area {
+  box-sizing: border-box;
+  width: min(480px, 100%);
+  aspect-ratio: 480 / 180;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.signature-pad__canvas {
+  display: block;
+  height: auto;
+  color: #000000;
+  cursor: crosshair;
+  touch-action: none; /* 터치로 그려도 화면이 움직이지 않게 */
+}
+
+.signature-pad,
+.signature-text,
+.signature-upload {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.signature-pad__row,
+.signature-upload__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.signature-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0 var(--space-2);
+}
+
+.signature-preview--note {
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  text-align: center;
+}
+
+.signature-preview--note p {
+  margin: 0;
+}
+
+.signature-preview__text {
+  color: #000000;
+  white-space: pre;
+}
+
+.signature-text__label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--font-size-sm);
+}
+
+.signature-text__input {
+  min-height: var(--control-height);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: var(--font-size-md);
+}
+
+.signature-upload__check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* 지운 바탕(투명)이 보이게 체크무늬 위에 */
+.signature-upload__area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--surface);
+  background-image:
+    linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%),
+    linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%);
+  background-position: 0 0, 8px 8px;
+  background-size: 16px 16px;
+}
+
+.signature-upload__area > .signature-preview {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.signature-upload__area .signature-upload__skeleton {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.signature-upload__image {
+  max-width: 100%;
+  height: auto !important;
+}
+
+/* 최근 서명 */
+.signature-recent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.signature-recent__title {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.signature-recent__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.signature-recent__btn {
+  width: 140px;
+  height: 56px;
+  padding: var(--space-1);
+  color: #000000;
+}
+
+.signature-recent__text {
+  overflow: hidden;
+  max-width: 120px;
+  font-size: 20px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.signature-recent__spin {
+  display: flex;
+}

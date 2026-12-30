@@ -1,0 +1,58 @@
+/* [가리기 적용] 확인 창(5단계 B1 과제 12). 덮개·상자는 dialog.css — 셈·막힘·약속 밖 목록이 들어 넓게, 높이는 화면 안에서 본문만 흐른다 */
+/* 이 창만 위쪽에 붙인다(5단계 B3 과제 15 고침 1 I3): 결과·남을 곳 절이 오거나 [그곳도 가리기 표시]로 다시 계산해도 창의 위 가장자리가
+   움직이지 않고 아래로만 자란다. 다른 확인 창의 가운데 정렬(dialog.css)은 그대로 — 수식 클래스로만 바꾼다. 화면보다 길면 본문이 창 안에서 흐른다 */
+.dialog-backdrop.dialog-backdrop--top {
+  align-items: start;
+}
+
+.redact-apply {
+  width: min(560px, 100%);
+  max-height: calc(100vh - 2 * var(--space-5));
+}
+
+.redact-apply__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.redact-apply__subtitle {
+  margin: 0 0 var(--space-1);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
+
+/* 셈 칸: 계산 중(진행률 바)·오류·빈 결과·정상이 같은 자리. 셈 줄 6줄(GC7 의 고정 줄 수 — 0 인 갈래는 빠지므로 보통 그 안이다) 높이를 미리 잡아
+   결과가 와도 아래 문구가 밀리지 않게 한다(전역 규칙 4절 — 레이아웃 흔들림). 갈래가 더 많으면 그만큼 늘어난다 */
+.redact-apply__counts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: calc(6 * 1.5em + var(--font-size-md) + var(--space-1));
+  line-height: 1.5;
+}
+
+.redact-apply__list {
+  margin: 0;
+  padding-left: var(--space-5);
+  line-height: 1.5;
+}
+
+.redact-apply__line {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.redact-apply__note {
+  color: var(--warn-text);
+}
+
+.redact-apply__error {
+  color: var(--danger);
+}
+
+.redact-apply__muted {
+  color: var(--text-muted);
+}

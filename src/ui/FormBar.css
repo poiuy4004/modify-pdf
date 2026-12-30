@@ -1,0 +1,33 @@
+/* 양식 알림 줄(5단계 C 과제 14). 색·간격은 DiagnosisBanner.css 와 같은 토큰 */
+.form-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  width: min(var(--page-max-width), 100%);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  background: var(--info-bg);
+  color: var(--info-text);
+}
+
+.form-bar__text {
+  margin: 0;
+}
+
+.form-bar__text--warn {
+  color: var(--warn-text);
+}
+
+/* 단추 폭은 라벨이 정한다 — 스피너(.btn__spinner)는 겹쳐 떠 폭이 바뀌지 않는다. 스피너가 라벨을 가리지 않게 왼쪽 여백을 넉넉히 */
+.form-bar__btn {
+  flex: none;
+  padding-left: calc(var(--space-3) + var(--spinner-size) + var(--space-1));
+  white-space: nowrap;
+}
+
+.form-bar__flatten {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}

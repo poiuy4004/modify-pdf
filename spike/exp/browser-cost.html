@@ -1,0 +1,282 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>browser-cost (1A-2 Task 8)</title>
+<!--
+  exp28-browser-cost.mjs 가 띄우는 측정 페이지. 할 일 목록(/plan)을 받아 차례로 재고 결과를 POST /result 로 돌려보낸다.
+  - 엔진 동작은 Web Worker(browser-cost.worker.js) 안에서 돈다. 이 페이지(메인 스레드)는 10ms 타이머로
+    "틱 사이 가장 긴 간격"을 재어 화면이 멈췄는지 본다.
+  - PDF.js(pdfjs-dist 6.5.438 build/pdf.mjs)로 열기·그리기는 이 페이지에서 한다(PDF.js 는 자기 워커를 따로 띄운다).
+    옵션 이름 cMapUrl·standardFontDataUrl·wasmUrl·verbosity, render({ canvas, viewport }), getTextContent, destroy 는
+    설치본 types/src/display/api.d.ts 로 확인했다(pdfjs-render.mjs 와 같은 사용법).
+  - 메모리: performance.memory(Chrome 전용, 거친 값)와, 교차 출처 격리(서버가 COOP/COEP 헤더를 줌)일 때
+    performance.measureUserAgentSpecificMemory()(워커 포함, 다음 GC 뒤에 값이 옴).
+-->
+<script type="module">
+import * as pdfjs from '/node_modules/pdfjs-dist/build/pdf.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc = '/node_modules/pdfjs-dist/build/pdf.worker.mjs';
+const PDFJS_OPTS = { cMapUrl: '/node_modules/pdfjs-dist/cmaps/', standardFontDataUrl: '/node_modules/pdfjs-dist/standard_fonts/', wasmUrl: '/node_modules/pdfjs-dist/wasm/', verbosity: 0 };
+const post = (path, obj) => fetch(path, { method: 'POST', body: JSON.stringify(obj) });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// ---- 메인 스레드 멈춤 재기: 10ms 간격 타이머의 틱 사이 최대 간격 ----
+let lastTick = performance.now(), maxGap = 0;
+setInterval(() => { const t = performance.now(); maxGap = Math.max(maxGap, t - lastTick); lastTick = t; }, 10);
+const resetGap = () => { lastTick = performance.now(); maxGap = 0; };
+const takeGap = () => Math.max(maxGap, performance.now() - lastTick);
+
+// ---- 워커와 주고받기 ----
+const worker = new Worker('/spike/exp/browser-cost.worker.js');
+const waiting = new Map();
+let seq = 0;
+const ready = new Promise((res) => { worker.onmessage = (e) => { if (e.data.ready) return res(); const w = waiting.get(e.data.id); waiting.delete(e.data.id); e.data.ok ? w.res(e.data) : w.rej(new Error(e.data.error)); }; });
+worker.onerror = (e) => post('/error', { where: 'worker', message: e.message });
+const call = (op, args) => new Promise((res, rej) => { const id = ++seq; waiting.set(id, { res, rej }); worker.postMessage({ id, op, args }); });
+const mark = (label, phase) => post('/mark', { label, phase });
+
+async function uasm() {
+  if (!self.crossOriginIsolated || !performance.measureUserAgentSpecificMemory) return null;
+  const t = performance.now();
+  const m = await performance.measureUserAgentSpecificMemory();
+  const byScope = {};
+  for (const b of m.breakdown) { const s = b.attribution.map((a) => a.scope).join('+') || '(없음)'; byScope[s] = (byScope[s] ?? 0) + b.bytes; }
+  return { bytes: m.bytes, byScope, waitedMs: performance.now() - t };
+}
+const pageHeap = () => (performance.memory ? { used: performance.memory.usedJSHeapSize, total: performance.memory.totalJSHeapSize } : null);
+
+async function runGroups(plan, out) {
+  for (const g of plan.groups) {
+    await mark(g.name, 'begin');
+    const reps = [];
+    for (let r = 0; r < plan.reps; r++) {
+      resetGap();
+      const t0 = performance.now();
+      const { result } = await call('run', { group: g });
+      reps.push({ ...result, roundTripMs: performance.now() - t0, mainGapMs: takeGap() });
+    }
+    await mark(g.name, 'end');
+    out.groups.push({ name: g.name, reps });
+  }
+}
+
+async function runTransfers(plan, out, produced) {
+  for (const t of plan.transfers) for (const mode of ['clone', 'transfer']) {
+    const reps = [];
+    let bytes = null;
+    for (let r = 0; r < plan.reps; r++) {
+      await call('prepare', { key: t.key, field: t.field });
+      resetGap();
+      const t0 = performance.now();
+      const msg = await call('send', { mode });
+      reps.push({ ms: performance.now() - t0, bytes: msg.bytes.length, mainGapMs: takeGap() });
+      bytes = msg.bytes;
+    }
+    produced[`${t.key}.${t.field}`] = bytes;
+    out.transfers.push({ key: t.key, field: t.field, mode, reps });
+  }
+}
+
+async function renderOnce(bytes, pageNo, scale, extra = {}) {
+  const data = bytes.slice(); // getDocument 은 받은 배열을 PDF.js 워커로 넘겨(transfer) 비우므로 매번 복사본을 준다
+  resetGap();
+  const t0 = performance.now();
+  const task = pdfjs.getDocument({ ...PDFJS_OPTS, ...extra, data });
+  const doc = await task.promise;
+  const t1 = performance.now();
+  const page = await doc.getPage(pageNo);
+  const t2 = performance.now();
+  const viewport = page.getViewport({ scale });
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.round(viewport.width); canvas.height = Math.round(viewport.height);
+  await page.render({ canvas, viewport }).promise;
+  const t3 = performance.now();
+  const gap = takeGap();
+  await task.destroy();
+  try { canvas.width = canvas.height = 0; } catch { /* 워커 그리기에서는 캔버스가 OffscreenCanvas 로 넘어가 크기를 바꿀 수 없다 */ }
+  return { ms: { open: t1 - t0, getPage: t2 - t1, render: t3 - t2, total: t3 - t0 }, mainGapMs: gap, numPages: doc.numPages };
+}
+
+const fetchBytes = async (url) => new Uint8Array(await (await fetch(url)).arrayBuffer());
+
+async function runRenders(plan, out, produced) {
+  const src = async (rt) => (rt.input ? fetchBytes(plan.inputs.find((i) => i.name === rt.input).url) : produced[rt.from]);
+  // 세션의 첫 열기(PDF.js 워커가 처음 뜨는 비용 포함). 따로 적고 버리지 않는다.
+  const first = plan.renders[0];
+  await mark('pdfjs-cold', 'begin');
+  out.renderCold = { name: first.name, ...(await renderOnce(await src(first), first.pageNo, plan.renderScale)) };
+  await mark('pdfjs-cold', 'end');
+  for (const rt of plan.renders) {
+    const bytes = await src(rt);
+    await mark('render-' + rt.name, 'begin');
+    const reps = [];
+    for (let r = 0; r < plan.reps; r++) reps.push(await renderOnce(bytes, rt.pageNo, plan.renderScale));
+    await mark('render-' + rt.name, 'end');
+    out.renders.push({ name: rt.name, bytes: bytes.length, pageNo: rt.pageNo, reps });
+  }
+}
+
+async function runMemory(plan, out) {
+  for (const m of plan.memory) {
+    await mark('mem-' + m.name, 'begin');
+    const held = m.kind === 'idle' ? null : (await call('hold', m)).result;
+    await sleep(300);
+    const row = { name: m.name, held, uasm: null, uasmError: null, pageHeap: pageHeap(), workerHeap: (await call('heap')).result };
+    try { row.uasm = await uasm(); } catch (e) { row.uasmError = String(e); }
+    await mark('mem-' + m.name, 'end');
+    await call('release');
+    out.memory.push(row);
+  }
+}
+
+async function runText(plan, out) {
+  for (const tc of plan.text) {
+    const task = pdfjs.getDocument({ ...PDFJS_OPTS, data: await fetchBytes(tc.url) });
+    const doc = await task.promise;
+    const page = await doc.getPage(tc.pageNo);
+    const tcont = await page.getTextContent();
+    out.text.push({ name: tc.name, items: tcont.items.map((it) => ({ str: it.str, dir: it.dir, transform: it.transform, width: it.width, height: it.height, fontName: it.fontName, hasEOL: it.hasEOL })) });
+    await task.destroy();
+  }
+}
+
+// 덧붙인 측정(수정 1, run1 뒤에 추가): PDF.js 를 어떻게 띄우느냐에 따른 열기·그리기 비용과 메인 스레드 멈춤.
+//   fresh  = run1 과 같음(문서마다 PDF.js 워커를 새로 띄움, rendererSrc 없음 → RendererWorker.isAvailable 거짓이라 워커 그리기 꺼짐, 메인 스레드에서 그림)
+//   shared = PDF.js 워커 하나를 만들어 두고 다시 씀(getDocument 의 worker 옵션), 워커 그리기 끔(disableWorkerRendering)
+//   shared-offscreen = 워커 하나를 다시 쓰고 GlobalWorkerOptions.rendererSrc 를 주어 워커 그리기를 켬
+//   옵션 이름 worker·disableWorkerRendering, PDFWorker.create, GlobalWorkerOptions.rendererSrc 는 설치본
+//   types/src/display/api.d.ts·worker_options.d.ts 와 build/pdf.mjs(getDocument·PDFDocumentLoadingTask.destroy)로 확인했다.
+async function runAddendum(plan) {
+  const out = { meta: { userAgent: navigator.userAgent, pdfjsVersion: pdfjs.version, crossOriginIsolated: self.crossOriginIsolated }, controls: {}, renders: [] };
+  resetGap(); await sleep(2000); out.controls.idleGapMs = takeGap();
+  resetGap(); await sleep(20); { const t = performance.now(); while (performance.now() - t < plan.controlBlockMs) { /* 일부러 막음 */ } } await sleep(30); out.controls.blockedGapMs = takeGap();
+  const shared = pdfjs.PDFWorker.create({ verbosity: 0 });
+  for (const mode of plan.modes) {
+    const extra = mode === 'fresh' ? {} : { worker: shared, disableWorkerRendering: mode === 'shared' };
+    pdfjs.GlobalWorkerOptions.rendererSrc = mode === 'shared-offscreen' ? '/node_modules/pdfjs-dist/build/pdf.renderer.mjs' : '';
+    for (const rt of plan.renders) {
+      const bytes = await fetchBytes(plan.inputs.find((i) => i.name === rt.input).url);
+      await mark(`add-${mode}-${rt.name}`, 'begin');
+      const reps = [];
+      for (let r = 0; r < plan.reps; r++) reps.push(await renderOnce(bytes, rt.pageNo, plan.renderScale, extra));
+      await mark(`add-${mode}-${rt.name}`, 'end');
+      out.renders.push({ mode, name: rt.name, bytes: bytes.length, pageNo: rt.pageNo, reps });
+    }
+  }
+  shared.destroy();
+  await post('/result', out);
+}
+
+// ---- 수정 1차: 실제 큰 문서 ----
+// 문서를 한 번 열고 여러 쪽을 차례로 그린다(PDF.js 워커는 하나를 다시 씀, 메인 스레드 그리기). 쪽마다 시간과 메인 최대 간격.
+async function renderPages(bytes, pageNos, scale, worker) {
+  const data = bytes.slice();
+  resetGap();
+  const t0 = performance.now();
+  const task = pdfjs.getDocument({ ...PDFJS_OPTS, data, worker, disableWorkerRendering: true });
+  const doc = await task.promise;
+  const row = { openMs: performance.now() - t0, openGapMs: takeGap(), pages: [] };
+  for (const n of pageNos) {
+    resetGap();
+    const t1 = performance.now();
+    const page = await doc.getPage(n);
+    const viewport = page.getViewport({ scale });
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(viewport.width); canvas.height = Math.round(viewport.height);
+    await page.render({ canvas, viewport }).promise;
+    row.pages.push({ pageNo: n, ms: performance.now() - t1, mainGapMs: takeGap() });
+    canvas.width = canvas.height = 0;
+  }
+  await task.destroy();
+  return row;
+}
+
+async function runRealRenders(plan, out, produced, worker) {
+  for (const rt of plan.realRenders) {
+    const bytes = rt.input ? await fetchBytes(plan.inputs.find((i) => i.name === rt.input).url) : produced[rt.from];
+    await mark('render-' + rt.name, 'begin');
+    const reps = [];
+    for (let r = 0; r < plan.reps; r++) reps.push(await renderPages(bytes, rt.pageNos, plan.renderScale, worker));
+    await mark('render-' + rt.name, 'end');
+    out.renders.push({ name: rt.name, bytes: bytes.length, pageNos: rt.pageNos, reps });
+  }
+}
+
+// "두 번 올린" 상태: 엔진(워커)이 파싱한 문서를 쥐고, 화면(PDF.js)도 같은 문서를 열어 첫 쪽을 그린 캔버스를 쥔 채로 잰다.
+async function memState(name, out) {
+  await mark('mem-' + name, 'begin');
+  await sleep(300);
+  const row = { name, uasm: null, uasmError: null, pageHeap: pageHeap() };
+  try { row.uasm = await uasm(); } catch (e) { row.uasmError = String(e); }
+  await mark('mem-' + name, 'end');
+  out.memory.push(row);
+}
+async function openDisplay(bytes, scale, worker) {
+  const task = pdfjs.getDocument({ ...PDFJS_OPTS, data: bytes.slice(), worker, disableWorkerRendering: true });
+  const doc = await task.promise;
+  const page = await doc.getPage(1);
+  const viewport = page.getViewport({ scale });
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.round(viewport.width); canvas.height = Math.round(viewport.height);
+  await page.render({ canvas, viewport }).promise;
+  return { task, canvas };
+}
+async function runTwice(plan, out, worker) {
+  for (const t of plan.twice) {
+    const bytes = await fetchBytes(plan.inputs.find((i) => i.name === t.doc).url);
+    await memState(`${t.doc}:0-idle`, out);
+    await call('hold', { kind: 'parsed', args: { doc: t.doc } });
+    await memState(`${t.doc}:1-engine`, out);
+    const d = await openDisplay(bytes, plan.renderScale, worker);
+    await memState(`${t.doc}:2-engine+display`, out);
+    await call('release');
+    await memState(`${t.doc}:3-display`, out);
+    await d.task.destroy(); d.canvas.width = d.canvas.height = 0;
+  }
+}
+
+// 번들러 없이(import map 없이) 편집 모듈을 그대로 불러 보기. 성공/오류 문구만 적는다.
+async function probeRaw(plan) {
+  const rows = [];
+  for (const m of plan.probeModules) {
+    try { await import('/spike/lib/' + m); rows.push({ module: m, ok: true }); } catch (e) { rows.push({ module: m, ok: false, error: String(e) }); }
+  }
+  return rows;
+}
+
+async function runReal(plan) {
+  const out = { meta: { userAgent: navigator.userAgent, pdfjsVersion: pdfjs.version, crossOriginIsolated: self.crossOriginIsolated }, controls: {}, groups: [], transfers: [], renders: [], memory: [] };
+  out.probeRaw = await probeRaw(plan);
+  for (const inp of plan.inputs) await call('loadInput', inp);
+  resetGap(); await sleep(2000); out.controls.idleGapMs = takeGap();
+  resetGap(); await sleep(20); { const t = performance.now(); while (performance.now() - t < plan.controlBlockMs) { /* 일부러 막음 */ } } await sleep(30); out.controls.blockedGapMs = takeGap();
+  await runGroups(plan, out);
+  const produced = {};
+  await runTransfers(plan, out, produced);
+  const worker = pdfjs.PDFWorker.create({ verbosity: 0 });
+  await runRealRenders(plan, out, produced, worker);
+  await runTwice(plan, out, worker);
+  worker.destroy();
+  await post('/result', out);
+}
+
+try {
+  await ready;
+  const plan = await (await fetch('/plan')).json();
+  if (plan.addendum) { await runAddendum(plan); throw 'addendum-done'; }
+  if (plan.real) { await runReal(plan); throw 'addendum-done'; }
+  const out = { meta: {}, controls: {}, groups: [], transfers: [], renders: [], memory: [], text: [] };
+  out.meta = { userAgent: navigator.userAgent, pdfjsVersion: pdfjs.version, crossOriginIsolated: self.crossOriginIsolated, hasMeasureUASM: !!performance.measureUserAgentSpecificMemory, hasPerformanceMemory: !!performance.memory, hardwareConcurrency: navigator.hardwareConcurrency, deviceMemory: navigator.deviceMemory ?? null, devicePixelRatio, workerHeap: (await call('heap')).result };
+  for (const inp of plan.inputs) await call('loadInput', inp);
+  // 대조: 가만히 있을 때의 최대 간격(기준선)과, 일부러 메인 스레드를 500ms 막았을 때(양성 대조, 500ms 이상이어야 함)
+  resetGap(); await sleep(2000); out.controls.idleGapMs = takeGap();
+  resetGap(); await sleep(20); { const t = performance.now(); while (performance.now() - t < plan.controlBlockMs) { /* 일부러 막음 */ } } await sleep(30); out.controls.blockedGapMs = takeGap();
+  await runGroups(plan, out);
+  const produced = {};
+  await runTransfers(plan, out, produced);
+  await runRenders(plan, out, produced);
+  await runMemory(plan, out);
+  await runText(plan, out);
+  await post('/result', out);
+} catch (e) {
+  if (e !== 'addendum-done') await post('/error', { where: 'page', message: String((e && e.stack) || e) });
+}
+</script>

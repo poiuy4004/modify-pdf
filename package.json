@@ -1,0 +1,37 @@
+{
+  "name": "modifypdf",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"src/**/*.test.ts\" \"scripts/**/*.test.mjs\"",
+    "verify": "node scripts/verify-roundtrip.mjs && node scripts/verify-edits.mjs",
+    "verify:edits": "node scripts/verify-edits.mjs",
+    "verify:objects": "node scripts/verify-objects.mjs",
+    "verify:lines": "node scripts/verify-line-edits.mjs",
+    "perf:stage4": "node scripts/perf-stage4.mjs",
+    "verify:images": "node scripts/verify-images.mjs",
+    "verify:redact": "node scripts/verify-redact.mjs",
+    "verify:forms": "node scripts/verify-forms.mjs",
+    "verify:paragraphs": "node scripts/verify-paragraphs.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cantoo/fontkit": "2.0.12",
+    "@cantoo/pdf-lib": "2.11.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}

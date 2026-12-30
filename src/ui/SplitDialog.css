@@ -1,0 +1,73 @@
+/* 나누기 대화상자(과제 15). 상자·덮개는 dialog.css */
+.split-dialog__modes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.split-dialog__modes legend {
+  margin-bottom: var(--space-2);
+  padding: 0;
+  font-weight: 600;
+}
+
+.split-dialog__option {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.split-dialog__number {
+  width: 5em;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.split-dialog__hint {
+  margin: 0 0 0 1.75em;
+}
+
+.split-dialog__preview {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.split-dialog__preview--blocked {
+  color: var(--warn-text);
+}
+
+.split-dialog__error {
+  margin: 0;
+  color: var(--danger);
+}
+
+.split-progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.split-progress__label {
+  margin: 0;
+}
+
+.split-progress__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.split-progress__row .progress {
+  flex: 1;
+}
+
+.split-dialog__step {
+  margin: 0;
+  font-weight: 600;
+}

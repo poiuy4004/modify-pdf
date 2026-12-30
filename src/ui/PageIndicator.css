@@ -1,0 +1,22 @@
+/* 쪽 번호 입력란: 폭은 쪽 수 자릿수(size 속성), 숫자 폭 고정 */
+.toolbar__page-input {
+  height: var(--control-height);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.toolbar__page-input:disabled {
+  cursor: not-allowed;
+  opacity: var(--disabled-opacity);
+}
+
+.toolbar__page-total {
+  color: var(--text-muted);
+  font-size: var(--font-size-md);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

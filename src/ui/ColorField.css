@@ -1,0 +1,129 @@
+/* 색 칸(ColorField — 과제 13): 이름표, 견본 묶음(radio), 직접 고르기 + 16진 입력. 견본 색 값만 인라인(데이터), 나머지는 디자인 토큰 */
+.color-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.color-field__swatches {
+  display: flex;
+  flex-wrap: wrap;
+  /* 견본 7개(없음 포함) × 24px + 간격 6 × 4px = 192px — 속성 패널 안쪽 너비에 한 줄로 든다(흰 견본 혼자 줄바꿈 — 검토 Minor 4) */
+  gap: var(--space-1);
+  padding: var(--space-1) 0;
+}
+
+/* 누르는 자리 24px(WCAG 2.5.8). 흰색 견본도 바탕에서 보이게 늘 테두리를 둔다. 강제 색 모드에서도 견본 색이 바뀌지 않게 */
+.color-field__swatch {
+  flex: none;
+  width: var(--space-5);
+  height: var(--space-5);
+  padding: 0;
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  forced-color-adjust: none;
+}
+
+/* 고른 견본: 바탕색 틈 + 강조색 고리(색이 아닌 모양으로도 구분된다). 고리 바깥 끝(3px)이 간격(4px) 안에 들어 이웃 견본에 닿지 않는다 */
+.color-field__swatch[aria-checked="true"] {
+  box-shadow: 0 0 0 1px var(--surface), 0 0 0 3px var(--accent);
+}
+
+.color-field__swatch:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 4px;
+}
+
+.color-field__swatch[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: var(--disabled-opacity);
+}
+
+/* 없음: 흰 바탕에 빗금 하나 */
+.color-field__swatch--none {
+  background:
+    linear-gradient(
+      to top right,
+      transparent calc(50% - 1px),
+      var(--danger) calc(50% - 1px),
+      var(--danger) calc(50% + 1px),
+      transparent calc(50% + 1px)
+    ),
+    var(--surface);
+}
+
+.color-field__custom {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.color-field__picker {
+  flex: none;
+  width: var(--control-height);
+  height: var(--control-height);
+  padding: 2px;
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+/* 값이 없음일 때 고르기 창 견본을 검정 대신 빗금으로(없음 견본과 같은 그림) */
+.color-field__picker[data-none]::-webkit-color-swatch {
+  background:
+    linear-gradient(
+      to top right,
+      transparent calc(50% - 1px),
+      var(--danger) calc(50% - 1px),
+      var(--danger) calc(50% + 1px),
+      transparent calc(50% + 1px)
+    ),
+    var(--surface) !important;
+}
+
+.color-field__picker[data-none]::-moz-color-swatch {
+  background:
+    linear-gradient(
+      to top right,
+      transparent calc(50% - 1px),
+      var(--danger) calc(50% - 1px),
+      var(--danger) calc(50% + 1px),
+      transparent calc(50% + 1px)
+    ),
+    var(--surface) !important;
+}
+
+.color-field__picker:disabled {
+  cursor: not-allowed;
+  opacity: var(--disabled-opacity);
+}
+
+/* .props__input 의 오른쪽 정렬보다 앞서게(같은 우선순위면 나중에 읽힌 PropertiesPanel.css 가 이겼다 — 검토 Minor 4) */
+.props__input.color-field__hex {
+  text-align: left;
+  font-variant-numeric: normal;
+}
+
+/* 선과 채움을 모두 없앨 수 없다는 안내(칸 아래) */
+.props__warn {
+  padding: var(--space-2);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-size: var(--font-size-sm);
+}
+
+@media (forced-colors: active) {
+  .color-field__swatch[aria-checked="true"] {
+    box-shadow: none;
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .color-field__swatch:focus-visible {
+    outline-color: CanvasText;
+  }
+}

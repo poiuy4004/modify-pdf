@@ -1,0 +1,36 @@
+/* 문서 영역: 키보드로도 스크롤하는 영역. 쪽 배치(위치·간격·여백)는 page-layout.ts 가 정수 px 로 계산한다 */
+.doc-pane {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  background: var(--bg);
+  /* 스크롤 막대가 생겨도 배치가 흔들리지 않게 자리를 늘 잡아 둔다 */
+  scrollbar-gutter: stable;
+}
+
+.doc-pane:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: calc(-1 * var(--focus-ring-width)); /* 스크롤 영역 안쪽에 그린다(바깥은 잘린다) */
+}
+
+.doc-pane__sheet {
+  position: relative;
+}
+
+/* 좁은 창에서 겹쳐 뜬 속성 패널이 고른 개체를 가리는데 스크롤할 자리가 없을 때만(usePanelReveal — 과제 12) 문서 오른쪽에 패널 폭만큼
+   자리를 더한다. 쪽 자리(왼쪽 위 기준)는 그대로다 */
+@media (max-width: 860px) {
+  .doc-pane[data-reveal-pad] .doc-pane__sheet {
+    box-sizing: content-box;
+    padding-right: var(--props-width);
+  }
+}
+
+/* 아주 좁은 창: 패널이 아래에 뜨므로(Editor.css) 아래에 패널 최대 높이만큼 자리를 더한다 */
+@media (max-width: 700px) {
+  .doc-pane[data-reveal-pad="bottom"] .doc-pane__sheet {
+    padding-right: 0;
+    padding-bottom: 50vh;
+  }
+}

@@ -1,0 +1,807 @@
+{
+  "note": "1A-2 Task 3 에서 내려받은 공개 라이선스(SIL OFL 1.1) 폰트 목록. 파일은 spike/out/fonts-ext/ 에만 두고 커밋하지 않는다. 파싱만 하고 실행하지 않는다. 경로는 spike/out/fonts-ext/ 기준.",
+  "downloaded": "2026-12-03",
+  "licenceCheck": "모든 파일이 SIL Open Font License 1.1 — 각 배포처의 라이선스 파일(licences 항목)과 Google Fonts METADATA.pb 의 license: \"OFL\" 을 읽어 확인",
+  "archives": [
+    {
+      "id": "zip-pretendard-1.3.9",
+      "path": "dl-pretendard-1.3.9/Pretendard-1.3.9.zip",
+      "url": "https://github.com/orioncactus/pretendard/releases/download/v1.3.9/Pretendard-1.3.9.zip",
+      "source": "Pretendard 공식 저장소 릴리스 v1.3.9 (github.com/orioncactus/pretendard)",
+      "sha256": "04be351a74d6bf7d60c480a3087e51d185485d35a52023142af1df19eb8c428a",
+      "bytes": 47304526
+    },
+    {
+      "id": "zip-pretendard-1.3.8",
+      "path": "dl-pretendard-1.3.8/Pretendard-1.3.8.zip",
+      "url": "https://github.com/orioncactus/pretendard/releases/download/v1.3.8/Pretendard-1.3.8.zip",
+      "source": "Pretendard 공식 저장소 릴리스 v1.3.8",
+      "sha256": "394c4938044f6526da6e724caf15c0da9f3452a35694b9a946df5afca7ee0a56",
+      "bytes": 47342124
+    },
+    {
+      "id": "zip-source-han-sans-kr",
+      "path": "dl-source-han-sans/18_SourceHanSansKR.zip",
+      "url": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/18_SourceHanSansKR.zip",
+      "source": "Adobe Source Han Sans 공식 저장소 릴리스 2.005R",
+      "sha256": "ada0398122ebfebcae9efc1c6bb1dc5512c03b8f54035a8f527cd82a3c0441ac",
+      "bytes": 26022476
+    },
+    {
+      "id": "zip-source-han-sans-k",
+      "path": "dl-source-han-sans/08_SourceHanSansK.zip",
+      "url": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/08_SourceHanSansK.zip",
+      "source": "Adobe Source Han Sans 공식 저장소 릴리스 2.005R",
+      "sha256": "3f43910d3bd7bbbae283b9e05b05b2315a2a71e4880d015625994c6b309e9392",
+      "bytes": 95317596
+    },
+    {
+      "id": "zip-source-han-serif-kr",
+      "path": "dl-source-han-serif/13_SourceHanSerifKR.zip",
+      "url": "https://github.com/adobe-fonts/source-han-serif/releases/download/2.003R/13_SourceHanSerifKR.zip",
+      "source": "Adobe Source Han Serif 공식 저장소 릴리스 2.003R",
+      "round": "수정 1차 검증",
+      "sha256": "56a58a46812a73e2eca541ac57bca08e0c9047710bfb63ba150bedd48b2fadea",
+      "bytes": 39752343
+    },
+    {
+      "id": "zip-ibm-plex-sans-kr-1.1.0",
+      "path": "dl-ibm-plex-sans-kr/ibm-plex-sans-kr.zip",
+      "url": "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-kr%401.1.0/ibm-plex-sans-kr.zip",
+      "source": "IBM Plex 공식 저장소 릴리스 @ibm/plex-sans-kr@1.1.0",
+      "round": "수정 1차 검증",
+      "sha256": "9837800c8e5aedf4123775e1d767afa482c983321bd2fc606c985f405d24562e",
+      "bytes": 73268731
+    },
+    {
+      "id": "zip-suit-2.0.5-otf",
+      "path": "dl-suit-2.0.5/SUIT-otf.zip",
+      "url": "https://github.com/sun-typeface/SUIT/releases/download/v2.0.5/SUIT-otf.zip",
+      "source": "SUIT 공식 저장소 릴리스 v2.0.5 (github.com/sun-typeface/SUIT)",
+      "round": "수정 1차 검증",
+      "sha256": "c832868eb7b403b9d0af4a513ae50e8a0b1b7781471247fca71f1efef84b96aa",
+      "bytes": 2137873
+    },
+    {
+      "id": "zip-suit-2.0.5-ttf",
+      "path": "dl-suit-2.0.5/SUIT-ttf.zip",
+      "url": "https://github.com/sun-typeface/SUIT/releases/download/v2.0.5/SUIT-ttf.zip",
+      "source": "SUIT 공식 저장소 릴리스 v2.0.5",
+      "round": "수정 1차 검증",
+      "sha256": "9e2ac954cb59f0e6cba0cb811b70877eedde9a9364be4cd17181e93878cf133d",
+      "bytes": 2343273
+    },
+    {
+      "id": "zip-noto-serif-kr-2.003",
+      "path": "dl-noto-cjk-serif2003/13_NotoSerifKR.zip",
+      "url": "https://github.com/notofonts/noto-cjk/releases/download/Serif2.003/13_NotoSerifKR.zip",
+      "source": "Noto CJK 공식 저장소 릴리스 Serif2.003 (github.com/notofonts/noto-cjk)",
+      "round": "수정 2차",
+      "sha256": "ac3398873346bc97e00a9652afe791cad6a2df3e5f157c4e7d40ce60b2b88605",
+      "bytes": 39751410
+    },
+    {
+      "id": "zip-suit-2.0.3-otf",
+      "path": "dl-suit-2.0.3/SUIT-otf.zip",
+      "url": "https://github.com/sun-typeface/SUIT/releases/download/v2.0.3/SUIT-otf.zip",
+      "source": "SUIT 공식 저장소 릴리스 v2.0.3",
+      "round": "수정 1차 검증",
+      "sha256": "cbc41401749ab304b56296c43178461c2e8965ec0a66273be7a984e071e45a01",
+      "bytes": 2168561
+    }
+  ],
+  "fonts": [
+    {
+      "id": "pretendard-1.3.9-otf-regular",
+      "path": "dl-pretendard-1.3.9/x/public/static/Pretendard-Regular.otf",
+      "url": null,
+      "licence": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.9",
+      "member": "public/static/Pretendard-Regular.otf",
+      "sha256": "3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93",
+      "bytes": 1574352,
+      "postscriptName": "Pretendard-Regular",
+      "version": "Version 1.309;Glyphs 3.2 (3225)",
+      "numGlyphs": 14716,
+      "unitsPerEm": 2048
+    },
+    {
+      "id": "pretendard-1.3.9-ttf-regular",
+      "path": "dl-pretendard-1.3.9/x/public/static/alternative/Pretendard-Regular.ttf",
+      "url": null,
+      "licence": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.9",
+      "member": "public/static/alternative/Pretendard-Regular.ttf",
+      "sha256": "6d0af5258997aec7354a6e340fc2325ba321c410ca48b3af858c8c3d6e92a324",
+      "bytes": 2725828,
+      "postscriptName": "Pretendard-Regular",
+      "version": "Version 1.309",
+      "numGlyphs": 14716,
+      "unitsPerEm": 2048
+    },
+    {
+      "id": "pretendard-1.3.9-ttf-medium",
+      "path": "dl-pretendard-1.3.9/x/public/static/alternative/Pretendard-Medium.ttf",
+      "url": null,
+      "licence": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.9",
+      "member": "public/static/alternative/Pretendard-Medium.ttf",
+      "sha256": "3bae579377eb8e9ac412cb4809ebc3de1d956ed75995c1e346f0c1311053f4e2",
+      "bytes": 2701192,
+      "postscriptName": "Pretendard-Medium",
+      "version": "Version 1.309",
+      "numGlyphs": 14716,
+      "unitsPerEm": 2048
+    },
+    {
+      "id": "pretendard-1.3.9-ttf-light",
+      "path": "dl-pretendard-1.3.9/x/public/static/alternative/Pretendard-Light.ttf",
+      "url": null,
+      "licence": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.9",
+      "member": "public/static/alternative/Pretendard-Light.ttf",
+      "sha256": "1ba73b22955754bb9ed6bbf7678416af647f90704e9064661f7924da578dad3e",
+      "bytes": 2813692,
+      "postscriptName": "Pretendard-Light",
+      "version": "Version 1.309",
+      "numGlyphs": 14716,
+      "unitsPerEm": 2048
+    },
+    {
+      "id": "pretendard-1.3.9-variable",
+      "path": "dl-pretendard-1.3.9/x/public/variable/PretendardVariable.ttf",
+      "url": null,
+      "licence": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.9",
+      "member": "public/variable/PretendardVariable.ttf",
+      "sha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+      "bytes": 6739336,
+      "postscriptName": "PretendardVariable-Regular",
+      "version": "Version 1.309;Glyphs 3.2 (3225)",
+      "numGlyphs": 14757,
+      "unitsPerEm": 2048,
+      "wghtAxis": {
+        "name": "Weight",
+        "min": 45,
+        "default": 400,
+        "max": 930
+      }
+    },
+    {
+      "id": "pretendard-1.3.9-woff2-regular",
+      "path": "dl-pretendard-1.3.9/x/web/static/woff2/Pretendard-Regular.woff2",
+      "url": null,
+      "licence": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.9",
+      "member": "web/static/woff2/Pretendard-Regular.woff2",
+      "sha256": "fad853f7f47c6c8b103171e7193fa095708cdcd70850a71d93aa5379e8a61d63",
+      "bytes": 765892,
+      "postscriptName": "Pretendard-Regular",
+      "version": "Version 1.309",
+      "numGlyphs": 14716,
+      "unitsPerEm": 2048
+    },
+    {
+      "id": "pretendard-1.3.8-otf-regular",
+      "path": "dl-pretendard-1.3.8/x/public/static/Pretendard-Regular.otf",
+      "url": null,
+      "licence": "dl-pretendard-1.3.8/x/LICENSE.txt",
+      "archive": "zip-pretendard-1.3.8",
+      "member": "public/static/Pretendard-Regular.otf",
+      "sha256": "8bcbe0d9cb2d0f929b7f8477a67b1b6d221a3aff9fb964e987c48210a05a2d7c",
+      "bytes": 1577404,
+      "postscriptName": "Pretendard-Regular",
+      "version": "Version 1.307;Glyphs 3.2 (3192)",
+      "numGlyphs": 14706,
+      "unitsPerEm": 2048
+    },
+    {
+      "id": "gf-nanumgothic-regular",
+      "path": "dl-gf-nanumgothic/NanumGothic-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/1c96438dec81b2b5078557d91315e31fb29b9462/ofl/nanumgothic/NanumGothic-Regular.ttf",
+      "licence": "dl-gf-nanumgothic/OFL.txt",
+      "sha256": "76f45ef4a6bcff344c837c95a7dcc26e017e38b5846d5ae0cdcb5b86be2e2d31",
+      "bytes": 2054744,
+      "postscriptName": "NanumGothic",
+      "version": "Version 3.020;PS 1;hotconv 1.0.57;makeotf.lib2.0.21895",
+      "numGlyphs": 13297,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "gf-nanumgothic-bold",
+      "path": "dl-gf-nanumgothic/NanumGothic-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/1c96438dec81b2b5078557d91315e31fb29b9462/ofl/nanumgothic/NanumGothic-Bold.ttf",
+      "licence": "dl-gf-nanumgothic/OFL.txt",
+      "sha256": "f96298f9fb18e364d2370f4c3ce948ac67a2b61af992d7234bc15c42b033c674",
+      "bytes": 2073868,
+      "postscriptName": "NanumGothicBold",
+      "version": "Version 3.020;PS 1;hotconv 1.0.57;makeotf.lib2.0.21895",
+      "numGlyphs": 13534,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "gf-nanummyeongjo-regular",
+      "path": "dl-gf-nanummyeongjo/NanumMyeongjo-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/f12cf9db03e887b61a34ead809ec1b632bd013b5/ofl/nanummyeongjo/NanumMyeongjo-Regular.ttf",
+      "licence": "dl-gf-nanummyeongjo/OFL.txt",
+      "sha256": "7ed9e8653a8ed04285d51dc343ffea6eb3d9c73afc27383ea8929ee4ffd03205",
+      "bytes": 3058408,
+      "postscriptName": "NanumMyeongjo",
+      "version": "Version 2.032;PS 1;hotconv 1.0.56;makeotf.lib2.0.21325",
+      "numGlyphs": 14695,
+      "unitsPerEm": 1024
+    },
+    {
+      "id": "gf-nanummyeongjo-bold",
+      "path": "dl-gf-nanummyeongjo/NanumMyeongjo-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/f12cf9db03e887b61a34ead809ec1b632bd013b5/ofl/nanummyeongjo/NanumMyeongjo-Bold.ttf",
+      "licence": "dl-gf-nanummyeongjo/OFL.txt",
+      "sha256": "bc9ed8e60d93fe6db054b8fb988481b625f2eef8cb2317ad0e9834681b8fe3f3",
+      "bytes": 3074720,
+      "postscriptName": "NanumMyeongjoBold",
+      "version": "Version 2.032;PS 1;hotconv 1.0.56;makeotf.lib2.0.21325",
+      "numGlyphs": 14695,
+      "unitsPerEm": 1024
+    },
+    {
+      "id": "gf-notosanskr-variable",
+      "path": "dl-gf-notosanskr/NotoSansKR[wght].ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/b38c5c93af322c45f633e17ac440ec1e6c94d489/ofl/notosanskr/NotoSansKR%5Bwght%5D.ttf",
+      "licence": "dl-gf-notosanskr/OFL.txt",
+      "sha256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+      "bytes": 10414588,
+      "postscriptName": "NotoSansKR-Thin",
+      "version": "Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "numGlyphs": 24964,
+      "unitsPerEm": 1000,
+      "wghtAxis": {
+        "name": "Weight",
+        "min": 100,
+        "default": 100,
+        "max": 900
+      }
+    },
+    {
+      "id": "noto-cjk-notosanskr-regular",
+      "path": "dl-noto-cjk/NotoSansKR-Regular.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "sha256": "69975a0ac8472717870aefeab0a4d52739308d90856b9955313b2ad5e0148d68",
+      "bytes": 4644748,
+      "postscriptName": "NotoSansKR-Regular",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "numGlyphs": 24964,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notosanskr-medium",
+      "path": "dl-noto-cjk/NotoSansKR-Medium.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "sha256": "b46988ef13e8bac08f3933af686eaf770972994f9b6d335be0184d60169b5431",
+      "bytes": 4669816,
+      "postscriptName": "NotoSansKR-Medium",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "numGlyphs": 24964,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notosanskr-demilight",
+      "path": "dl-noto-cjk/NotoSansKR-DemiLight.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Sans/SubsetOTF/KR/NotoSansKR-DemiLight.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "sha256": "8da8c5b84dfa0e843027fddf95748c6fdce15ae7c958279a047f041861bdd415",
+      "bytes": 4651712,
+      "postscriptName": "NotoSansKR-DemiLight",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "numGlyphs": 24964,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notosanskr-light",
+      "path": "dl-noto-cjk/NotoSansKR-Light.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Sans/SubsetOTF/KR/NotoSansKR-Light.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "sha256": "5971aca275255797a75c7fc43d5058487668069da93c45ad4a24be5aa1e67c85",
+      "bytes": 4629056,
+      "postscriptName": "NotoSansKR-Light",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "numGlyphs": 24964,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "source-han-sans-kr-regular",
+      "path": "dl-source-han-sans/x/SubsetOTF/KR/SourceHanSansKR-Regular.otf",
+      "url": null,
+      "licence": "dl-source-han-sans/LICENSE.txt",
+      "archive": "zip-source-han-sans-kr",
+      "member": "SubsetOTF/KR/SourceHanSansKR-Regular.otf",
+      "sha256": "d8299926a5284f7461b46fa0617cc05d4f1fce8f034ffff78084225ce8b38071",
+      "bytes": 4632304,
+      "postscriptName": "SourceHanSansKR-Regular",
+      "version": "Version 2.005;addfeatures 5.0.0b21",
+      "numGlyphs": 24973,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "source-han-sans-k-regular",
+      "path": "dl-source-han-sans/x/OTF/Korean/SourceHanSansK-Regular.otf",
+      "url": null,
+      "licence": "dl-source-han-sans/LICENSE.txt",
+      "archive": "zip-source-han-sans-k",
+      "member": "OTF/Korean/SourceHanSansK-Regular.otf",
+      "sha256": "14f0ac1c902bdb973136a80c7f45bfcbe0cea9306bee323886dd94d98061941b",
+      "bytes": 16525428,
+      "postscriptName": "SourceHanSansK-Regular",
+      "version": "Version 2.005;addfeatures 5.0.0b21",
+      "numGlyphs": 65535,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notoserifkr-regular",
+      "path": "dl-noto-cjk-serif/NotoSerifKR-Regular.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Serif/NotoSerifKR-Regular.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "round": "수정 1차 검증",
+      "sha256": "7a632fa7f20ee28f766925ae58dbc7442aa29b49f35151b746e5d5e913424ca3",
+      "bytes": 7458156,
+      "postscriptName": "NotoSerifKR-Regular",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "numGlyphs": 24702,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notoserifkr-medium",
+      "path": "dl-noto-cjk-serif/NotoSerifKR-Medium.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Serif/NotoSerifKR-Medium.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "round": "수정 1차 검증",
+      "sha256": "6a24948f4ce13d8006f91e64e058d3065f2bb367746a9d2a4a1fb41effa1c21b",
+      "bytes": 7568692,
+      "postscriptName": "NotoSerifKR-Medium",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "numGlyphs": 24702,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notoserifkr-light",
+      "path": "dl-noto-cjk-serif/NotoSerifKR-Light.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Serif/NotoSerifKR-Light.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "round": "수정 1차 검증",
+      "sha256": "379010d78c831cae9d737ea59dce0d2ddc74900a7ec0ef522a610aab4c0f7cd9",
+      "bytes": 7403516,
+      "postscriptName": "NotoSerifKR-Light",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "numGlyphs": 24702,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-cjk-notoserifkr-semibold",
+      "path": "dl-noto-cjk-serif/NotoSerifKR-SemiBold.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Serif/NotoSerifKR-SemiBold.otf",
+      "licence": "dl-noto-cjk/LICENSE",
+      "round": "수정 1차 검증",
+      "sha256": "9ac1c404c54b8e2bb04152d69208ea2d83f3a16e5317ad97234f352ced18577e",
+      "bytes": 7419868,
+      "postscriptName": "NotoSerifKR-SemiBold",
+      "version": "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590",
+      "numGlyphs": 24702,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "source-han-serif-kr-regular",
+      "path": "dl-source-han-serif/x/SubsetOTF/KR/SourceHanSerifKR-Regular.otf",
+      "url": null,
+      "licence": "dl-source-han-serif/LICENSE.txt",
+      "archive": "zip-source-han-serif-kr",
+      "member": "SubsetOTF/KR/SourceHanSerifKR-Regular.otf",
+      "round": "수정 1차 검증",
+      "sha256": "b2b310255186ce92de2909f96522b9183a9f6c323dbe5663f205f02d6ece08b7",
+      "bytes": 7669328,
+      "postscriptName": "SourceHanSerifKR-Regular",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "numGlyphs": 24910,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "source-han-serif-kr-medium",
+      "path": "dl-source-han-serif/x/SubsetOTF/KR/SourceHanSerifKR-Medium.otf",
+      "url": null,
+      "licence": "dl-source-han-serif/LICENSE.txt",
+      "archive": "zip-source-han-serif-kr",
+      "member": "SubsetOTF/KR/SourceHanSerifKR-Medium.otf",
+      "round": "수정 1차 검증",
+      "sha256": "2566ac21d17079d05d967eddc4130c9b39603c0b264eef61315daa6eda8c00b6",
+      "bytes": 7769680,
+      "postscriptName": "SourceHanSerifKR-Medium",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "numGlyphs": 24910,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "source-han-serif-kr-light",
+      "path": "dl-source-han-serif/x/SubsetOTF/KR/SourceHanSerifKR-Light.otf",
+      "url": null,
+      "licence": "dl-source-han-serif/LICENSE.txt",
+      "archive": "zip-source-han-serif-kr",
+      "member": "SubsetOTF/KR/SourceHanSerifKR-Light.otf",
+      "round": "수정 1차 검증",
+      "sha256": "3516b58694752e6fd73baf678baf9026146963871442b1f2c8d3f5bb50b548a1",
+      "bytes": 7839144,
+      "postscriptName": "SourceHanSerifKR-Light",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "numGlyphs": 24910,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "ibm-plex-sans-kr-1.1.0-otf-regular",
+      "path": "dl-ibm-plex-sans-kr/x/ibm-plex-sans-kr/fonts/complete/otf/IBMPlexSansKR-Regular.otf",
+      "url": null,
+      "licence": "dl-ibm-plex-sans-kr/LICENSE.txt",
+      "archive": "zip-ibm-plex-sans-kr-1.1.0",
+      "member": "ibm-plex-sans-kr/fonts/complete/otf/IBMPlexSansKR-Regular.otf",
+      "round": "수정 1차 검증",
+      "sha256": "3638df0e5b7f8cc131d90e6d755f7b9fe8b78b01e59aadf9f64faa0a826aaa92",
+      "bytes": 1051004,
+      "postscriptName": "IBMPlexSansKR",
+      "version": "Version 1.003",
+      "numGlyphs": 12283,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "ibm-plex-sans-kr-1.1.0-otf-medium",
+      "path": "dl-ibm-plex-sans-kr/x/ibm-plex-sans-kr/fonts/complete/otf/IBMPlexSansKR-Medium.otf",
+      "url": null,
+      "licence": "dl-ibm-plex-sans-kr/LICENSE.txt",
+      "archive": "zip-ibm-plex-sans-kr-1.1.0",
+      "member": "ibm-plex-sans-kr/fonts/complete/otf/IBMPlexSansKR-Medium.otf",
+      "round": "수정 1차 검증",
+      "sha256": "d42f23d1ab94c7851156d48bf08fb8878f8bfec11041577a961fc4a13fe51efe",
+      "bytes": 1056076,
+      "postscriptName": "IBMPlexSansKR-Medm",
+      "version": "Version 1.003",
+      "numGlyphs": 12283,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "ibm-plex-sans-kr-1.1.0-otf-light",
+      "path": "dl-ibm-plex-sans-kr/x/ibm-plex-sans-kr/fonts/complete/otf/IBMPlexSansKR-Light.otf",
+      "url": null,
+      "licence": "dl-ibm-plex-sans-kr/LICENSE.txt",
+      "archive": "zip-ibm-plex-sans-kr-1.1.0",
+      "member": "ibm-plex-sans-kr/fonts/complete/otf/IBMPlexSansKR-Light.otf",
+      "round": "수정 1차 검증",
+      "sha256": "02690cd0edb32c77be90169a25f44c550b78b733ebd452700324b19d1d6b8c95",
+      "bytes": 1075652,
+      "postscriptName": "IBMPlexSansKR-Light",
+      "version": "Version 1.003",
+      "numGlyphs": 12283,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "ibm-plex-sans-kr-1.1.0-ttf-hinted-regular",
+      "path": "dl-ibm-plex-sans-kr/x/ibm-plex-sans-kr/fonts/complete/ttf/hinted/IBMPlexSansKR-Regular.ttf",
+      "url": null,
+      "licence": "dl-ibm-plex-sans-kr/LICENSE.txt",
+      "archive": "zip-ibm-plex-sans-kr-1.1.0",
+      "member": "ibm-plex-sans-kr/fonts/complete/ttf/hinted/IBMPlexSansKR-Regular.ttf",
+      "round": "수정 1차 검증",
+      "sha256": "193af4c0c4f979251edd13708ea4c3eb4d0d07f9352b3d2a58b43b042767183b",
+      "bytes": 2533776,
+      "postscriptName": "IBMPlexSansKR",
+      "version": "Version 1.003",
+      "numGlyphs": 12283,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "ibm-plex-sans-kr-1.1.0-ttf-unhinted-regular",
+      "path": "dl-ibm-plex-sans-kr/x/ibm-plex-sans-kr/fonts/complete/ttf/unhinted/IBMPlexSansKR-Regular.ttf",
+      "url": null,
+      "licence": "dl-ibm-plex-sans-kr/LICENSE.txt",
+      "archive": "zip-ibm-plex-sans-kr-1.1.0",
+      "member": "ibm-plex-sans-kr/fonts/complete/ttf/unhinted/IBMPlexSansKR-Regular.ttf",
+      "round": "수정 1차 검증",
+      "sha256": "9b9a2fd392af19b1bd6535fb506e4f4a80bfc23f5421b1772983502394ade125",
+      "bytes": 2539548,
+      "postscriptName": "IBMPlexSansKR",
+      "version": "Version 1.003",
+      "numGlyphs": 12283,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "gf-ibmplexsanskr-regular",
+      "path": "dl-gf-ibmplexsanskr/IBMPlexSansKR-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/88729e1588acb77b1453390d2769f5a21bb22db1/ofl/ibmplexsanskr/IBMPlexSansKR-Regular.ttf",
+      "licence": "dl-gf-ibmplexsanskr/OFL.txt",
+      "round": "수정 1차 검증",
+      "sha256": "53750379270312368cf7641901f43a98dd892e3d9d5798cf25cdc245c85c71c0",
+      "bytes": 2797100,
+      "postscriptName": "IBMPlexSansKR-Regular",
+      "version": "Version 1.001",
+      "numGlyphs": 12240,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "gf-ibmplexsanskr-medium",
+      "path": "dl-gf-ibmplexsanskr/IBMPlexSansKR-Medium.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/88729e1588acb77b1453390d2769f5a21bb22db1/ofl/ibmplexsanskr/IBMPlexSansKR-Medium.ttf",
+      "licence": "dl-gf-ibmplexsanskr/OFL.txt",
+      "round": "수정 1차 검증",
+      "sha256": "4a7130f56ce50bf10f9d383f624e50bad2c80bebc63e51f4269ece2c7d919166",
+      "bytes": 2866736,
+      "postscriptName": "IBMPlexSansKR-Medium",
+      "version": "Version 1.001",
+      "numGlyphs": 12240,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "gf-ibmplexsanskr-light",
+      "path": "dl-gf-ibmplexsanskr/IBMPlexSansKR-Light.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/88729e1588acb77b1453390d2769f5a21bb22db1/ofl/ibmplexsanskr/IBMPlexSansKR-Light.ttf",
+      "licence": "dl-gf-ibmplexsanskr/OFL.txt",
+      "round": "수정 1차 검증",
+      "sha256": "a44ebb467261e0bb02f5d5ce375ca5d675a70f8047fd8d4e8dc56add4be50c7b",
+      "bytes": 2803868,
+      "postscriptName": "IBMPlexSansKR-Light",
+      "version": "Version 1.001",
+      "numGlyphs": 12240,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "gf-nanummyeongjo-extrabold",
+      "path": "dl-gf-nanummyeongjo/NanumMyeongjo-ExtraBold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/f12cf9db03e887b61a34ead809ec1b632bd013b5/ofl/nanummyeongjo/NanumMyeongjo-ExtraBold.ttf",
+      "licence": "dl-gf-nanummyeongjo/OFL.txt",
+      "round": "수정 1차 검증",
+      "sha256": "60c0077fce069ba90ae97c0a3679f6eb3712e0ca637bdd0c15b72d335ec46db7",
+      "bytes": 3180888,
+      "postscriptName": "NanumMyeongjoExtraBold",
+      "version": "Version 2.032;PS 1;hotconv 1.0.56;makeotf.lib2.0.21325",
+      "numGlyphs": 14697,
+      "unitsPerEm": 1024
+    },
+    {
+      "id": "suit-2.0.5-otf-regular",
+      "path": "dl-suit-2.0.5/x-otf/SUIT-Regular.otf",
+      "url": null,
+      "licence": "dl-suit-2.0.5/LICENSE",
+      "archive": "zip-suit-2.0.5-otf",
+      "member": "SUIT-Regular.otf",
+      "round": "수정 1차 검증",
+      "sha256": "75559147fba6cf373d3a9b5e4a2ea3ba2f8dfb22e5debaabb90277365b8831ad",
+      "bytes": 351524,
+      "postscriptName": "SUIT-Regular",
+      "version": "Version 2.040;Glyphs 3.2.3 (3260)",
+      "numGlyphs": 11460,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "suit-2.0.5-otf-medium",
+      "path": "dl-suit-2.0.5/x-otf/SUIT-Medium.otf",
+      "url": null,
+      "licence": "dl-suit-2.0.5/LICENSE",
+      "archive": "zip-suit-2.0.5-otf",
+      "member": "SUIT-Medium.otf",
+      "round": "수정 1차 검증",
+      "sha256": "204c9e9caad3a1f7cfe45bbec9e71cd679f6f009edfaa9fae85363722f5b333e",
+      "bytes": 352024,
+      "postscriptName": "SUIT-Medium",
+      "version": "Version 2.040;Glyphs 3.2.3 (3260)",
+      "numGlyphs": 11460,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "suit-2.0.5-otf-light",
+      "path": "dl-suit-2.0.5/x-otf/SUIT-Light.otf",
+      "url": null,
+      "licence": "dl-suit-2.0.5/LICENSE",
+      "archive": "zip-suit-2.0.5-otf",
+      "member": "SUIT-Light.otf",
+      "round": "수정 1차 검증",
+      "sha256": "d17994c15280fb99e8819a3752a6f676e76c7ba9544e3ecb41193e2630c5cb33",
+      "bytes": 353388,
+      "postscriptName": "SUIT-Light",
+      "version": "Version 2.040;Glyphs 3.2.3 (3260)",
+      "numGlyphs": 11460,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-serif-kr-2.003-regular",
+      "path": "dl-noto-cjk-serif2003/x/SubsetOTF/KR/NotoSerifKR-Regular.otf",
+      "url": null,
+      "licence": "dl-noto-cjk-serif2003/x/LICENSE",
+      "archive": "zip-noto-serif-kr-2.003",
+      "member": "SubsetOTF/KR/NotoSerifKR-Regular.otf",
+      "round": "수정 2차",
+      "sha256": "5ea012e15cb7eacc1f680aee1703f3b164791b1443ea3e52b65080cca5d179cf",
+      "bytes": 7669020,
+      "postscriptName": "NotoSerifKR-Regular",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "numGlyphs": 24910,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-serif-kr-2.003-medium",
+      "path": "dl-noto-cjk-serif2003/x/SubsetOTF/KR/NotoSerifKR-Medium.otf",
+      "url": null,
+      "licence": "dl-noto-cjk-serif2003/x/LICENSE",
+      "archive": "zip-noto-serif-kr-2.003",
+      "member": "SubsetOTF/KR/NotoSerifKR-Medium.otf",
+      "round": "수정 2차",
+      "sha256": "4635a54699624f9235ff4511e932dd8229edce678bdb00d43f46b4668b151062",
+      "bytes": 7769336,
+      "postscriptName": "NotoSerifKR-Medium",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "numGlyphs": 24910,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "noto-serif-kr-2.003-light",
+      "path": "dl-noto-cjk-serif2003/x/SubsetOTF/KR/NotoSerifKR-Light.otf",
+      "url": null,
+      "licence": "dl-noto-cjk-serif2003/x/LICENSE",
+      "archive": "zip-noto-serif-kr-2.003",
+      "member": "SubsetOTF/KR/NotoSerifKR-Light.otf",
+      "round": "수정 2차",
+      "sha256": "8430b8df32d70c54260027c45aee579840839da514d2b234bcd7c2c77bea7fa8",
+      "bytes": 7838800,
+      "postscriptName": "NotoSerifKR-Light",
+      "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+      "numGlyphs": 24910,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "suit-2.0.5-ttf-regular",
+      "path": "dl-suit-2.0.5/x-ttf/SUIT-Regular.ttf",
+      "url": null,
+      "licence": "dl-suit-2.0.5/LICENSE",
+      "archive": "zip-suit-2.0.5-ttf",
+      "member": "SUIT-Regular.ttf",
+      "round": "수정 1차 검증",
+      "sha256": "88c94c990b9996c558666ef07c11664ab177c3be191e2846950b48f245d02274",
+      "bytes": 594324,
+      "postscriptName": "SUIT-Regular",
+      "version": "Version 2.040",
+      "numGlyphs": 11460,
+      "unitsPerEm": 1000
+    },
+    {
+      "id": "suit-2.0.3-otf-regular",
+      "path": "dl-suit-2.0.3/x-otf/SUIT-Regular.otf",
+      "url": null,
+      "licence": "dl-suit-2.0.5/LICENSE",
+      "archive": "zip-suit-2.0.3-otf",
+      "member": "SUIT-Regular.otf",
+      "round": "수정 1차 검증",
+      "sha256": "c09028d8ac9c83e815e365ab5dc071cf6c8627d9d2455928e4b89e6aa71f20c7",
+      "bytes": 353608,
+      "postscriptName": "SUIT-Regular",
+      "version": "Version 2.030;Glyphs 3.1.2 (3151)",
+      "numGlyphs": 11458,
+      "unitsPerEm": 1000
+    }
+  ],
+  "licences": [
+    {
+      "path": "dl-pretendard-1.3.9/x/LICENSE.txt",
+      "url": "(zip-pretendard-1.3.9 안 LICENSE.txt)",
+      "sha256": "b04538c9abec39a3db75108cf0af0fd9c77032fe8aa2cf38345b4d250e98e38e",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-pretendard-1.3.8/x/LICENSE.txt",
+      "url": "(zip-pretendard-1.3.8 안 LICENSE.txt)",
+      "sha256": "b04538c9abec39a3db75108cf0af0fd9c77032fe8aa2cf38345b4d250e98e38e",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-gf-nanumgothic/OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/1c96438dec81b2b5078557d91315e31fb29b9462/ofl/nanumgothic/OFL.txt",
+      "sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-gf-nanumgothic/METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/1c96438dec81b2b5078557d91315e31fb29b9462/ofl/nanumgothic/METADATA.pb",
+      "sha256": "ebbadfce72d5588ebc69520b5dfe1a34d849b2c95d8f0b71b82e11c6c8e8d37c",
+      "firstLine": "license: \"OFL\""
+    },
+    {
+      "path": "dl-gf-nanummyeongjo/OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/f12cf9db03e887b61a34ead809ec1b632bd013b5/ofl/nanummyeongjo/OFL.txt",
+      "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-gf-nanummyeongjo/METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/f12cf9db03e887b61a34ead809ec1b632bd013b5/ofl/nanummyeongjo/METADATA.pb",
+      "sha256": "9b5fb78ccdc8097d94ab915a5feba1fd3436520ab620aefe73eea10e29da709f",
+      "firstLine": "license: \"OFL\""
+    },
+    {
+      "path": "dl-gf-notosanskr/OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/b38c5c93af322c45f633e17ac440ec1e6c94d489/ofl/notosanskr/OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-gf-notosanskr/METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/b38c5c93af322c45f633e17ac440ec1e6c94d489/ofl/notosanskr/METADATA.pb",
+      "sha256": "9b8b27c0dd1adbb0057d1fbe9534207ab3606114ace6755453d14668912471a1",
+      "firstLine": "license: \"OFL\""
+    },
+    {
+      "path": "dl-noto-cjk/LICENSE",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/LICENSE",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License,"
+    },
+    {
+      "path": "dl-source-han-sans/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/2.005R/LICENSE.txt",
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License,"
+    },
+    {
+      "path": "dl-source-han-serif/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/2.003R/LICENSE.txt",
+      "sha256": "9ff5bb567e1b92c801fc1069e5fbf992ff8efccacb9db94e5959a5b3ba9bb903",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License,"
+    },
+    {
+      "path": "dl-ibm-plex-sans-kr/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/IBM/plex/%40ibm/plex-sans-kr%401.1.0/LICENSE.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-gf-ibmplexsanskr/OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/88729e1588acb77b1453390d2769f5a21bb22db1/ofl/ibmplexsanskr/OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    {
+      "path": "dl-gf-ibmplexsanskr/METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/88729e1588acb77b1453390d2769f5a21bb22db1/ofl/ibmplexsanskr/METADATA.pb",
+      "sha256": "424565c06562f8fecab4cc94a4260d34d6895efbc1d7cad00bdaf9ddea066e79",
+      "firstLine": "license: \"OFL\""
+    },
+    {
+      "path": "dl-noto-cjk-serif2003/x/LICENSE",
+      "url": "(zip-noto-serif-kr-2.003 안 LICENSE)",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License,"
+    },
+    {
+      "path": "dl-suit-2.0.5/LICENSE",
+      "url": "https://raw.githubusercontent.com/sun-typeface/SUIT/v2.0.5/LICENSE",
+      "sha256": "30d101ee3c35ef629d622d933d261a27b2f60223e0a3b0f36791e569c2b9daa9",
+      "firstLine": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    }
+  ],
+  "notObtained": [
+    {
+      "what": "Times New Roman 의 다른 파일",
+      "why": "공개 라이선스 배포본이 없음(Monotype 상용 글꼴). en-times 의 \"같은 디자인 다른 파일\" 집단은 비어 있음"
+    },
+    {
+      "what": "Google Fonts 의 Noto Sans KR 정적판",
+      "why": "Google Fonts 저장소(ofl/notosanskr)에는 가변판 NotoSansKR[wght].ttf 하나만 있음 — 정적판은 noto-cjk 공식 저장소의 SubsetOTF 로 대신"
+    }
+  ],
+  "notUsed": [
+    {
+      "what": "Pretendard 1.3.9 web/static/woff/Pretendard-Regular.woff",
+      "why": "woff2 하나만 웹 포장 대표로 씀(같은 판의 같은 TTF 를 감싼 것)"
+    },
+    {
+      "what": "Source Han Sans 묶음의 Regular 외 굵기",
+      "why": "이웃 굵기는 Noto Sans KR 정적판(Medium·DemiLight·Light)으로 봄"
+    },
+    {
+      "what": "(수정 1차) Source Han Serif K(08 묶음, 139MB)·SUIT 가변판·woff2·IBM Plex 의 다른 굵기",
+      "why": "KR 부분집합(13 묶음)과 정적 OTF/TTF 로 충분 — 검증 집합의 variant 는 형식·판이 다른 정적 파일로 잡음"
+    }
+  ]
+}

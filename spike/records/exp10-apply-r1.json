@@ -1,0 +1,2298 @@
+{
+ "note": "1A-2 Task 1 수정 1차: commit aa35691 의 상수로 exp10 apply 를 돌린 결과(spike/out/exp10 에서 옮김, 값은 그대로).",
+ "constantsCommit": "aa35691",
+ "results": {
+  "at": "2026-12-03T10:38:17.043Z",
+  "checks": [
+   {
+    "name": "위치 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 en-times",
+    "status": "PASS",
+    "detail": "줄 글자 27개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (1:계) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0047pt (4:은) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0062pt (4:은) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 en-times",
+    "status": "PASS",
+    "detail": "줄 글자 28개 원점 차 최대 0.0521pt (27:.) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (3:지) 허용 0.1pt"
+   },
+   {
+    "name": "위치 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "줄 글자 13개 원점 차 최대 0.0000pt (null) 허용 0.1pt"
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 poppler@150 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 mac@1600 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp4 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp4 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp4 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp4 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp4 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp4 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp5 ko-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp5 ko-nanummyeongjo",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp5 ko-pretendard",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp5 en-times",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp5 ko-chrome-nanumgothic",
+    "status": "PASS",
+    "detail": "NOT_VISIBLE "
+   },
+   {
+    "name": "판정 pdfjs@300 exp5 ko-chrome-pretendard",
+    "status": "PASS",
+    "detail": "VISIBLE alignedResidual 0.0917 (기준 0.0467576 밖)"
+   },
+   {
+    "name": "기대 칸: pdfjs exp5 ko-chrome-pretendard = VISIBLE",
+    "status": "PASS",
+    "detail": "pdfjs@300 VISIBLE alignedResidual 0.0917 (기준 0.0467576 밖)"
+   }
+  ]
+ },
+ "cells": [
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    117,
+    114,
+    167,
+    151
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    117,
+    114,
+    167,
+    151
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    117,
+    114,
+    163,
+    152
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    249,
+    113,
+    297,
+    150
+   ],
+   "wordText": "mert",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    130,
+    140,
+    180,
+    177
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    130,
+    140,
+    176,
+    177
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    171,
+    114,
+    221,
+    151
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    172,
+    114,
+    222,
+    151
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 0.9999691310387405,
+    "strokeRatio": 0.9986023801265036,
+    "centroidShiftPx": 0.5187446621987963,
+    "bboxDiffPx": 0.7143740862257957,
+    "diffPixels": 390,
+    "shapeDiff": 0.11893353688889816,
+    "alignedResidual": 0.07689081564709578,
+    "alignShiftPx": 0.5
+   },
+   "box": [
+    166,
+    114,
+    212,
+    152
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 0.9999789007279248,
+    "strokeRatio": 0.9990656374906037,
+    "centroidShiftPx": 0.3543476011651587,
+    "bboxDiffPx": 0.7511929594687246,
+    "diffPixels": 390,
+    "shapeDiff": 0.10825733850351155,
+    "alignedResidual": 0.06760484141092321,
+    "alignShiftPx": 0.3125
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 0.9999163755296216,
+    "strokeRatio": 1.0010826043769432,
+    "centroidShiftPx": 0.055395835164646946,
+    "bboxDiffPx": 0.25086448159184727,
+    "diffPixels": 97,
+    "shapeDiff": 0.0333858764947689,
+    "alignedResidual": 0.015734834300475287,
+    "alignShiftPx": 0
+   },
+   "box": [
+    249,
+    113,
+    336,
+    150
+   ],
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "inkRatio": 0.9999163755296216,
+    "strokeRatio": 1.0010826043769432,
+    "centroidShiftPx": 0.055395835164646946,
+    "bboxDiffPx": 0.25086448159184727,
+    "diffPixels": 97,
+    "shapeDiff": 0.0333858764947689,
+    "alignedResidual": 0.015734834300475287,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    184,
+    140,
+    234,
+    177
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "poppler",
+   "config": "poppler@150",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 0.9849911579329212,
+    "strokeRatio": 0.9941249072218848,
+    "centroidShiftPx": 0.2910292332902855,
+    "bboxDiffPx": 0.07616086857308346,
+    "diffPixels": 173,
+    "shapeDiff": 0.11517004047753761,
+    "alignedResidual": 0.036544677794370616,
+    "alignShiftPx": 0
+   },
+   "box": [
+    179,
+    140,
+    225,
+    177
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 0.9899457292130736,
+    "strokeRatio": 0.9962253187953017,
+    "centroidShiftPx": 0.08940197433422852,
+    "bboxDiffPx": 0.13261320445477764,
+    "diffPixels": 173,
+    "shapeDiff": 0.04560126983133705,
+    "alignedResidual": 0.024591675782939425,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    106,
+    103,
+    152,
+    138
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    106,
+    103,
+    153,
+    138
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    106,
+    104,
+    149,
+    139
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    227,
+    103,
+    271,
+    137
+   ],
+   "wordText": "mert",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    118,
+    127,
+    164,
+    162
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    118,
+    127,
+    161,
+    162
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    156,
+    103,
+    202,
+    138
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    157,
+    103,
+    203,
+    138
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    152,
+    104,
+    194,
+    139
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    227,
+    103,
+    307,
+    137
+   ],
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    167,
+    127,
+    213,
+    162
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "mac",
+   "config": "mac@1600",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "weight",
+    "size5",
+    "gothic",
+    "oneglyph"
+   ],
+   "metrics": {
+    "inkRatio": 0.9976703849816352,
+    "strokeRatio": 1.0049490666766612,
+    "centroidShiftPx": 0.7201478939220932,
+    "bboxDiffPx": 0.5026463047970111,
+    "diffPixels": 362,
+    "shapeDiff": 0.16488609460052217,
+    "alignedResidual": 0.0818638181890791,
+    "alignShiftPx": 0.7315437444199766
+   },
+   "box": [
+    163,
+    127,
+    206,
+    162
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 0.9982674237729693,
+    "strokeRatio": 1.0036404276237774,
+    "centroidShiftPx": 0.5304578261680595,
+    "bboxDiffPx": 0.42330694486113174,
+    "diffPixels": 362,
+    "shapeDiff": 0.20327756810739714,
+    "alignedResidual": 0.10620099072361393,
+    "alignShiftPx": 0.26516504294495535
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    235,
+    230,
+    332,
+    300
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    235,
+    230,
+    333,
+    300
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    235,
+    231,
+    325,
+    301
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    499,
+    228,
+    593,
+    298
+   ],
+   "wordText": "mert",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    261,
+    282,
+    358,
+    352
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    261,
+    282,
+    350,
+    352
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    343,
+    230,
+    440,
+    300
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 0.9995210436686535,
+    "strokeRatio": 1.0008207323052034,
+    "centroidShiftPx": 0.08196560884494611,
+    "bboxDiffPx": 0.2569769138364535,
+    "diffPixels": 249,
+    "shapeDiff": 0.029348116761437757,
+    "alignedResidual": 0.02024505736507493,
+    "alignShiftPx": 0
+   },
+   "box": [
+    345,
+    230,
+    443,
+    300
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1.000468686392561,
+    "strokeRatio": 1.0004826912613014,
+    "centroidShiftPx": 0.16161917682174134,
+    "bboxDiffPx": 0.24548950438959594,
+    "diffPixels": 415,
+    "shapeDiff": 0.03308319986151592,
+    "alignedResidual": 0.022852145344423872,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    334,
+    231,
+    423,
+    301
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 0.9996514254556784,
+    "strokeRatio": 1.0010437917904562,
+    "centroidShiftPx": 0.06703731059026484,
+    "bboxDiffPx": 0.003994953730114048,
+    "diffPixels": 174,
+    "shapeDiff": 0.015870148017855634,
+    "alignedResidual": 0.007720251329050378,
+    "alignShiftPx": 0
+   },
+   "box": [
+    499,
+    228,
+    671,
+    298
+   ],
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "inkRatio": 0.9996514254556784,
+    "strokeRatio": 1.0010437917904562,
+    "centroidShiftPx": 0.06703731059026484,
+    "bboxDiffPx": 0.003994953730114048,
+    "diffPixels": 174,
+    "shapeDiff": 0.015870148017855634,
+    "alignedResidual": 0.007720251329050378,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    369,
+    282,
+    466,
+    352
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs",
+   "config": "pdfjs@300",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "VISIBLE",
+   "reasons": [
+    "alignedResidual 0.0917 (기준 0.0467576 밖)"
+   ],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1.2012636493651876,
+    "strokeRatio": 1.181541776545792,
+    "centroidShiftPx": 0.6839154041430066,
+    "bboxDiffPx": 0.7321702567668424,
+    "diffPixels": 808,
+    "shapeDiff": 0.1036153606628155,
+    "alignedResidual": 0.09173068045456477,
+    "alignShiftPx": 0.875
+   },
+   "box": [
+    360,
+    282,
+    449,
+    352
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1.13596264599817,
+    "strokeRatio": 1.1235216063034985,
+    "centroidShiftPx": 2.3971148480744744,
+    "bboxDiffPx": 0.654810836393807,
+    "diffPixels": 808,
+    "shapeDiff": 0.4246752948111167,
+    "alignedResidual": 0.07909270223175306,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp4",
+   "id": "ko-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    235,
+    230,
+    332,
+    300
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp4",
+   "id": "ko-nanummyeongjo",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    235,
+    230,
+    333,
+    300
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp4",
+   "id": "ko-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    235,
+    231,
+    325,
+    301
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp4",
+   "id": "en-times",
+   "span": "mert",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    499,
+    228,
+    593,
+    298
+   ],
+   "wordText": "mert",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp4",
+   "id": "ko-chrome-nanumgothic",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    261,
+    282,
+    358,
+    352
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp4",
+   "id": "ko-chrome-pretendard",
+   "span": "약계",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    261,
+    282,
+    350,
+    352
+   ],
+   "wordText": "약계",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp5",
+   "id": "ko-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    343,
+    230,
+    440,
+    300
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp5",
+   "id": "ko-nanummyeongjo",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1.0003550514351178,
+    "strokeRatio": 1.0003402582866177,
+    "centroidShiftPx": 0.013870524701431509,
+    "bboxDiffPx": 0.010615703221674266,
+    "diffPixels": 2,
+    "shapeDiff": 0.0033381273295466957,
+    "alignedResidual": 0.0010608496497746989,
+    "alignShiftPx": 0
+   },
+   "box": [
+    345,
+    230,
+    443,
+    300
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1.0003786520656643,
+    "strokeRatio": 1.0002688828423478,
+    "centroidShiftPx": 0.016486025000588836,
+    "bboxDiffPx": 0.025675589368063356,
+    "diffPixels": 5,
+    "shapeDiff": 0.003623391050872121,
+    "alignedResidual": 0.0015777672802684236,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp5",
+   "id": "ko-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 0.9998764249745127,
+    "strokeRatio": 0.9997917952314548,
+    "centroidShiftPx": 0.007137899090595629,
+    "bboxDiffPx": 0.0139245916431463,
+    "diffPixels": 1,
+    "shapeDiff": 0.00205668535352556,
+    "alignedResidual": 0.0011558269989220967,
+    "alignShiftPx": 0
+   },
+   "box": [
+    334,
+    231,
+    423,
+    301
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 0.999934391984275,
+    "strokeRatio": 0.999863594563884,
+    "centroidShiftPx": 0.014860359159488735,
+    "bboxDiffPx": 0.025886742864358325,
+    "diffPixels": 3,
+    "shapeDiff": 0.0026959136217773816,
+    "alignedResidual": 0.0014836099239315713,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp5",
+   "id": "en-times",
+   "span": "JUMBO",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 0.9998345936828765,
+    "strokeRatio": 0.9998406108647239,
+    "centroidShiftPx": 0.07855233427325665,
+    "bboxDiffPx": 0.12619856866001555,
+    "diffPixels": 621,
+    "shapeDiff": 0.01642901612360986,
+    "alignedResidual": 0.010361475094970882,
+    "alignShiftPx": 0.0625
+   },
+   "box": [
+    499,
+    228,
+    671,
+    298
+   ],
+   "wordText": "JUMBO",
+   "wordMetrics": {
+    "inkRatio": 0.9998345936828765,
+    "strokeRatio": 0.9998406108647239,
+    "centroidShiftPx": 0.07855233427325665,
+    "bboxDiffPx": 0.12619856866001555,
+    "diffPixels": 621,
+    "shapeDiff": 0.01642901612360986,
+    "alignedResidual": 0.010361475094970882,
+    "alignShiftPx": 0.0625
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp5",
+   "id": "ko-chrome-nanumgothic",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "box": [
+    369,
+    282,
+    466,
+    352
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1,
+    "strokeRatio": 1,
+    "centroidShiftPx": 0,
+    "bboxDiffPx": 0,
+    "diffPixels": 0,
+    "shapeDiff": 0,
+    "alignedResidual": 0,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  },
+  {
+   "engine": "pdfjs-ff1",
+   "config": "pdfjs-ff1@300",
+   "exp": "exp5",
+   "id": "ko-chrome-pretendard",
+   "span": "해지",
+   "verdict": "NOT_VISIBLE",
+   "reasons": [],
+   "errors": [],
+   "limits": [
+    "gothic"
+   ],
+   "metrics": {
+    "inkRatio": 1.0163931813926437,
+    "strokeRatio": 1.0136818360770306,
+    "centroidShiftPx": 0.3060122096197047,
+    "bboxDiffPx": 0.19182372574055506,
+    "diffPixels": 102,
+    "shapeDiff": 0.060445920023199054,
+    "alignedResidual": 0.008124086287075397,
+    "alignShiftPx": 0
+   },
+   "box": [
+    360,
+    282,
+    449,
+    352
+   ],
+   "wordText": "해지은",
+   "wordMetrics": {
+    "inkRatio": 1.0110743312341892,
+    "strokeRatio": 1.009283426498253,
+    "centroidShiftPx": 0.04379518265926777,
+    "bboxDiffPx": 0.05352878538302974,
+    "diffPixels": 102,
+    "shapeDiff": 0.01491244454837228,
+    "alignedResidual": 0.005506674249774179,
+    "alignShiftPx": 0
+   },
+   "wordStatus": "OK"
+  }
+ ]
+}

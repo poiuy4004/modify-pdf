@@ -1,0 +1,37 @@
+/* 확인 창 「남을 곳」 절(5단계 B3 과제 15). 움직임(전환·애니메이션)은 두지 않는다 — prefers-reduced-motion 에서도 그대로 정적이다 */
+.redact-remnants {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  line-height: 1.5;
+}
+
+.redact-remnants__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.redact-remnants__title {
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: 500;
+}
+
+.redact-remnants__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* 켜진 토글: 테두리로 켜짐을 보인다(글자색은 그대로 — 대비 유지) */
+.redact-remnants__actions .btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.redact-remnants__side {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}

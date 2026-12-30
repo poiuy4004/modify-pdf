@@ -1,0 +1,16 @@
+/* 썸네일 패널 위의 작업 줄(.toolbar 의 묶음·버튼 모양을 그대로 쓴다). 패널 폭(--sidebar-width)을 넘으면 묶음째 다음 줄로 */
+.page-actions {
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: var(--space-1);
+  min-height: calc(var(--control-height) + 2 * var(--space-1));
+  padding: var(--space-1) var(--space-2);
+  border-bottom: 1px solid var(--border);
+  box-sizing: border-box;
+}
+
+/* 여는 중의 자리표시(PageActionBarPlaceholder): 실제 막대를 그대로 그리되 내용을 숨긴다 — 높이를 따로 정하지 않는다(과제 15 검토 B-10) */
+.page-actions--placeholder > * {
+  visibility: hidden;
+}

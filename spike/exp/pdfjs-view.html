@@ -1,0 +1,153 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>loading</title>
+<style>
+  body { margin: 0; font: 12px monospace; background: #fff; }
+  canvas { display: block; image-rendering: pixelated; }
+  .lab { margin: 2px 4px; font-weight: bold; }
+  pre { margin: 4px; white-space: pre-wrap; }
+  .sec { border-top: 2px solid #888; }
+</style>
+<!--
+  사용: /exp/pdfjs-view.html?f=<결과 PDF>&t=<정답 PDF>&o=<원문 PDF>[&ff=0|1][&wx=<x0pt>,<x1pt>]
+  - f 결과, t 정답, o 원문(바꾼 낱말 자리를 원문-정답 차이의 바깥 상자로 구한다).
+  - ff: getDocument 의 disableFontFace 를 명시(1=true, 0=false). 생략하면 PDF.js 기본값(웹 환경 false).
+  - wx: 바꾼 낱말 상자의 x 범위를 pt 로 직접 지정(줄 끝까지 이어지는 상자를 낱말 하나로 좁힐 때).
+  배율 150dpi, 300dpi 두 가지로 그려 비교하고, 바꾼 낱말 주변만 잘라 결과/정답/차이를 세로로 보여 준다.
+-->
+<pre id="stats">(대기)</pre>
+<div id="views"></div>
+<script type="module">
+  import * as pdfjs from '/node_modules/pdfjs-dist/build/pdf.mjs';
+  pdfjs.GlobalWorkerOptions.workerSrc = '/node_modules/pdfjs-dist/build/pdf.worker.mjs';
+
+  // 문턱은 미리 고정한다(결과를 본 뒤 바꾸지 않는다): 채널 차이 최댓값이 이 값 이하면 같다고 본다.
+  const THRESHOLDS = [0, 8];
+  const SCALES = [{ dpi: 150, scale: 150 / 72 }, { dpi: 300, scale: 300 / 72 }];
+  // 비교가 의미 있으려면 그림에 글자가 있어야 한다: 어두운 화소(회색값<128) 비율의 최소값.
+  const MIN_DARK_FRACTION = 0.0005;
+
+  const params = new URLSearchParams(location.search);
+  const options = {
+    cMapUrl: '/node_modules/pdfjs-dist/cmaps/',
+    standardFontDataUrl: '/node_modules/pdfjs-dist/standard_fonts/',
+    wasmUrl: '/node_modules/pdfjs-dist/wasm/',
+  };
+  if (params.has('ff')) options.disableFontFace = params.get('ff') === '1';
+
+  async function renderPdf(url, scale) {
+    const task = pdfjs.getDocument({ url, ...options });
+    const doc = await task.promise;
+    const page = await doc.getPage(1);
+    const viewport = page.getViewport({ scale });
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(viewport.width);
+    canvas.height = Math.round(viewport.height);
+    await page.render({ canvas, viewport }).promise;
+    const img = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height);
+    await task.destroy();
+    return { canvas, w: canvas.width, h: canvas.height, data: img.data };
+  }
+
+  // 알파를 흰 바탕에 합성한 채널값.
+  const chan = (d, i, k) => d[i + k] * (d[i + 3] / 255) + 255 * (1 - d[i + 3] / 255);
+  const gray = (d, i) => (chan(d, i, 0) + chan(d, i, 1) + chan(d, i, 2)) / 3;
+
+  function darkFraction(img) {
+    let n = 0;
+    for (let i = 0; i < img.data.length; i += 4) if (gray(img.data, i) < 128) n++;
+    return n / (img.w * img.h);
+  }
+  // 상자 안 먹물(255-회색값) 합과 가로 무게중심.
+  function ink(img, box) {
+    let sum = 0, sx = 0;
+    for (let y = box[1]; y <= box[3]; y++) for (let x = box[0]; x <= box[2]; x++) {
+      const v = 255 - gray(img.data, (y * img.w + x) * 4);
+      sum += v; sx += v * x;
+    }
+    return { sum: Math.round(sum), cx: sum ? +(sx / sum).toFixed(3) : null };
+  }
+  function diff(a, b, thr, ref, paint) {
+    let n = 0, inRef = 0, x0 = Infinity, y0 = Infinity, x1 = -1, y1 = -1;
+    let ox0 = Infinity, oy0 = Infinity, ox1 = -1, oy1 = -1, outside = 0;
+    for (let i = 0, px = 0; i < a.data.length; i += 4, px++) {
+      const d = Math.max(Math.abs(chan(a.data, i, 0) - chan(b.data, i, 0)), Math.abs(chan(a.data, i, 1) - chan(b.data, i, 1)), Math.abs(chan(a.data, i, 2) - chan(b.data, i, 2)));
+      const bad = d > thr;
+      if (paint) {
+        const g = Math.min(255, Math.round(gray(a.data, i) * 0.3 + 160));
+        paint[i] = bad ? 255 : g; paint[i + 1] = bad ? 0 : g; paint[i + 2] = bad ? 0 : g; paint[i + 3] = 255;
+      }
+      if (!bad) continue;
+      n++;
+      const x = px % a.w, y = (px - x) / a.w;
+      if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
+      if (ref && x >= ref[0] && x <= ref[2] && y >= ref[1] && y <= ref[3]) inRef++;
+      else { outside++; if (x < ox0) ox0 = x; if (x > ox1) ox1 = x; if (y < oy0) oy0 = y; if (y > oy1) oy1 = y; }
+    }
+    return { total: a.w * a.h, diff: n, bbox: n ? [x0, y0, x1, y1] : null, inChangedWordBox: inRef, outsideChangedWordBox: outside, outsideBbox: outside ? [ox0, oy0, ox1, oy1] : null };
+  }
+  function bboxOfDiff(a, b, thr) {
+    return diff(a, b, thr, null, null).bbox;
+  }
+
+  function addView(label, canvasOrData, w, h, crop, cssW) {
+    const [cx0, cy0, cx1, cy1] = crop;
+    const cw = cx1 - cx0 + 1, ch = cy1 - cy0 + 1;
+    const lab = document.createElement('div'); lab.className = 'lab'; lab.textContent = label;
+    const c = document.createElement('canvas');
+    c.width = cw; c.height = ch;
+    c.style.width = cssW + 'px'; c.style.height = Math.round(ch * cssW / cw) + 'px';
+    const ctx = c.getContext('2d');
+    ctx.imageSmoothingEnabled = false;
+    if (canvasOrData instanceof HTMLCanvasElement) ctx.drawImage(canvasOrData, cx0, cy0, cw, ch, 0, 0, cw, ch);
+    else { const tmp = document.createElement('canvas'); tmp.width = w; tmp.height = h; tmp.getContext('2d').putImageData(new ImageData(canvasOrData, w, h), 0, 0); ctx.drawImage(tmp, cx0, cy0, cw, ch, 0, 0, cw, ch); }
+    const v = document.getElementById('views');
+    v.append(lab, c);
+  }
+
+  const stats = { f: params.get('f'), t: params.get('t'), o: params.get('o'), disableFontFace: options.disableFontFace ?? '(기본)', thresholds: THRESHOLDS, minDarkFraction: MIN_DARK_FRACTION, valid: true, invalid: [], perScale: {} };
+  try {
+    for (const { dpi, scale } of SCALES) {
+      const result = await renderPdf(params.get('f'), scale);
+      const truth = await renderPdf(params.get('t'), scale);
+      const orig = await renderPdf(params.get('o'), scale);
+      const entry = { size: [result.w, result.h] };
+      if (result.w !== truth.w || result.h !== truth.h) {
+        stats.valid = false; stats.invalid.push(`${dpi}dpi 크기 불일치 결과 ${result.w}x${result.h} 정답 ${truth.w}x${truth.h}`);
+        stats.perScale[dpi] = entry; continue;
+      }
+      let ref = bboxOfDiff(orig, truth, 8); // 바꾼 낱말 자리
+      if (!ref) { stats.valid = false; stats.invalid.push(`${dpi}dpi 원문과 정답이 같아 바꾼 낱말 상자가 없음`); stats.perScale[dpi] = entry; continue; }
+      entry.changedWordBoxFull = ref;
+      if (params.has('wx')) { // pt 로 준 x 범위로 좁힌다.
+        const [a, b] = params.get('wx').split(',').map(Number);
+        ref = [Math.floor(a * scale), ref[1], Math.ceil(b * scale), ref[3]];
+      }
+      entry.changedWordBox = ref;
+      entry.darkFraction = { result: +darkFraction(result).toFixed(5), truth: +darkFraction(truth).toFixed(5) };
+      if (entry.darkFraction.result < MIN_DARK_FRACTION || entry.darkFraction.truth < MIN_DARK_FRACTION) {
+        stats.valid = false; stats.invalid.push(`${dpi}dpi 그림에 글자가 거의 없음 ${JSON.stringify(entry.darkFraction)}`);
+      }
+      const paint = new Uint8ClampedArray(result.data.length);
+      for (const thr of THRESHOLDS) entry[`thr${thr}`] = diff(result, truth, thr, ref, thr === 8 ? paint : null);
+      entry.inkInChangedWordBox = { result: ink(result, ref), truth: ink(truth, ref) };
+      const ob = entry.thr8.outsideBbox;
+      if (ob) entry.inkInOutsideBbox = { box: ob, result: ink(result, ob), truth: ink(truth, ob) };
+      // 화면: 바꾼 낱말 주변만 잘라 결과/정답/차이를 보인다.
+      const s = dpi / 150;
+      const crop = [Math.max(0, Math.round(ref[0] - 70 * s)), Math.max(0, Math.round(ref[1] - 12 * s)), Math.min(result.w - 1, Math.round(ref[0] + 400 * s)), Math.min(result.h - 1, Math.round(ref[3] + 12 * s))];
+      const cssW = 1200;
+      const sec = document.createElement('div'); sec.className = 'sec lab'; sec.textContent = `${dpi}dpi 바꾼 낱말 주변 확대 (결과 / 정답 / 차이)`;
+      document.getElementById('views').append(sec);
+      addView(`결과 ${dpi}dpi`, result.canvas, result.w, result.h, crop, cssW);
+      addView(`정답 ${dpi}dpi`, truth.canvas, truth.w, truth.h, crop, cssW);
+      addView(`차이(붉음=문턱 8 초과) ${dpi}dpi`, paint, result.w, result.h, crop, cssW);
+      stats.perScale[dpi] = entry;
+    }
+    document.getElementById('stats').textContent = JSON.stringify(stats);
+    document.title = stats.valid ? 'rendered' : 'uninformative';
+  } catch (e) {
+    document.title = 'error';
+    document.getElementById('stats').textContent = 'ERROR ' + String(e);
+  }
+</script>

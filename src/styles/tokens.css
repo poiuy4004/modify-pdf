@@ -1,0 +1,74 @@
+/* 디자인 토큰: 밝은 바탕의 차분한 업무 도구 */
+:root {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --border: #d9dce1;
+  /* 입력란 테두리: 테두리가 입력란을 알아보는 유일한 단서라 비문자 대비 3:1 이상(WCAG 1.4.11) — surface 3.35, bg 3.07.
+     나눔선·패널 테두리(--border, 1.37)는 장식이라 그대로 둔다 */
+  --control-border: #868d98;
+  --text: #1c1f24;
+  --text-muted: #5b626d;
+  --accent: #1f5fd1;
+  --on-accent: #ffffff;
+  --danger: #b3261e;
+  --warn-bg: #fff4d6;
+  --warn-text: #6b4a00;
+  --skeleton: #e6e8ec;
+  /* 찾기 강조: 캔버스 글자가 비치게 반투명. 선택 색(--text-selection, 파랑)과 다른 노랑·주황 */
+  --find: color-mix(in srgb, #ffd43b 50%, transparent);
+  --find-current: color-mix(in srgb, #ff8c00 60%, transparent);
+  /* 현재 일치의 밑줄: 색만으로 구분하지 않게(노랑·주황 대비가 약 1.4:1). 흰 바탕 위 짙은 주황 */
+  --find-current-line: #b54708;
+  --text-selection: color-mix(in srgb, var(--accent) 30%, transparent); /* 글자층 선택 강조: 캔버스 글자가 비치게 반투명 */
+
+  /* 기기에 있는 글꼴만 쓴다(내려받지 않음) */
+  --font: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+
+  --radius: 6px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+
+  --focus-ring-width: 2px;
+  --focus-ring: var(--focus-ring-width) solid var(--accent);
+
+  /* 크기 */
+  --control-height: 36px;
+  --control-height-lg: 44px;
+  --icon-size: 20px;
+  --icon-size-lg: 48px;
+  --spinner-size: 24px;
+  --progress-height: 8px;
+  --panel-width: 520px;
+  --content-width: 720px;
+  --zone-min-height: 320px;
+
+  /* 편집 화면 */
+  --toolbar-height: 48px;
+  --find-bar-width: 400px;
+  --find-count-width: 64px; /* 찾기 개수("12 / 345")가 값에 따라 흔들리지 않는 최소 폭 */
+  --zoom-label-width: 64px; /* 도구 모음의 배율 표시("400%")가 값에 따라 흔들리지 않는 폭 */
+  --sidebar-width: 200px;
+  --thumb-width: 132px; /* 썸네일 폭. page-layout.ts 의 THUMB_WIDTH_PX 와 같은 값 */
+  --props-width: 240px;
+  --page-shadow: 0 1px 3px rgb(28 31 36 / 18%); /* 문서 쪽의 그림자: 회색 바탕 위에 종이처럼 */
+  --page-max-width: 816px; /* 배율 100% 의 A4·Letter 폭 근처. 문서 영역보다 넓으면 줄어든다 */
+  --dialog-width: 400px;
+  --backdrop: rgb(28 31 36 / 45%);
+  --shadow: 0 8px 32px rgb(28 31 36 / 20%);
+  --info-bg: #eef3fc;
+  --info-text: #1c3f80;
+
+  /* 상태 표현 */
+  --disabled-opacity: 0.55;
+  --busy-opacity: 0.75;
+  --hover-brightness: 0.92;
+  --hover-tint: color-mix(in srgb, currentColor 12%, transparent); /* 쓰는 요소의 글자색으로 계산된다 */
+  --shimmer-duration: 1.4s;
+}

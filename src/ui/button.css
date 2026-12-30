@@ -1,0 +1,71 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-height);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--font-size-md);
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--bg);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"]:not(.btn--busy) {
+  cursor: not-allowed;
+  opacity: var(--disabled-opacity);
+}
+
+.btn--primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn--primary:hover:not(:disabled) {
+  background: var(--accent);
+  filter: brightness(var(--hover-brightness));
+}
+
+.btn--large {
+  min-height: var(--control-height-lg);
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--font-size-lg);
+}
+
+.btn {
+  position: relative;
+}
+
+/* 처리 중: 눌러지지 않는 모양. 포커스는 유지한다 */
+.btn--busy {
+  cursor: progress;
+  opacity: var(--busy-opacity);
+}
+
+/* 스피너는 버튼 왼쪽 안쪽에 겹쳐 띄워 라벨 자리와 버튼 크기를 바꾸지 않는다 */
+.btn__spinner {
+  position: absolute;
+  left: var(--space-3);
+  top: 50%;
+  display: flex;
+  transform: translateY(-50%);
+}
+
+.btn--primary .btn__spinner {
+  --spinner-color: var(--on-accent);
+  --spinner-track: color-mix(in srgb, var(--on-accent) 35%, transparent);
+}
+
+/* 켜고 끄는 버튼(예: 암호 보기)의 켜진 상태 */
+.btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}

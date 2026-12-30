@@ -1,0 +1,157 @@
+/* 가리기 영역 층(5단계 B1 과제 11b — 계획 D21·D22). 쪽 상자를 꽉 채워 겹치고, 층 자체는 포인터를 받지 않는다.
+   영역 요소는 가리기 도구에서만 포인터를 받는다(커서 모양 — 누르기 처리는 쪽 요소의 도구 포인터가 자리로 계산한다) */
+.redact-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.redact-area {
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.redact-layer[data-active] .redact-area:not(.redact-area--preview) {
+  pointer-events: auto;
+  cursor: move;
+}
+
+.redact-layer[data-active] .redact-area--applied {
+  cursor: default;
+}
+
+/* 적용 전: 빗금 상자(아직 파일에 영향 없음 — 표시일 뿐). 글이 비쳐 보이도록 옅게 */
+.redact-area--pending {
+  border: 2px dashed var(--danger);
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--danger) 28%, transparent) 0 2px, transparent 2px 8px);
+}
+
+/* 적용 뒤: 테두리만(검은 상자는 가린 미리보기가 그린다) */
+.redact-area--applied {
+  border: 2px solid var(--danger);
+  box-shadow: 0 0 0 1px var(--surface);
+}
+
+/* 끄는 중의 모습 */
+.redact-area--preview {
+  border: 2px dashed var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.redact-area:focus {
+  outline: none;
+}
+
+.redact-area:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 calc(var(--focus-ring-width) + 4px) var(--surface);
+}
+
+/* 고른(포커스한) 영역은 키보드 포커스가 아니어도(누름으로 고름) 고른 표시 */
+.redact-area--pending:focus,
+.redact-area--applied:focus {
+  border-style: solid;
+  border-color: var(--accent);
+}
+
+/* 막힘 표시: 오른쪽 위 작은 원(까닭은 목록·aria-describedby) */
+.redact-area__mark {
+  position: absolute;
+  top: -9px;
+  right: -9px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--danger);
+  color: var(--on-accent);
+  font: 700 12px/18px var(--font);
+  text-align: center;
+  pointer-events: none;
+}
+
+/* 꼭짓점 손잡이: 고른 적용 전 영역에만 보인다. 누르기 맞추기는 자리 계산(REDACT_HANDLE_PX)이라 요소는 모양과 커서만 */
+.redact-area__handle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  box-sizing: border-box;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  display: none;
+}
+
+.redact-area:focus .redact-area__handle {
+  display: block;
+}
+
+.redact-area__handle--nw { left: 0; top: 0; cursor: nwse-resize; }
+.redact-area__handle--ne { left: 100%; top: 0; cursor: nesw-resize; }
+.redact-area__handle--se { left: 100%; top: 100%; cursor: nwse-resize; }
+.redact-area__handle--sw { left: 0; top: 100%; cursor: nesw-resize; }
+
+/* 「이 쪽의 가리기」 목록(속성 패널) */
+.redact-list {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.redact-list__items {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.redact-list__line {
+  display: flex;
+  gap: var(--space-1);
+}
+
+/* 좁은 패널(240px)에서 [적용 되돌리기] 옆에 남는 폭이 모자라면 상태 글이 글자 단위로 세로로 꺾이지 않고 통째로 다음 줄에 간다(과제 14 보류 항목) */
+.redact-list__row {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: var(--space-2);
+  row-gap: 0;
+  min-width: 0;
+  text-align: start;
+}
+
+.redact-list__row > span {
+  white-space: nowrap;
+}
+
+.redact-list__remove {
+  flex: 0 0 auto;
+}
+
+.redact-list__status--blocked {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.redact-list__reason {
+  margin: var(--space-1) 0 0;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+@media (forced-colors: active) {
+  .redact-area--pending,
+  .redact-area--applied,
+  .redact-area--preview {
+    border-color: CanvasText;
+    background: none;
+  }
+
+  .redact-area__mark {
+    background: CanvasText;
+    color: Canvas;
+  }
+}

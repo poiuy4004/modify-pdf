@@ -1,0 +1,7 @@
+/* 복사 빠진 쪽 안내: 문서 영역 아래 가운데에 떠 있는 묶음(.doc-floats — Editor.css) 안에 든다(배치를 밀지 않는다).
+   창이 아니라 문서 영역 기준이라 좁은 창에서도 썸네일·속성 칸을 덮지 않는다(최종 검토 F12). 모양은 .notice(DiagnosisBanner.css) */
+.copy-gap {
+  width: min(var(--content-width), 100%);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

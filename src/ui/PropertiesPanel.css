@@ -1,0 +1,192 @@
+/* 속성 패널(aside.editor__props — 자리·접기는 Editor.css). 안: 제목(+좁은 창의 [닫기]), 막힌 까닭, 숫자 칸 두 줄 격자, 단추 줄 */
+.props__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+/* [닫기]: 좁은 창에서 겹쳐 뜬 패널에만 보인다(Editor.css 의 좁은 창 규칙). 누르는 자리는 도구 모음 버튼 크기, 그림은 안내의 닫기(.notice__close)와 같다 */
+.props__close {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--control-height);
+  height: var(--control-height);
+  padding: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.props__close svg {
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
+.props__close:hover {
+  background: var(--hover-tint);
+}
+
+/* 접혀 있을 때의 안내 한 줄 */
+.props__empty {
+  margin-top: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.props__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* 제목 위계(검토 Minor 7): 패널 제목 h2 「속성」(Editor.css .editor__props-title)이 개체·도구 이름 h3 보다 크고 진하게 보인다 */
+.props__heading {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.props__reason {
+  padding: var(--space-2);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-size: var(--font-size-sm);
+}
+
+.props__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2) var(--space-3);
+}
+
+.props__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.props__label {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.props__control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* 입력란 모양은 쪽 번호 입력란(PageIndicator.css)과 같다 */
+.props__input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: var(--control-height);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--font-size-md);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* 읽기 전용(보기 전용·끼워 넣는 중): 값은 정보라 글자는 흐린 글자색(대비 6.15:1)으로 두고, 테두리만 옅게(검토 Minor 8) */
+.props__input:read-only {
+  cursor: not-allowed;
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+
+/* 단위: 값에 따라 칸 폭이 흔들리지 않게 고정 폭 */
+.props__unit {
+  flex: none;
+  min-width: 2ch;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.props__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.props__btn {
+  padding: var(--space-1) var(--space-3);
+}
+
+/* 순서 단추 넷은 2×2(240px 패널에서 3+1 로 꺾이지 않게 — 검토 Minor 6) */
+.props__actions--order {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* 이미지 줄(과제 14): 비율 고정 칸과 안내 */
+.props__image {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.props__check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.props__check input[aria-disabled="true"] {
+  opacity: var(--disabled-opacity);
+}
+
+.props__hint {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* 글 편집 요약(4단계 A 과제 14): 갈래별 곳 수, 편집 표시 보기, 쪽별 목록(누르면 그 쪽으로) */
+.props__lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.props__body .props__lines {
+  margin-top: 0;
+}
+
+.props__lines-text {
+  margin: 0;
+  font-size: var(--font-size-sm);
+}
+
+.props__lines-pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.props__lines-page {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.props__lines-more {
+  align-self: center;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}

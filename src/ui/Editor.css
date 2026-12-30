@@ -1,0 +1,222 @@
+.editor {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr); /* 머리줄은 한 줄이면 --toolbar-height, 두 줄로 꺾이면 그만큼(아래 .editor__toolbar) */
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr) var(--props-width);
+  height: 100%;
+}
+
+/* 머리줄: 문서 이름·배지·도구 모음. 이름이 8em 보다 좁아져야 할 만큼 창이 좁으면(도구 모음은 다른 파일 열기 포함 약 560px)
+   도구 모음이 아랫줄로 꺾이고 이름이 윗줄 전체를 쓴다(긴 이름은 말줄임). 전에는 한 줄에 고정이라 이름이 700px 에서 61px,
+   640px(1280px 노트북 200% 확대)에서 1px, 배지가 있는 문서는 861px 에서 9px 로 줄어 사라졌다.
+   줄바꿈 판정은 이름의 flex-basis(8em) 로 한다 — 이름의 원래 폭(max-content)으로 판정하면 긴 이름은 넓은 창에서도 꺾인다 */
+.editor__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  min-height: var(--toolbar-height);
+  padding: var(--space-1) var(--space-4);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.editor__title {
+  flex: 1 1 8em;
+  min-width: 0;
+  overflow: hidden;
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.editor__title:focus {
+  outline: none; /* 화면 전환을 알리는 포커스라 표시선을 두지 않는다 */
+}
+
+.editor__badge {
+  flex: none;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-size: var(--font-size-sm);
+}
+
+.editor__muted {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* 도구 모음 자리: 오른쪽 끝에 두고(꺾여 아랫줄에 가도), 도구 모음 폭 아래로는 줄지 않는다 — 줄어들면 도구 모음이 왼쪽으로
+   넘쳐 이름·배지 위에 겹친다(700px 창에서 확인했던 문제) */
+.editor__tools {
+  display: flex;
+  flex: none;
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
+/* 아주 좁은 창(1024px 창을 200% 확대 = 512px 등): 문서 도구 모음(약 603px)이 창보다 넓어 가로로 넘쳤다(과제 19 측정 — 문서 폭 619px).
+   묶음째 다음 줄로 꺾는다. 단추 차례(DOM)와 ←·→ 옮기기는 그대로라 키보드 길은 같다. 640px 이상에서는 한 줄에 들어 이 규칙이 닿지 않는다 */
+@media (max-width: 639px) {
+  .editor__tools {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .editor__tools > .toolbar {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    row-gap: var(--space-1);
+  }
+}
+
+/* 넣기 도구 줄(3단계 과제 11): 머리줄의 아랫줄 전체(계획 결정 27 — "문서 도구" 아래 줄). 도구가 많아 창이 좁으면 줄 안에서 꺾인다 */
+.editor__insert {
+  display: flex;
+  flex: 1 0 100%;
+  min-width: 0;
+}
+
+/* 왼쪽 칸: 위에 작업 줄(PageActionBar), 아래를 썸네일 목록이 채운다 */
+.editor__thumbs {
+  grid-row: 2;
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden; /* 스크롤은 썸네일 목록(.thumbs-pane) 안에서만 */
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+}
+
+/* 가운데: 위에 안내(있을 때), 그 아래를 문서 영역이 채운다. 스크롤은 문서 영역 안에서만 한다 */
+.editor__main {
+  grid-row: 2;
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.editor__notices {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5) 0;
+}
+
+.editor__notices:empty {
+  display: none;
+}
+
+.editor__opening {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  overflow: hidden;
+  padding: var(--space-5);
+}
+
+/* 속성 패널(과제 11). 넓은 창에서는 오른쪽 칸의 폭을 늘 차지한다(조정자 판정) — 접혀도(data-collapsed: 고른 것 없음 + 선택 도구, 안내 한 줄만) 칸 폭을 0 으로 하지
+   않는다: 개체를 고르고 풀 때마다 문서 영역 폭이 바뀌면 쪽이 가로로 밀리고(맞춤이 켜져 있으면 배율이 바뀌어 다시 그린다), 누르고 끄는 중인
+   개체가 포인터 밑에서 빠진다(보고서 — 계획의 "너비 0" 과 다름). 칸 안이 넘치면 패널 안에서만 스크롤한다 */
+.editor__props {
+  grid-row: 2;
+  grid-column: 3;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--space-4);
+  border-left: 1px solid var(--border);
+  background: var(--surface);
+}
+
+/* 좁은 창(1400px 창을 200% 확대하면 700px): 오른쪽 칸을 없애 문서 영역과 찾기 막대가 쓸 폭을 남긴다. 속성 패널은 열릴 때만 문서 영역
+   오른쪽 위에 겹쳐 띄운다(문서 영역 폭은 그대로라 쪽이 밀리지 않는다). 확대 200% 에서도 숫자 칸(끌기 대신 키보드로 하는 길)을 쓸 수 있다.
+   [닫기]·패널 안 Esc 로 닫는다(PropertiesPanel). 접히면 화면에서 빠지되 제목·안내는 보조기기에 남는다 */
+@media (max-width: 860px) {
+  .editor {
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  }
+
+  .editor__props {
+    position: relative;
+    z-index: 2;
+    grid-column: 2;
+    justify-self: end;
+    width: min(var(--props-width), 100%);
+    box-shadow: var(--shadow);
+  }
+
+  .editor__props .props__close {
+    display: inline-flex;
+  }
+
+  .editor__props[data-collapsed="true"] {
+    width: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    box-shadow: none;
+  }
+}
+
+/* 아주 좁은 창(≤700px — 1400px 창 200% 확대 등): 오른쪽에 뜬 패널이 문서 영역을 약 180px 만 남겼다(620px 측정, 최종 검토 B.M5).
+   패널을 문서 영역 아래쪽에 문서 영역 폭 그대로, 높이는 절반까지만 띄운다 — 문서는 가로 폭을 다 쓰고 위 절반이 보인다.
+   가리는 개체는 세로로 밀어 보인다(usePanelReveal.ts SHEET_PANEL_QUERY) */
+@media (max-width: 700px) {
+  .editor__props {
+    align-self: end;
+    justify-self: stretch;
+    width: auto;
+    max-height: 50%;
+    border-top: 1px solid var(--border);
+    border-left: 0;
+  }
+
+  .editor__props[data-collapsed="true"] {
+    width: 0;
+    border: 0;
+  }
+}
+
+.editor__props-title {
+  color: var(--text);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
+
+/* 문서 영역 틀: 찾기 막대(FindBar.css)가 이 틀의 오른쪽 위에 뜬다 */
+.editor__doc {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* 문서 영역 아래 가운데에 뜨는 안내 묶음(복사 빠진 쪽 안내·편집 알림 줄): 쪽 배치를 밀지 않고, 썸네일·속성 칸을 덮지 않는다.
+   묶음 자체는 누름을 받지 않아(빈 자리 아래의 문서를 스크롤·선택할 수 있게) 안의 안내만 받는다 */
+.doc-floats {
+  position: absolute;
+  z-index: 1;
+  bottom: var(--space-5);
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: calc(100% - 2 * var(--space-5));
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.doc-floats > * {
+  pointer-events: auto;
+}

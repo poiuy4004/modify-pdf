@@ -1,0 +1,120 @@
+/* 문단 입력 칸(5단계 D 과제 14 — 계획 D22·D23). 자리·폭·높이·글자 크기는 ParagraphEditor.tsx 가 인라인으로 준다. 줄 층(pointer-events: none) 안에서 칸만 누르기를 받는다.
+   z-index 3: 양식 칸(1)·줄 입력 칸(2) 위(D23). 색·모서리·간격은 줄 입력 칸(LineEditor.css)과 같은 토큰만 쓴다 */
+.paragraph-editor {
+  position: absolute;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+/* 문단 상자의 왼쪽 세로줄(3px — 스펙 3.3, 표시와 같은 강조색) */
+.paragraph-editor__bar {
+  position: absolute;
+  top: 0;
+  left: -6px;
+  width: 3px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+/* 줄바꿈 없는 입력란: 상자 폭으로 흐른다. 바탕을 칠해 원래 글을 가린다(겹쳐 읽히지 않게). 포커스 색 1px 테두리는 상자 밖으로 */
+.paragraph-editor__input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 1px solid var(--accent);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font);
+  resize: none;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.paragraph-editor__input[readonly] { cursor: progress; }
+
+/* 끝낼 때의 미리보기: 다시 나눈 줄의 아래 변에 가는 가로줄(장식 — 포인터를 받지 않는다) */
+.paragraph-editor__flow { position: absolute; inset: 0; pointer-events: none; }
+
+.paragraph-editor__flow > span {
+  position: absolute;
+  height: 0;
+  border-top: 1px solid var(--accent);
+  opacity: 0.7;
+}
+
+/* 칸 아래 도구·안내·판정 자리 */
+.paragraph-editor__panel {
+  min-width: max-content;
+  max-width: 480px;
+  margin-top: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--page-shadow);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+}
+
+.paragraph-editor__btn {
+  min-height: 0;
+  padding: 2px var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.paragraph-editor__tools-note:empty { display: none; }
+
+.paragraph-editor__note {
+  margin: var(--space-1) 0 0;
+  color: var(--text-muted);
+}
+
+/* 판정 자리: 한 줄 높이를 미리 잡는다(판정이 바뀌어도 흔들리지 않는다). 스피너 자리는 늘 폭을 차지한다 */
+.paragraph-editor__verdict {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  min-height: 1.4em;
+  margin-top: var(--space-1);
+}
+
+.paragraph-editor__spin {
+  --spinner-size: 14px;
+  display: inline-flex;
+  flex: none;
+  width: var(--spinner-size);
+  height: var(--spinner-size);
+  margin-top: 2px;
+}
+
+/* 도구 줄(세로로 쌓음)·단추 줄·판정 글·겹침 알림: 접히는 가로 줄 */
+.paragraph-editor__panel[data-above] { position: absolute; bottom: 100%; left: 0; margin: 0 0 var(--space-1); } /* 쪽 아래 끝이면 칸 위에 */
+
+.paragraph-editor__tools,
+.paragraph-editor__buttons,
+.paragraph-editor__verdict-text,
+.paragraph-editor__overlap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+}
+
+.paragraph-editor__tools { flex-direction: column; align-items: stretch; }
+
+.paragraph-editor__verdict-text[data-refused],
+.paragraph-editor__overlap {
+  color: var(--danger);
+}
+
+/* 판정 중: 앞 판정은 흐리게 그대로(GC7) */
+.paragraph-editor__verdict-text[data-stale] { opacity: 0.6; }
+
+.paragraph-editor__overlap { margin-top: var(--space-1); }

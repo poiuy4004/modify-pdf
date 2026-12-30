@@ -1,0 +1,53 @@
+/* 끼워 넣는 중의 자리(과제 12). 목록 안의 빈 항목(.thumbs__insert-slot)이 높이를 잡고, 내용(.insert-row)은 목록 밖에서 그 위에 겹친다 */
+.thumbs__insert-slot {
+  height: var(--insert-row-height);
+  flex: none;
+}
+
+.insert-row {
+  position: absolute;
+  left: var(--space-2);
+  right: var(--space-2);
+  height: var(--insert-row-height);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-2);
+  border: 2px dashed var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: var(--font-size-sm);
+  z-index: 1;
+}
+
+/* 넣을 자리가 아직 붙지 않은 항목 뒤면(긴 문서를 막 열었을 때) 패널 위쪽에 붙여 보인다 */
+.insert-row[data-floating] {
+  position: sticky;
+  top: var(--space-2);
+  margin: 0 var(--space-2);
+}
+
+.insert-row__text {
+  margin: 0;
+  overflow: hidden;
+  color: var(--text);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.insert-row__step {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.insert-row__cancel {
+  align-self: flex-end;
+  min-height: 0;
+  height: 28px;
+  padding: 0 var(--space-3);
+}
+
+:root {
+  --insert-row-height: 136px;
+}

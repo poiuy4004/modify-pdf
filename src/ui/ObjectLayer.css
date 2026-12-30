@@ -1,0 +1,329 @@
+/* 개체 층(3단계 과제 12): 쪽 상자를 꽉 채워 겹친다. 층 자체는 포인터를 받지 않고(글자층의 글자 고르기가 그대로) 개체 요소·손잡이만 받는다.
+   z-index·transform 을 주지 않는다 — 형광펜 덧그리기의 곱하기 섞기가 쪽(캔버스) 위에서 섞이게(겹침 맥락을 새로 만들지 않는다) */
+.object-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* 넣기 도구가 켜진 동안(과제 13~16 이 처리를 잇는다) 쪽 위 커서 */
+.page:has(> .object-layer:not([data-tool="select"])) {
+  cursor: crosshair;
+}
+
+/* 끄는 동안 쪽 안의 글자 고르기를 막는다(포인터를 잡았으므로 다른 곳은 영향 없다) */
+.page:has(> .object-layer[data-dragging]) {
+  user-select: none;
+}
+
+.object-sketch,
+.object-sketch__image,
+.object-handles__outline,
+.object-handles__stem {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.object-handles__stem {
+  width: 100%;
+  height: 100%;
+}
+
+/* 형광펜: 엔진과 같은 곱하기 섞기(/BM /Multiply) */
+.object-sketch--multiply {
+  mix-blend-mode: multiply;
+}
+
+.object-sketch__image {
+  transform-origin: 50% 50%;
+}
+
+/* 개체 요소: 투명하게 경계를 덮는다. 누르기·포커스를 받는다 */
+.object-el {
+  position: absolute;
+  transform-origin: 50% 50%;
+  pointer-events: auto;
+  cursor: move;
+}
+
+.object-layer:not([data-tool="select"]) .object-el {
+  pointer-events: none;
+}
+
+/* 글자 표시는 누르기를 밑의 글자(span)에 넘긴다(과제 16 수정 1회차 — 조정자 판정): 고르기 도구에서 칠한 글자를 끌면 브라우저 글 선택이
+   시작되고, 3px 안에서 놓으면 개체 층이 그 표시를 고른다(object-gesture.ts pressesMarkText — 맞히기는 자리 계산이라 요소가 없어도 된다).
+   요소가 누르기를 받으면 글 선택이 시작되지 않는다(브라우저 확인에서 찾음). 키보드 포커스는 그대로 받는다 */
+.object-el[data-kind="mark"] {
+  pointer-events: none;
+}
+
+.object-el:focus {
+  outline: none;
+}
+
+/* 키보드 포커스: 두 겹(밝은 바깥 + 강조색) — 어떤 그림 위에서도 보인다 */
+.object-el:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 calc(var(--focus-ring-width) + 4px) var(--surface);
+}
+
+/* 끄는 동안에는 요소가 옛 자리에 남아 있다 — 포커스 고리가 옛 자리에 개체 윤곽처럼 남지 않게 숨긴다(놓으면 새 자리에서 다시 보인다) */
+.object-layer[data-dragging] .object-el:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+/* 테두리: 밝은 바탕선 위에 강조색 선 */
+.object-handles__under {
+  fill: none;
+  stroke: var(--surface);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.object-handles__over {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.object-handles__stem line {
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+/* 손잡이: 누를 자리 24px, 가운데 10px 네모(밝은 채움 + 강조색 테두리 + 밝은 바깥선) */
+.object-handle {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+  pointer-events: auto;
+}
+
+.object-layer[data-dragging] .object-handle {
+  pointer-events: none;
+}
+
+.object-handle::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  box-sizing: border-box;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 1px var(--surface);
+}
+
+.object-handle--rotate::after,
+.object-handle--end::after {
+  border-radius: 50%;
+}
+
+/* 영역 고르기 사각형 */
+.object-marquee {
+  position: absolute;
+  border: 1px solid var(--accent);
+  outline: 1px solid var(--surface);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .object-handles__under {
+    stroke: Canvas;
+  }
+
+  .object-handles__over,
+  .object-handles__stem line {
+    stroke: Highlight;
+  }
+
+  .object-handle::after {
+    background: Canvas;
+    border-color: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .object-marquee {
+    border-color: Highlight;
+    background: transparent;
+  }
+
+  .object-el:focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+/* 그림을 읽는 동안 놓일 자리의 스켈레톤(과제 14 — ImagePlaceholder). 덧그리기 그림과 같은 상자 계산이라 자리·크기가 같다 */
+.image-pending {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.image-pending .image-pending__box {
+  position: absolute;
+  box-sizing: border-box;
+  border-radius: 0;
+  transform-origin: 50% 50%;
+}
+
+/* 변환이 끝나 넣기를 기다리는 자리: 반짝이지 않는 면 */
+.image-pending .image-pending__box--ready {
+  background: var(--skeleton);
+}
+
+/* 텍스트 상자 덧그리기(과제 15 — sketch-text.tsx): 입력 칸과 같은 글자 상자(text-css.ts 가 자리·글꼴을 준다) */
+.object-sketch__text {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  white-space: pre-wrap;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+.object-sketch__text--empty {
+  border: 1px dashed var(--accent);
+}
+
+/* 기존 그림(5단계 A 과제 6 — ImageDrawElements·ImageDrawLayer). 층은 포인터를 받지 않고, 손잡이·실패 문구의 [다시 시도]만 받는다.
+   그림 요소는 키보드 전용이다(누르기는 자리 계산 — 글자 고르기를 막지 않는다) */
+.image-draw-elements,
+.image-draw-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.image-draw-el {
+  position: absolute;
+  transform-origin: 50% 50%;
+  pointer-events: none;
+}
+
+.image-draw-el:focus {
+  outline: none;
+}
+
+.image-draw-el:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 calc(var(--focus-ring-width) + 4px) var(--surface);
+}
+
+.image-draw__svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.image-draw__over {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+/* 끄는 동안·판정 동안: 그림 화소는 원래 자리 — 윤곽만 점선으로 따라간다(계획 D18) */
+.image-draw__over--moving {
+  stroke-dasharray: 5 3;
+}
+
+/* 놓으면 받을 수 없는 자리(클립 밖·바꿀 수 없음) */
+.image-draw__over--blocked {
+  stroke: var(--danger);
+}
+
+/* 그림이 걸린 클립 상자: 옮길 수 있는 범위를 옅게 */
+.image-draw__clip {
+  fill: color-mix(in srgb, var(--accent) 6%, transparent);
+  stroke: var(--accent);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  opacity: 0.7;
+}
+
+/* 고친 그림의 모서리 표시(계획 D19): 밝은 바탕선 위 강조색 2px */
+.image-draw__mark-under {
+  fill: none;
+  stroke: var(--surface);
+  stroke-width: 4;
+  stroke-linecap: square;
+}
+
+.image-draw__mark {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: square;
+}
+
+/* 누른 뒤 그림 목록을 읽지 못함: 누른 자리 아래 작은 상자(개정 1 D18′) */
+.image-list-failed {
+  position: absolute;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 4px 8px;
+  transform: translate(-50%, 8px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+@media (forced-colors: active) {
+  .image-draw__over,
+  .image-draw__mark {
+    stroke: Highlight;
+  }
+
+  .image-draw__mark-under {
+    stroke: Canvas;
+  }
+
+  .image-draw__over--blocked {
+    stroke: Mark;
+  }
+
+  .image-draw__clip {
+    fill: none;
+    stroke: Highlight;
+  }
+
+  .image-draw-el:focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+/* 적용된 가리기 영역에 걸친 메모(5단계 B1 과제 11b — M17): 흐리게 + 대각 취소선. 내려받은 파일에서는 지워진다 */
+.note-icon--redacted > :not(.note-icon__strike) {
+  opacity: 0.35;
+}
+
+.note-icon__strike {
+  stroke: var(--danger);
+  stroke-width: 2px;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+@media (forced-colors: active) {
+  .note-icon__strike {
+    stroke: CanvasText;
+  }
+}

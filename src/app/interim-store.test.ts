@@ -1,0 +1,32 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { contentKey } from "../core/content-key.ts";
+import { addObject } from "../core/object-ops.ts";
+import { createInterimStore } from "./interim-store.ts";
+import { baseState } from "./test-support/open-doc.ts";
+import { rect } from "./test-support/object-fixtures.ts";
+
+test("set·get·contents(쪽 → 중간 상태의 그 쪽 내용 판)·subscribe", () => {
+  const interim = createInterimStore();
+  let calls = 0;
+  interim.subscribe(() => void (calls += 1));
+  const s = addObject(baseState("a", 2), "a:0", "obj-1", rect());
+  const c0 = interim.contents();
+  assert.equal(c0.size, 0);
+  interim.set("a:0", s);
+  assert.equal(interim.get("a:0"), s);
+  assert.equal(interim.contents().get("a:0"), contentKey(s, "a:0"));
+  assert.equal(interim.contents(), interim.contents(), "바뀌지 않으면 같은 지도(화면이 다시 그리지 않게)");
+  assert.equal(calls, 1);
+  interim.set("a:0", s);
+  assert.equal(calls, 1, "같은 상태면 알리지 않는다");
+  const empty = baseState("a", 2);
+  interim.set("a:1", empty);
+  assert.equal(interim.contents().get("a:1"), "", "개체를 모두 뺀 중간 상태의 판은 빈 문자열");
+  interim.set("a:0", null);
+  assert.equal(interim.get("a:0"), null);
+  assert.equal(interim.contents().has("a:0"), false);
+  assert.equal(calls, 3);
+  interim.set("a:9", null);
+  assert.equal(calls, 3, "없던 쪽을 지우면 알리지 않는다");
+});

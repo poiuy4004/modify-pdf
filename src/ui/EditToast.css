@@ -1,0 +1,49 @@
+/* 편집 알림 줄: 문서 영역 틀 아래 가운데에 뜬다(.doc-floats). 어두운 바탕에 밝은 글자 대신 1단계 토큰의 표면·그림자를 쓴다 */
+.edit-toast {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 100%;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: var(--font-size-md);
+  animation: edit-toast-in 150ms ease-out;
+}
+
+.edit-toast__text {
+  min-width: 0;
+  margin: 0;
+}
+
+/* 긴 파일 이름은 말줄임(문구의 나머지는 남긴다) */
+.edit-toast__name {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  white-space: nowrap;
+  max-width: 16em;
+  text-overflow: ellipsis;
+}
+
+.edit-toast__undo {
+  flex: none;
+  min-height: calc(var(--control-height) - var(--space-1));
+  padding: var(--space-1) var(--space-3);
+}
+
+@keyframes edit-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-2));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .edit-toast {
+    animation: none;
+  }
+}

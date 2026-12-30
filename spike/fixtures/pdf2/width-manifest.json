@@ -1,0 +1,523 @@
+{
+ "texts": {
+  "ko": {
+   "base": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "wide": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "narrow": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "mixed": [
+    "계약 기준일은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ]
+  },
+  "en": {
+   "base": [
+    "The contract term is three days.",
+    "Both parties act in good faith.",
+    "Contract No. 2026-001"
+   ],
+   "wide": [
+    "The contract term is thirteen days.",
+    "Both parties act in good faith.",
+    "Contract No. 2026-001"
+   ],
+   "narrow": [
+    "The pact term is three days.",
+    "Both parties act in good faith.",
+    "Contract No. 2026-001"
+   ]
+  },
+  "kern": {
+   "base": [
+    "VALID DAY PASS AT THE DESK",
+    "Contract No. 2026-001"
+   ],
+   "wide": [
+    "VALID DAVAY PASS AT THE DESK",
+    "Contract No. 2026-001"
+   ]
+  },
+  "just": {
+   "base": [
+    "The contract term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+   ],
+   "wide": [
+    "The contract term is thirteen days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+   ]
+  }
+ },
+ "synth": {
+  "X0": 56.8,
+  "Y0": 774.139,
+  "LEAD": 22.3,
+  "tz": {
+   "CM": [
+    0.12,
+    0,
+    0,
+    -0.12,
+    0,
+    841.89
+   ],
+   "SIZE": 100,
+   "TZ": 90,
+   "TC": -2
+  },
+  "tc": {
+   "SIZE": 12,
+   "TC": 0.6
+  }
+ },
+ "docs": [
+  {
+   "name": "w-ko-nanumgothic-base",
+   "route": "lo",
+   "fixture": "ko-nanumgothic",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1,
+   "vs1A": {
+    "n": 59,
+    "n1A": 59,
+    "maxPt": 0
+   }
+  },
+  {
+   "name": "w-ko-nanumgothic-wide",
+   "route": "lo",
+   "fixture": "ko-nanumgothic",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-nanumgothic-narrow",
+   "route": "lo",
+   "fixture": "ko-nanumgothic",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-nanummyeongjo-base",
+   "route": "lo",
+   "fixture": "ko-nanummyeongjo",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1,
+   "vs1A": {
+    "n": 59,
+    "n1A": 59,
+    "maxPt": 0
+   }
+  },
+  {
+   "name": "w-ko-nanummyeongjo-wide",
+   "route": "lo",
+   "fixture": "ko-nanummyeongjo",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-nanummyeongjo-narrow",
+   "route": "lo",
+   "fixture": "ko-nanummyeongjo",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-pretendard-base",
+   "route": "lo",
+   "fixture": "ko-pretendard",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1,
+   "vs1A": {
+    "n": 59,
+    "n1A": 59,
+    "maxPt": 0
+   }
+  },
+  {
+   "name": "w-ko-pretendard-wide",
+   "route": "lo",
+   "fixture": "ko-pretendard",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-pretendard-narrow",
+   "route": "lo",
+   "fixture": "ko-pretendard",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-en-times-base",
+   "route": "lo",
+   "fixture": "en-times",
+   "variant": "base",
+   "lines": [
+    "The contract term is three days.",
+    "Both parties act in good faith.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1,
+   "vs1A": {
+    "n": 84,
+    "n1A": 84,
+    "maxPt": 0
+   }
+  },
+  {
+   "name": "w-en-times-wide",
+   "route": "lo",
+   "fixture": "en-times",
+   "variant": "wide",
+   "lines": [
+    "The contract term is thirteen days.",
+    "Both parties act in good faith.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-en-times-narrow",
+   "route": "lo",
+   "fixture": "en-times",
+   "variant": "narrow",
+   "lines": [
+    "The pact term is three days.",
+    "Both parties act in good faith.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-chrome-nanumgothic-base",
+   "route": "chrome",
+   "fixture": "ko-chrome-nanumgothic",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 1,
+   "vs1A": {
+    "n": 59,
+    "n1A": 59,
+    "maxPt": 0
+   }
+  },
+  {
+   "name": "w-ko-chrome-nanumgothic-wide",
+   "route": "chrome",
+   "fixture": "ko-chrome-nanumgothic",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-chrome-nanumgothic-narrow",
+   "route": "chrome",
+   "fixture": "ko-chrome-nanumgothic",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-chrome-nanumgothic-mixed",
+   "route": "chrome",
+   "fixture": "ko-chrome-nanumgothic",
+   "variant": "mixed",
+   "lines": [
+    "계약 기준일은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 1
+  },
+  {
+   "name": "w-ko-chrome-pretendard-base",
+   "route": "chrome",
+   "fixture": "ko-chrome-pretendard",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 18,
+   "vs1A": {
+    "n": 59,
+    "n1A": 59,
+    "maxPt": 0
+   }
+  },
+  {
+   "name": "w-ko-chrome-pretendard-wide",
+   "route": "chrome",
+   "fixture": "ko-chrome-pretendard",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 18
+  },
+  {
+   "name": "w-ko-chrome-pretendard-narrow",
+   "route": "chrome",
+   "fixture": "ko-chrome-pretendard",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 18
+  },
+  {
+   "name": "w-ko-chrome-pretendard-mixed",
+   "route": "chrome",
+   "fixture": "ko-chrome-pretendard",
+   "variant": "mixed",
+   "lines": [
+    "계약 기준일은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "Skia/PDF m158",
+   "fonts": 19
+  },
+  {
+   "name": "w-kern-base",
+   "route": "lo",
+   "fixture": "kern",
+   "variant": "base",
+   "lines": [
+    "VALID DAY PASS AT THE DESK",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-kern-wide",
+   "route": "lo",
+   "fixture": "kern",
+   "variant": "wide",
+   "lines": [
+    "VALID DAVAY PASS AT THE DESK",
+    "Contract No. 2026-001"
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-just-base",
+   "route": "lo",
+   "fixture": "just",
+   "variant": "base",
+   "lines": [
+    "The contract term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-just-wide",
+   "route": "lo",
+   "fixture": "just",
+   "variant": "wide",
+   "lines": [
+    "The contract term is thirteen days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+   ],
+   "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+   "fonts": 1
+  },
+  {
+   "name": "w-tz-base",
+   "route": "synth",
+   "fixture": "tz",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-tc-base",
+   "route": "synth",
+   "fixture": "tc",
+   "variant": "base",
+   "lines": [
+    "계약 기간은 3일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-tz-wide",
+   "route": "synth",
+   "fixture": "tz",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-tc-wide",
+   "route": "synth",
+   "fixture": "tc",
+   "variant": "wide",
+   "lines": [
+    "계약 기간은 30일 이내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-tz-narrow",
+   "route": "synth",
+   "fixture": "tz",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-tc-narrow",
+   "route": "synth",
+   "fixture": "tc",
+   "variant": "narrow",
+   "lines": [
+    "계약 기간은 3일 내로 한다.",
+    "갑과 을은 본 계약을 성실히 이행한다.",
+    "Contract No. 2026-001"
+   ],
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-refuse-form",
+   "route": "synth",
+   "fixture": "refuse-form",
+   "variant": "base",
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-refuse-unknown",
+   "route": "synth",
+   "fixture": "refuse-unknown",
+   "variant": "base",
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  },
+  {
+   "name": "w-refuse-cols",
+   "route": "synth",
+   "fixture": "refuse-cols",
+   "variant": "base",
+   "producer": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+   "fonts": 1
+  }
+ ]
+}

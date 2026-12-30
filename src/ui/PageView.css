@@ -1,0 +1,131 @@
+/* 쪽 하나. 위치·크기는 배치가 정수 px 로 준다(인라인 style). 층은 모두 쪽을 꽉 채우며 겹친다 */
+.page {
+  position: absolute;
+  /* clip: 잘라 보이되 스크롤 상자가 아니다 — 쪽 밖으로 자란 입력 칸이 캐럿을 보이려고 쪽을 가로로 밀어 굳히지 않게(과제 17 수정 3회차 —
+     재검토 I3. hidden 은 프로그램 스크롤을 허용한다) */
+  overflow: clip;
+  background: var(--surface);
+  box-shadow: var(--page-shadow);
+  /* 화면 밖 쪽은 그리기를 건너뛴다(스켈레톤 반짝임 포함). 크기는 인라인으로 정해져 있어 자리는 변하지 않는다 */
+  content-visibility: auto;
+}
+
+.page__canvas-layer,
+.page__skeleton,
+.page__error {
+  position: absolute;
+  inset: 0;
+}
+
+/* 캔버스의 CSS 크기 = 쪽 컨테이너 크기. 내부 화소는 CSS 크기 × 출력 배율이다 */
+.page__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.page__skeleton {
+  width: auto;
+  border: 0;
+  border-radius: 0;
+}
+
+.page__error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  color: var(--text-muted);
+  font-size: var(--font-size-md);
+  text-align: center;
+}
+
+.page__error p {
+  margin: 0;
+}
+
+/* 큰 그림 상한에 걸린 쪽의 알림(LargeImageNote): 쪽 위쪽에 겹친다(쪽 크기·배치는 그대로). 글자 선택을 가리지 않게 포인터를 통과시킨다 */
+.page__large-image {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  right: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+/* 미리보기 기다림(3단계 과제 9): 보이는 그림을 지우지 않고 오른쪽 위에 작은 스피너를 덧씌운다 */
+.page__preview-wait {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  display: flex;
+  padding: var(--space-1);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 85%, transparent);
+  box-shadow: var(--page-shadow);
+  pointer-events: none;
+}
+
+.page__preview-wait .spinner {
+  width: var(--spinner-size);
+  height: var(--spinner-size);
+}
+
+/* 10초 넘게 기다릴 때 스피너 옆 문구(PREVIEW_LONG_WAIT_TEXT) */
+.page__preview-wait {
+  align-items: center;
+  gap: var(--space-2);
+  max-width: calc(100% - 2 * var(--space-2));
+}
+
+.page__preview-wait-text {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* 미리보기 실패: 원래 그림 위 가운데 위쪽에 안내와 [다시 시도] */
+.page__preview-error {
+  position: absolute;
+  top: var(--space-3);
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: max-content;
+  max-width: calc(100% - 2 * var(--space-3));
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-size: var(--font-size-sm);
+  transform: translateX(-50%);
+}
+
+.page__preview-error p {
+  margin: 0;
+}
+
+/* 빠져나오는 길(실행 취소·그리지 못한 개체 지우기) — 안내 바로 아래 줄 */
+.page__preview-error p.page__preview-error-hint {
+  margin-top: var(--space-1);
+}
+
+.page__preview-error button {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* 가린 쪽의 막힘 까닭([까닭 보기]로 펼침 — 5단계 B1 과제 10). 안내 아래 짧은 목록 */
+.page__redact-reasons {
+  margin: var(--space-2) 0 0;
+  padding-left: var(--space-4);
+}

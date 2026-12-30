@@ -1,0 +1,13 @@
+/* 찾기 창의 [찾은 곳 가리기 표시] 자리(5단계 B3 과제 16). 찾기 줄 아래, 진행률 바·끝 줄·실패 문구를 함께 둔다 */
+.find-mark {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* 단추 크기는 라벨이 정한다 — 스피너(.btn__spinner)는 겹쳐 떠 너비가 바뀌지 않는다. 스피너가 라벨을 가리지 않게 왼쪽 여백을 넉넉히 */
+.find-mark__btn {
+  flex: none;
+  padding-left: calc(var(--space-3) + var(--spinner-size) + var(--space-1));
+  white-space: nowrap;
+}

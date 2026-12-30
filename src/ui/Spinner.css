@@ -1,0 +1,20 @@
+.spinner {
+  display: block;
+  width: var(--spinner-size);
+  height: var(--spinner-size);
+  color: var(--spinner-color, var(--accent));
+  animation: spinner-turn 0.9s linear infinite;
+}
+
+@keyframes spinner-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 움직임을 줄이는 설정에서는 회전을 멈추고, 호의 모양만 정지 상태로 보인다(base.css 의 전역 규칙도 같은 방향) */
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}

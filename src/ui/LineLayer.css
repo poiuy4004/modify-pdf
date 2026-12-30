@@ -1,0 +1,265 @@
+/* 줄 층(4단계 A 과제 12): 쪽 상자를 꽉 채워 개체 층 위에 겹친다. 층은 포인터를 받지 않고 줄 단추·안내만 받는다 */
+.line-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.line-layer__group {
+  position: absolute;
+  inset: 0;
+}
+
+/* 줄 하나: 줄 상자 자리에 투명하게. 마우스를 올리면 옅은 바탕 */
+.line-layer__line {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  pointer-events: auto;
+  cursor: text;
+}
+
+/* 원래 줄 상자 자리: 모든 단추의 넓힌 부분(z auto)보다 위(z 1)에 깔린다 — 단추 자체는 쌓임 맥락을 만들지 않아(z-index 없음) 이 ::before 가
+   층 전체에서 위로 올라간다. 촘촘한 줄을 축소해 보아도 글자 위를 누르면 그 줄이다(과제 12 수정 2) */
+.line-layer__line::before {
+  content: "";
+  position: absolute;
+  left: var(--line-own-left, 0);
+  top: var(--line-own-top, 0);
+  width: var(--line-own-width, 100%);
+  height: var(--line-own-height, 100%);
+  z-index: 1;
+}
+
+.line-layer__line:hover {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.line-layer__line:focus {
+  outline: none;
+}
+
+/* 포커스·고치는 중: 줄 상자 둘레 2px(디자인 토큰의 포커스 색 — 개체 요소와 같은 두 겹: 밝은 바깥 + 강조색) */
+.line-layer__line:focus-visible,
+.line-layer__line--editing {
+  outline: var(--focus-ring);
+  outline-offset: 1px;
+  box-shadow: 0 0 0 calc(var(--focus-ring-width) + 2px) var(--surface);
+}
+
+/* 층이 꺼진 동안 고치는 줄의 테두리(보이기만 — 누르기는 입력 칸과 그 아래 쪽이 받는다, 과제 13) */
+.line-layer__line--shown {
+  pointer-events: none;
+}
+
+/* 고칠 수 없는 줄: 점선 테두리(까닭은 title·이름에) — 색만으로 가르지 않는다 */
+.line-layer__line[aria-disabled="true"] {
+  outline: 1px dashed var(--text-muted);
+  outline-offset: 1px;
+  cursor: not-allowed;
+}
+
+.line-layer__line[aria-disabled="true"]:focus-visible {
+  outline: var(--focus-ring-width) dashed var(--accent);
+}
+
+/* 빈 결과·오류: 쪽 위쪽 가운데. 쪽 내용은 그대로 보인다 */
+.line-layer__note {
+  position: absolute;
+  top: var(--space-3);
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: calc(100% - 2 * var(--space-3));
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  transform: translateX(-50%);
+  border-radius: var(--radius);
+  background: var(--info-bg);
+  box-shadow: var(--page-shadow);
+  color: var(--info-text);
+  font-size: var(--font-size-md);
+  line-height: 1.4;
+  pointer-events: auto;
+}
+
+/* [다시 시도]: 다시 읽는 동안 이름은 자리만 지키고(visibility) 스피너가 그 위에 겹친다 — 단추 폭이 변하지 않는다 */
+.line-layer__retry {
+  position: relative;
+  flex: none;
+}
+
+.line-layer__retry[aria-disabled="true"] {
+  cursor: progress;
+  opacity: var(--busy-opacity);
+}
+
+.line-layer__retry-label[data-hidden] {
+  visibility: hidden;
+}
+
+.line-layer__retry-spin {
+  --spinner-size: 16px;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+/* 두 번 누른 자리의 작은 스피너(줄 정보를 읽는 동안 — 쪽 내용은 그대로) */
+.line-hit-wait {
+  --spinner-size: 16px;
+  position: absolute;
+  display: flex;
+  padding: 2px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface) 85%, transparent);
+  box-shadow: var(--page-shadow);
+  pointer-events: none;
+}
+
+/* 고친 줄의 표시선(과제 14 — 스펙 5.3, 계획 D20): 줄 상자의 아래 변에서 바깥으로 2px. 지움 = 점선, 자리 달라짐 = 파선, 흉내 굵게 = 실선(B), 여럿이면 차례로.
+   색은 강조색 하나 — 갈래는 모양으로 가른다(강제 색 모드에서도 모양은 남는다). 덧그림이라 포인터를 받지 않는다. 화면에만 있다 */
+.line-mark {
+  position: absolute;
+  box-sizing: border-box;
+  border: 0 solid var(--accent);
+  pointer-events: none;
+}
+
+.line-mark--h {
+  border-top-width: 2px;
+}
+
+.line-mark--v {
+  border-left-width: 2px;
+}
+
+.line-mark--dotted {
+  border-style: dotted;
+}
+
+.line-mark--dashed {
+  border-style: dashed;
+}
+
+/* 흉내 굵게(4단계 B 의 D23): 실선 — 줄 상자 쪽에서 바깥으로 파선 → 점선 → 실선 */
+.line-mark--solid {
+  border-style: solid;
+}
+
+/* 새 글자의 표시선(4단계 C 과제 12 — D13): 이중선(가져온 글자)·점-파선(같은 이름 글꼴)·물결(대체 글꼴)은 SVG(LineMarkSvg.tsx). 색은 같은 강조색을
+   currentColor 로 — 강제 색 모드에서는 글자색으로 바뀌고 모양은 남는다. 움직이지 않는다(reduced-motion 무관). 덧그림이라 포인터를 받지 않는다 */
+.line-mark-svg {
+  position: absolute;
+  overflow: hidden;
+  color: var(--accent);
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .line-mark-svg {
+    color: CanvasText;
+  }
+}
+
+/* 고친 줄 단추(줄 층이 꺼졌을 때): 줄 상자 크기의 투명한 단추 — 포커스 테두리는 줄 상자 둘레. 포인터는 표시선 띠(.line-tip__strip)만 받는다:
+   글자 위의 두 번 누르기(줄 고치기)·글 고르기·개체 누르기를 빼앗지 않는다. 넣기 도구가 켜졌으면 띠도 받지 않는다(data-pointer="off") */
+.line-tip {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.line-tip:focus {
+  outline: none;
+}
+
+.line-tip:focus-visible,
+.line-tip[aria-expanded="true"] {
+  outline: var(--focus-ring);
+  outline-offset: 1px;
+  box-shadow: 0 0 0 calc(var(--focus-ring-width) + 2px) var(--surface);
+}
+
+.line-tip__strip {
+  position: absolute;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.line-tip__strip:hover {
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+.line-layer[data-pointer="off"] .line-tip__strip {
+  pointer-events: none;
+}
+
+/* 줄 층의 [i] 단추(고친 줄): 줄 단추 오른쪽 바깥의 작은 동그라미. 줄 단추의 원래 상자 자리(::before, z-index 1)보다 위 */
+.line-layer__info {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--accent);
+  font: 600 11px/1 var(--font);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.line-layer__info:hover,
+.line-layer__info[aria-expanded="true"] {
+  background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+}
+
+.line-layer__info:focus {
+  outline: none;
+}
+
+.line-layer__info:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 1px;
+}
+
+/* 줄 편집 정보 상자(LineMarkTip): 문서 영역에 fixed 로 뜬다(자리는 인라인). 메모 창과 같은 떠 있는 상자 */
+.line-tip-pop {
+  position: fixed;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 320px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+}
+
+.line-tip-pop__text {
+  margin: 0;
+}
+
+.line-tip-pop__row {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}

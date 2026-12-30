@@ -1,0 +1,74 @@
+/* 글자 표시 막대(과제 16): 선택 끝 가까이 fixed 로 뜬다(자리는 MarkBar 가 인라인으로) */
+.mark-bar {
+  position: fixed;
+  z-index: 4;
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.mark-bar__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  white-space: nowrap;
+}
+
+/* 단추 앞 견본(장식): 형광펜은 칠한 칸, 밑줄·취소선은 그 자리의 선 */
+.mark-bar__swatch {
+  position: relative;
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+}
+
+.mark-bar__swatch--highlight {
+  background: color-mix(in srgb, var(--mark) 50%, transparent);
+}
+
+.mark-bar__swatch--underline::after,
+.mark-bar__swatch--strike::after {
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: var(--mark);
+  content: "";
+}
+
+.mark-bar__swatch--underline::after {
+  bottom: 1px;
+}
+
+.mark-bar__swatch--strike::after {
+  top: 6px;
+}
+
+/* 고대비(강제 색): 견본 색이 지워지므로 글자색으로 */
+@media (forced-colors: active) {
+  .mark-bar__swatch--highlight {
+    background: CanvasText;
+  }
+
+  .mark-bar__swatch--underline::after,
+  .mark-bar__swatch--strike::after {
+    background: CanvasText;
+  }
+}
+
+/* 영역으로 칠하기(MarkProps.tsx — 속성 패널) */
+.props__area {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.props__subheading {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}

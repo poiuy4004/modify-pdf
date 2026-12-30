@@ -1,0 +1,10 @@
+{
+  "name": "modifypdf-spike",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cantoo/fontkit": "2.0.12",
+    "@cantoo/pdf-lib": "2.11.1",
+    "pdfjs-dist": "6.5.438"
+  }
+}

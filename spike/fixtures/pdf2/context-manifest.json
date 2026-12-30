@@ -1,0 +1,1267 @@
+[
+ {
+  "name": "c-sup-base",
+  "id": "sup",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract2 term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-sup-narrow",
+  "id": "sup",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The pact2 term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 27,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1,
+    -2,
+    1
+   ]
+  }
+ },
+ {
+  "name": "c-sup-wide",
+  "id": "sup",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract2 term is thirteen days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 31,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-sub-base",
+  "id": "sub",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract2 term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-sub-narrow",
+  "id": "sub",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The pact2 term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 27,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1,
+    -2,
+    1
+   ]
+  }
+ },
+ {
+  "name": "c-dec-u-in-base",
+  "id": "dec-u-in",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 4,
+    "cm": 1,
+    "S": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-dec-u-in-wide",
+  "id": "dec-u-in",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is thirteen days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 4,
+    "cm": 1,
+    "S": 1
+   },
+   "tmLinear": [],
+   "tjNums": 31,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -2,
+    2,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-dec-u-after-base",
+  "id": "dec-u-after",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 4,
+    "cm": 1,
+    "S": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-dec-strike-after-base",
+  "id": "dec-strike-after",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 4,
+    "cm": 1,
+    "S": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    2,
+    -2,
+    2,
+    -2,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-dec-hl-after-base",
+  "id": "dec-hl-after",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 3,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-dec-link-after-base",
+  "id": "dec-link-after",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 4,
+    "cm": 1,
+    "S": 1
+   },
+   "tmLinear": [],
+   "tjNums": 29,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-start-base",
+  "id": "al-start",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 94,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-start-wide",
+  "id": "al-start",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The contract term is thirteen days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 96,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-start-narrow",
+  "id": "al-start",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": null,
+  "text": [
+   "The pact term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 93,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    4,
+    -1,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-al-end-base",
+  "id": "al-end",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "end",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 94,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-end-wide",
+  "id": "al-end",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "end",
+  "paraProps": null,
+  "text": [
+   "The contract term is thirteen days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 96,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-end-narrow",
+  "id": "al-end",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "end",
+  "paraProps": null,
+  "text": [
+   "The pact term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 93,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    4,
+    -1,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-al-center-base",
+  "id": "al-center",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "center",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 94,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-center-wide",
+  "id": "al-center",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "center",
+  "paraProps": null,
+  "text": [
+   "The contract term is thirteen days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 96,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -1,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    2,
+    -1,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-al-center-narrow",
+  "id": "al-center",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "center",
+  "paraProps": null,
+  "text": [
+   "The pact term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 93,
+   "tjNumSample": [
+    2,
+    -2,
+    1,
+    -2,
+    2,
+    -1,
+    -2,
+    4,
+    -1,
+    -1,
+    2,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-al-justify-base",
+  "id": "al-justify",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "justify",
+  "paraProps": null,
+  "text": [
+   "The contract term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 116,
+   "tjNumSample": [
+    2,
+    -48,
+    -45,
+    1,
+    -1,
+    1,
+    -2,
+    -43,
+    -45,
+    -1,
+    -2,
+    -43
+   ]
+  }
+ },
+ {
+  "name": "c-al-justify-wide",
+  "id": "al-justify",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "justify",
+  "paraProps": null,
+  "text": [
+   "The contract term is thirteen days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 119,
+   "tjNumSample": [
+    2,
+    -14,
+    -16,
+    1,
+    -1,
+    1,
+    -2,
+    -14,
+    -12,
+    -1,
+    -2,
+    -14
+   ]
+  }
+ },
+ {
+  "name": "c-al-justify-narrow",
+  "id": "al-justify",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "justify",
+  "paraProps": null,
+  "text": [
+   "The pact term is three days and both parties act in good faith while the agreement remains in force, and any notice under it must be given in writing to the other party at its registered address."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 2,
+    "TJ": 2,
+    "Tj": 1
+   },
+   "tmLinear": [],
+   "tjNums": 117,
+   "tjNumSample": [
+    2,
+    -14,
+    -16,
+    1,
+    -2,
+    -14,
+    -12,
+    -1,
+    -2,
+    4,
+    -18,
+    -12
+   ]
+  }
+ },
+ {
+  "name": "c-ls-ko-base",
+  "id": "ls-ko",
+  "variant": "base",
+  "family": "Nanum Gothic",
+  "align": "start",
+  "paraProps": "fo:letter-spacing=\"0.05cm\"",
+  "text": [
+   "계약 기간은 3일 이내로 한다.",
+   "갑과 을은 본 계약을 성실히 이행한다."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 3
+   },
+   "tmLinear": [],
+   "tjNums": 32,
+   "tjNumSample": [
+    -113,
+    -117,
+    -115,
+    -117,
+    -113,
+    -117,
+    -113,
+    -115,
+    -117,
+    -117,
+    -113,
+    -115
+   ]
+  }
+ },
+ {
+  "name": "c-ls-ko-wide",
+  "id": "ls-ko",
+  "variant": "wide",
+  "family": "Nanum Gothic",
+  "align": "start",
+  "paraProps": "fo:letter-spacing=\"0.05cm\"",
+  "text": [
+   "계약 기간은 30일 이내로 한다.",
+   "갑과 을은 본 계약을 성실히 이행한다."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 4,
+    "Tj": 2
+   },
+   "tmLinear": [],
+   "tjNums": 33,
+   "tjNumSample": [
+    -113,
+    -117,
+    -115,
+    -117,
+    -113,
+    -117,
+    -114,
+    -113,
+    -115,
+    -117,
+    -117,
+    -113
+   ]
+  }
+ },
+ {
+  "name": "c-ls-ko-narrow",
+  "id": "ls-ko",
+  "variant": "narrow",
+  "family": "Nanum Gothic",
+  "align": "start",
+  "paraProps": "fo:letter-spacing=\"0.05cm\"",
+  "text": [
+   "계약 기간은 3일 내로 한다.",
+   "갑과 을은 본 계약을 성실히 이행한다."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 3,
+    "Tj": 3
+   },
+   "tmLinear": [],
+   "tjNums": 31,
+   "tjNumSample": [
+    -113,
+    -117,
+    -115,
+    -117,
+    -113,
+    -117,
+    -113,
+    -115,
+    -117,
+    -117,
+    -115,
+    -113
+   ]
+  }
+ },
+ {
+  "name": "c-ls-en-base",
+  "id": "ls-en",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": "fo:letter-spacing=\"0.05cm\"",
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 2
+   },
+   "tmLinear": [],
+   "tjNums": 61,
+   "tjNumSample": [
+    -114,
+    -116,
+    -119,
+    -116,
+    -114,
+    -116,
+    -116,
+    -118,
+    -116,
+    -114,
+    -119,
+    -114
+   ]
+  }
+ },
+ {
+  "name": "c-ls-en-wide",
+  "id": "ls-en",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": "fo:letter-spacing=\"0.05cm\"",
+  "text": [
+   "The contract term is thirteen days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 2
+   },
+   "tmLinear": [],
+   "tjNums": 64,
+   "tjNumSample": [
+    -114,
+    -116,
+    -119,
+    -116,
+    -114,
+    -116,
+    -116,
+    -118,
+    -116,
+    -114,
+    -119,
+    -114
+   ]
+  }
+ },
+ {
+  "name": "c-ls-en-narrow",
+  "id": "ls-en",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": "fo:letter-spacing=\"0.05cm\"",
+  "text": [
+   "The pact term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "TJ": 2
+   },
+   "tmLinear": [],
+   "tjNums": 57,
+   "tjNumSample": [
+    -114,
+    -116,
+    -119,
+    -116,
+    -116,
+    -114,
+    -119,
+    -114,
+    -116,
+    -118,
+    -119,
+    -112
+   ]
+  }
+ },
+ {
+  "name": "c-sc-ko-base",
+  "id": "sc-ko",
+  "variant": "base",
+  "family": "Nanum Gothic",
+  "align": "start",
+  "paraProps": "style:text-scale=\"80%\"",
+  "text": [
+   "계약 기간은 3일 이내로 한다.",
+   "갑과 을은 본 계약을 성실히 이행한다."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "Tm": 6,
+    "TJ": 3,
+    "Tj": 3
+   },
+   "tmLinear": [
+    "0.8 0 0 1"
+   ],
+   "tjNums": 25,
+   "tjNumSample": [
+    2,
+    2,
+    -2,
+    2,
+    -2,
+    2,
+    2,
+    -2,
+    2,
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-sc-ko-wide",
+  "id": "sc-ko",
+  "variant": "wide",
+  "family": "Nanum Gothic",
+  "align": "start",
+  "paraProps": "style:text-scale=\"80%\"",
+  "text": [
+   "계약 기간은 30일 이내로 한다.",
+   "갑과 을은 본 계약을 성실히 이행한다."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "Tm": 6,
+    "TJ": 4,
+    "Tj": 2
+   },
+   "tmLinear": [
+    "0.8 0 0 1"
+   ],
+   "tjNums": 26,
+   "tjNumSample": [
+    2,
+    2,
+    -2,
+    2,
+    -2,
+    2,
+    2,
+    2,
+    -2,
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-sc-ko-narrow",
+  "id": "sc-ko",
+  "variant": "narrow",
+  "family": "Nanum Gothic",
+  "align": "start",
+  "paraProps": "style:text-scale=\"80%\"",
+  "text": [
+   "계약 기간은 3일 내로 한다.",
+   "갑과 을은 본 계약을 성실히 이행한다."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "Tm": 6,
+    "TJ": 3,
+    "Tj": 3
+   },
+   "tmLinear": [
+    "0.8 0 0 1"
+   ],
+   "tjNums": 25,
+   "tjNumSample": [
+    2,
+    2,
+    -2,
+    2,
+    -2,
+    2,
+    2,
+    -2,
+    4,
+    -2,
+    2,
+    2
+   ]
+  }
+ },
+ {
+  "name": "c-sc-en-base",
+  "id": "sc-en",
+  "variant": "base",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": "style:text-scale=\"80%\"",
+  "text": [
+   "The contract term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "Tm": 2,
+    "TJ": 2
+   },
+   "tmLinear": [
+    "0.8 0 0 1"
+   ],
+   "tjNums": 19,
+   "tjNumSample": [
+    1,
+    -3,
+    1,
+    -3,
+    1,
+    1,
+    -1,
+    -3,
+    5,
+    -4,
+    -1,
+    1
+   ]
+  }
+ },
+ {
+  "name": "c-sc-en-wide",
+  "id": "sc-en",
+  "variant": "wide",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": "style:text-scale=\"80%\"",
+  "text": [
+   "The contract term is thirteen days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "Tm": 2,
+    "TJ": 2
+   },
+   "tmLinear": [
+    "0.8 0 0 1"
+   ],
+   "tjNums": 20,
+   "tjNumSample": [
+    1,
+    -3,
+    1,
+    -3,
+    1,
+    1,
+    -1,
+    -3,
+    1,
+    1,
+    -4,
+    -1
+   ]
+  }
+ },
+ {
+  "name": "c-sc-en-narrow",
+  "id": "sc-en",
+  "variant": "narrow",
+  "family": "Times New Roman",
+  "align": "start",
+  "paraProps": "style:text-scale=\"80%\"",
+  "text": [
+   "The pact term is three days.",
+   "Both parties act in good faith."
+  ],
+  "producer": "LibreOffice 26.8.1.1 (AARCH64)",
+  "content": {
+   "ops": {
+    "re": 1,
+    "Tm": 2,
+    "TJ": 2
+   },
+   "tmLinear": [
+    "0.8 0 0 1"
+   ],
+   "tjNums": 17,
+   "tjNumSample": [
+    1,
+    -3,
+    1,
+    -3,
+    1,
+    -1,
+    1,
+    -4,
+    4,
+    1,
+    1,
+    -3
+   ]
+  }
+ }
+]

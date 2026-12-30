@@ -1,0 +1,49 @@
+/* 문단 편집의 표시(5단계 D 과제 15 — 스펙 3.3). 자리·크기는 ParagraphMarks.tsx 가 인라인으로 준다. 줄 층(pointer-events: none) 안에 있다.
+   받아진 문단: 문단 상자 왼쪽의 세로 막대(강조색, 누름을 받지 않는다) */
+.paragraph-mark {
+  position: absolute;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+/* 받아지지 않는 문단 편집: 막대는 경고색. 문구와 [원래대로] 는 문단 바로 위에 띄운다 — 문단 줄(가린 상자 포함)을 덮지 않고 그 줄을 누를 수 있게(고침 1) */
+.paragraph-mark--refused {
+  box-sizing: border-box;
+  border-left: 3px solid var(--danger);
+  background: none;
+}
+
+.paragraph-mark__panel {
+  position: absolute;
+  bottom: 100%;
+  left: -3px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-bottom: 2px;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+/* 문단 위에 판이 들어갈 자리가 없을 때(panelBelow): 문단 아래에 둔다 */
+.paragraph-mark--below .paragraph-mark__panel {
+  top: 100%;
+  bottom: auto;
+  margin: 2px 0 0;
+}
+
+.paragraph-mark__note {
+  padding: 2px var(--space-2);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  font-size: var(--font-size-sm);
+}
+
+/* 작은 단추: 둘레 글을 덜 가리게(크기를 바꾸지 않는 동작이라 스피너 자리는 없다) */
+.paragraph-mark__revert.btn {
+  min-height: 0;
+  padding: 2px var(--space-2);
+  font-size: var(--font-size-sm);
+}

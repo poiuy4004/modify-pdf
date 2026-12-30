@@ -1,0 +1,102 @@
+/* 글자층(과제 12). 보이지 않는 글자 칸을 쪽 그림 위에 겹쳐 끌어 선택·복사하게 한다.
+   .page__text: 쪽 상자를 덮는 틀. 인라인으로 --total-scale-factor(= scale × userUnit)와 transform: scale(x, y)
+   (viewport 크기 → 쪽의 정수 상자, page-layout 의 pageBoxScale)를 받는다.
+   .textLayer 이하 규칙의 출처: pdf.js(Copyright Mozilla Foundation, Apache License 2.0) —
+   설치본 pdfjs-dist 6.5.438 web/pdf_viewer.css 의 .textLayer 규칙과
+   전역 [data-main-rotation] 규칙, .pdfViewer .page 의 --scale-round-x/y. 필요한 것만 옮겼다
+   (찾기 .highlight·편집기·그림 칸 규칙은 뺐다 — 찾기 강조는 CSS Custom Highlight API 로 따로 한다).
+   바꾼 점: 선택 색을 토큰(--text-selection)으로, --scale-round-x/y 를 0.001px 로, Safari 접두사 추가, 중첩 규칙을 풀어 씀. */
+.page__text {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
+  /* PDF.js 는 글자층 폭·높이를 이 단위로 내림한다. 1px(PDF.js 뷰어 기본)이면 소수 viewport 가 잘려 쪽 끝에서 최대 1px
+     어긋나므로 아주 작게 둔다 — 글자층이 viewport 크기 그대로가 되고, 쪽 상자 맞춤은 위 scale(x, y) 가 한다 */
+  --scale-round-x: 0.001px;
+  --scale-round-y: 0.001px;
+}
+
+.textLayer {
+  /* base.css 의 한국어 줄바꿈 규칙을 물려받지 않는다(PDF.js 뷰어와 같은 기본값) */
+  word-break: normal;
+  overflow-wrap: normal;
+  color-scheme: only light;
+  position: absolute;
+  text-align: initial;
+  inset: 0;
+  overflow: clip;
+  opacity: 1;
+  line-height: 1;
+  letter-spacing: normal;
+  word-spacing: normal;
+  text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  caret-color: CanvasText;
+  z-index: 0;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+
+.textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+  -webkit-user-select: text; /* Safari */
+  user-select: text;
+}
+
+.textLayer > :not(.markedContent),
+.textLayer .markedContent span:not(.markedContent) {
+  z-index: 1;
+  --font-height: 0;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1;
+  --rotate: 0deg;
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+
+.textLayer .markedContent {
+  display: contents;
+}
+
+/* 선택 색은 토큰으로. 캔버스 글자가 보이도록 반투명, 글자층 글자는 투명 그대로 */
+.textLayer ::selection {
+  background: var(--text-selection);
+  color: transparent;
+}
+
+.textLayer br::selection {
+  background: transparent;
+}
+
+/* 선택 보조 칸(viewer/text-selection.ts): 평소 높이 0, 누르는 동안 글자층 전체를 덮어 빈 곳 끌기가 튀지 않게 */
+.textLayer .endOfContent {
+  display: block;
+  position: absolute;
+  inset: 100% 0 0;
+  z-index: 0;
+  cursor: default;
+  -webkit-user-select: none; /* Safari */
+  user-select: none;
+}
+
+.textLayer.selecting .endOfContent {
+  top: 0;
+}
+
+/* 쪽 회전: PDF.js 는 글자층을 회전 전 크기로 만들고 data-main-rotation 을 단다 */
+.textLayer[data-main-rotation="90"] {
+  transform: rotate(90deg) translateY(-100%);
+}
+
+.textLayer[data-main-rotation="180"] {
+  transform: rotate(180deg) translate(-100%, -100%);
+}
+
+.textLayer[data-main-rotation="270"] {
+  transform: rotate(270deg) translateX(-100%);
+}

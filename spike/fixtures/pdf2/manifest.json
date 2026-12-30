@@ -1,0 +1,1769 @@
+{
+ "words": [
+  "계약",
+  "기간은",
+  "3일",
+  "이내로",
+  "한다.",
+  "갑과",
+  "을은",
+  "본",
+  "계약을",
+  "성실히",
+  "이행한다.",
+  "Contract",
+  "No.",
+  "2026-001"
+ ],
+ "wordsEn": [
+  "This",
+  "Agreement",
+  "shall",
+  "be",
+  "performed",
+  "within",
+  "three",
+  "days",
+  "by",
+  "both",
+  "parties.",
+  "Contract",
+  "No.",
+  "2026-001"
+ ],
+ "variants": [
+  {
+   "name": "P12-base",
+   "fam": "P",
+   "size": 12,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-a",
+   "fam": "P",
+   "size": 12,
+   "kind": "a",
+   "cls": "neg",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-bx25",
+   "fam": "P",
+   "size": 12,
+   "kind": "bx25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-bx50",
+   "fam": "P",
+   "size": 12,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-by25",
+   "fam": "P",
+   "size": 12,
+   "kind": "by25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-by50",
+   "fam": "P",
+   "size": 12,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-pdflib",
+   "fam": "P",
+   "size": 12,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "~/Library/Fonts/Pretendard-Regular.otf",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "Pretendard-Regular-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-chrome",
+   "fam": "P",
+   "size": 12,
+   "kind": "chrome",
+   "cls": "neg",
+   "cat": null,
+   "route": "chrome",
+   "alignShiftPt": [
+    0.0109,
+    -0.931
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.094,
+   "fonts": [
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type",
+    "AAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-c",
+   "fam": "P",
+   "size": 12,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Medium Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-d2",
+   "fam": "P",
+   "size": 12,
+   "kind": "d2",
+   "cls": "record",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.3,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-d5",
+   "fam": "P",
+   "size": 12,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.6,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-e",
+   "fam": "P",
+   "size": 12,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-g1",
+   "fam": "P",
+   "size": 12,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-g2",
+   "fam": "P",
+   "size": 12,
+   "kind": "g2",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+AppleSDGothicNeo-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-1c",
+   "fam": "P",
+   "size": 12,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.006,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type",
+    "CAAAAA+Pretendard-Medium Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P12-1g",
+   "fam": "P",
+   "size": 12,
+   "kind": "1g",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.006,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type",
+    "CAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-base",
+   "fam": "P",
+   "size": 9,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-bx50",
+   "fam": "P",
+   "size": 9,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-by50",
+   "fam": "P",
+   "size": 9,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-pdflib",
+   "fam": "P",
+   "size": 9,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "~/Library/Fonts/Pretendard-Regular.otf",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "Pretendard-Regular-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-c",
+   "fam": "P",
+   "size": 9,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Medium Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-d5",
+   "fam": "P",
+   "size": 9,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9.5,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-e",
+   "fam": "P",
+   "size": 9,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-g1",
+   "fam": "P",
+   "size": 9,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P9-1c",
+   "fam": "P",
+   "size": 9,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0.003,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type",
+    "CAAAAA+Pretendard-Medium Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-base",
+   "fam": "P",
+   "size": 16,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-bx50",
+   "fam": "P",
+   "size": 16,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-by50",
+   "fam": "P",
+   "size": 16,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-pdflib",
+   "fam": "P",
+   "size": 16,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "~/Library/Fonts/Pretendard-Regular.otf",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "Pretendard-Regular-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-c",
+   "fam": "P",
+   "size": 16,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Medium Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-d5",
+   "fam": "P",
+   "size": 16,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16.8,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-e",
+   "fam": "P",
+   "size": 16,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-g1",
+   "fam": "P",
+   "size": 16,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "P16-1c",
+   "fam": "P",
+   "size": 16,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0.008,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type",
+    "CAAAAA+Pretendard-Medium Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-base",
+   "fam": "N",
+   "size": 12,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-a",
+   "fam": "N",
+   "size": 12,
+   "kind": "a",
+   "cls": "neg",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-bx25",
+   "fam": "N",
+   "size": 12,
+   "kind": "bx25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-bx50",
+   "fam": "N",
+   "size": 12,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-by25",
+   "fam": "N",
+   "size": 12,
+   "kind": "by25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-by50",
+   "fam": "N",
+   "size": 12,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-pdflib",
+   "fam": "N",
+   "size": 12,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/7a0b5c0f3c1d41c4c52a33343496c9c65ad52c50.asset/AssetData/NanumGothic.ttc",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "NanumGothic-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-chrome",
+   "fam": "N",
+   "size": 12,
+   "kind": "chrome",
+   "cls": "neg",
+   "cat": null,
+   "route": "chrome",
+   "alignShiftPt": [
+    0.0109,
+    -0.931
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.084,
+   "fonts": [
+    "AAAAAA+NanumGothic CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-c",
+   "fam": "N",
+   "size": 12,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothicBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-d2",
+   "fam": "N",
+   "size": 12,
+   "kind": "d2",
+   "cls": "record",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.3,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-d5",
+   "fam": "N",
+   "size": 12,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.6,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-e",
+   "fam": "N",
+   "size": 12,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-g1",
+   "fam": "N",
+   "size": 12,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-g2",
+   "fam": "N",
+   "size": 12,
+   "kind": "g2",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+AppleSDGothicNeo-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-1c",
+   "fam": "N",
+   "size": 12,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.006,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType",
+    "CAAAAA+NanumGothicBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N12-1g",
+   "fam": "N",
+   "size": 12,
+   "kind": "1g",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.006,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType",
+    "CAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-base",
+   "fam": "N",
+   "size": 9,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-bx50",
+   "fam": "N",
+   "size": 9,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-by50",
+   "fam": "N",
+   "size": 9,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-pdflib",
+   "fam": "N",
+   "size": 9,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/7a0b5c0f3c1d41c4c52a33343496c9c65ad52c50.asset/AssetData/NanumGothic.ttc",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "NanumGothic-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-c",
+   "fam": "N",
+   "size": 9,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothicBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-d5",
+   "fam": "N",
+   "size": 9,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9.5,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-e",
+   "fam": "N",
+   "size": 9,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-g1",
+   "fam": "N",
+   "size": 9,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N9-1c",
+   "fam": "N",
+   "size": 9,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 9,
+   "maxOriginErrPt": 0.004,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType",
+    "CAAAAA+NanumGothicBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-base",
+   "fam": "N",
+   "size": 16,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-bx50",
+   "fam": "N",
+   "size": 16,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-by50",
+   "fam": "N",
+   "size": 16,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-pdflib",
+   "fam": "N",
+   "size": 16,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/7a0b5c0f3c1d41c4c52a33343496c9c65ad52c50.asset/AssetData/NanumGothic.ttc",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "NanumGothic-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-c",
+   "fam": "N",
+   "size": 16,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothicBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-d5",
+   "fam": "N",
+   "size": 16,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16.8,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-e",
+   "fam": "N",
+   "size": 16,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-g1",
+   "fam": "N",
+   "size": 16,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "gothic",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Pretendard-Regular Type"
+   ],
+   "errs": []
+  },
+  {
+   "name": "N16-1c",
+   "fam": "N",
+   "size": 16,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 16,
+   "maxOriginErrPt": 0.008,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType",
+    "CAAAAA+NanumGothicBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-base",
+   "fam": "M",
+   "size": 12,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-a",
+   "fam": "M",
+   "size": 12,
+   "kind": "a",
+   "cls": "neg",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-bx25",
+   "fam": "M",
+   "size": 12,
+   "kind": "bx25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-bx50",
+   "fam": "M",
+   "size": 12,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-by25",
+   "fam": "M",
+   "size": 12,
+   "kind": "by25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-by50",
+   "fam": "M",
+   "size": 12,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-pdflib",
+   "fam": "M",
+   "size": 12,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/4c932c71d74fc9e4c1bd9cbf270374b0b3ee7519.asset/AssetData/NanumMyeongjo.ttc",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "NanumMyeongjo-4734 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-c",
+   "fam": "M",
+   "size": 12,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjoBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-d2",
+   "fam": "M",
+   "size": 12,
+   "kind": "d2",
+   "cls": "record",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.3,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-d5",
+   "fam": "M",
+   "size": 12,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.6,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-e",
+   "fam": "M",
+   "size": 12,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+NanumGothic TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-g1",
+   "fam": "M",
+   "size": 12,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "serif",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+AppleMyungjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-1c",
+   "fam": "M",
+   "size": 12,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.004,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType",
+    "CAAAAA+NanumMyeongjoBold TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "M12-1g",
+   "fam": "M",
+   "size": 12,
+   "kind": "1g",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.004,
+   "fonts": [
+    "BAAAAA+NanumMyeongjo TrueType",
+    "CAAAAA+AppleMyungjo TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-base",
+   "fam": "T",
+   "size": 12,
+   "kind": "base",
+   "cls": "base",
+   "cat": null,
+   "route": "lo",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-a",
+   "fam": "T",
+   "size": 12,
+   "kind": "a",
+   "cls": "neg",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-bx25",
+   "fam": "T",
+   "size": 12,
+   "kind": "bx25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-bx50",
+   "fam": "T",
+   "size": 12,
+   "kind": "bx50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-by25",
+   "fam": "T",
+   "size": 12,
+   "kind": "by25",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-by50",
+   "fam": "T",
+   "size": 12,
+   "kind": "by50",
+   "cls": "neg",
+   "cat": null,
+   "route": "shift",
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-pdflib",
+   "fam": "T",
+   "size": 12,
+   "kind": "pdflib",
+   "cls": "neg",
+   "cat": null,
+   "route": "pdflib",
+   "fontFile": "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "TimesNewRomanPSMT-7845 CID"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-c",
+   "fam": "T",
+   "size": 12,
+   "kind": "c",
+   "cls": "pos",
+   "cat": "weight",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPS-BoldMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-d2",
+   "fam": "T",
+   "size": 12,
+   "kind": "d2",
+   "cls": "record",
+   "cat": null,
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.3,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-d5",
+   "fam": "T",
+   "size": 12,
+   "kind": "d5",
+   "cls": "pos",
+   "cat": "size5",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12.6,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-e",
+   "fam": "T",
+   "size": 12,
+   "kind": "e",
+   "cls": "pos",
+   "cat": "myeongjo",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+ArialMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-g1",
+   "fam": "T",
+   "size": 12,
+   "kind": "g1",
+   "cls": "pos",
+   "cat": "serif",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0,
+   "fonts": [
+    "BAAAAA+Times-Roman TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-1c",
+   "fam": "T",
+   "size": 12,
+   "kind": "1c",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.008,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType",
+    "CAAAAA+TimesNewRomanPS-BoldMT TrueType"
+   ],
+   "errs": []
+  },
+  {
+   "name": "T12-1g",
+   "fam": "T",
+   "size": 12,
+   "kind": "1g",
+   "cls": "pos",
+   "cat": "oneglyph",
+   "route": "lo",
+   "alignShiftPt": [
+    0,
+    0
+   ],
+   "emPt": 12,
+   "maxOriginErrPt": 0.008,
+   "fonts": [
+    "BAAAAA+TimesNewRomanPSMT TrueType",
+    "CAAAAA+Times-Roman TrueType"
+   ],
+   "errs": []
+  }
+ ]
+}

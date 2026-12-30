@@ -1,0 +1,79 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+  /* 한국어 줄바꿈 관례: 낱말(어절) 가운데서 꺾지 않고 띄어쓰기에서 꺾는다. 한 낱말이 줄보다 길면(긴 파일 이름 등)
+     그때만 아무 데서나 꺾어 넘치지 않게 한다(최종 검토 F6: 안내 문구가 「보 / 기·찾기」로 꺾였다).
+     안내·대화상자·찾기 막대·첫 화면 문구가 모두 이 규칙을 물려받는다. 글자층은 TextLayer.css 에서 되돌린다. */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* 움직임을 줄이도록 설정한 사용자에게는 애니메이션·전환을 끈다 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 글 선택 범위(과제 12): 편집 화면에서 선택·복사되는 글은 문서의 글자층(TextLayer.css, user-select: text)뿐이다.
+   머리줄·도구 모음·썸네일·속성 패널·안내·스켈레톤·쪽 오류 문구는 선택되지 않아, Ctrl/⌘+A 나 문서 밖으로 끌기에
+   화면 글이 섞여 복사되지 않는다. 입력란은 글을 고르고 복사할 수 있게 되돌린다. 첫 화면·오류 화면(.editor 밖)의 글은
+   그대로 선택할 수 있다. 화면에서 숨긴 상태 알림(.visually-hidden)도 섞이지 않게 뺀다. */
+.editor,
+.visually-hidden {
+  -webkit-user-select: none; /* Safari */
+  user-select: none;
+}
+
+.editor :is(input, textarea) {
+  -webkit-user-select: text; /* Safari */
+  user-select: text;
+}
+
+/* Ctrl/⌘+A 로 문서 글이 모두 선택되면 포커스 없는 입력란(쪽 번호·찾기)의 글까지 선택된 것처럼 칠해진다(과제 12 검토 N3).
+   입력란 글은 문서 선택에 들어가지 않으므로(위 user-select) 포커스가 없을 때는 선택 칠을 숨긴다. 입력 중의 선택은 그대로다. */
+.editor :is(input, textarea):not(:focus)::selection {
+  background: transparent;
+  color: inherit;
+}

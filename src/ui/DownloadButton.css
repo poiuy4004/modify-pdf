@@ -1,0 +1,5 @@
+/* 만드는 중: 막혀 있지만(aria-disabled) "기다리는 중" 모양. 포커스는 유지된다 */
+.toolbar__btn.toolbar__btn--busy[aria-disabled="true"] {
+  cursor: progress;
+  opacity: var(--busy-opacity);
+}

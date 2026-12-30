@@ -1,0 +1,84 @@
+/* 고른 기존 그림 막대(5단계 A 과제 7): 개체 층 안 층 px 자리(left·top 은 ImageDrawBar 가 인라인으로). 위에 둘 때는 막대 아래 끝이,
+   아래에 둘 때는 위 끝이 그 자리에 오고, 가로는 가운데 */
+.image-bar {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  max-width: 360px;
+  padding: var(--space-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  font-size: var(--font-size-sm);
+  pointer-events: auto;
+}
+
+.image-bar--above {
+  transform: translate(-50%, calc(-100% - var(--space-2)));
+}
+
+.image-bar--below {
+  transform: translate(-50%, var(--space-2));
+}
+
+.image-bar__row,
+.image-bar__progress {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+}
+
+.image-bar__progress {
+  min-width: 240px;
+}
+
+.image-bar__progress .progress {
+  flex: 1;
+}
+
+/* 단추 안 스피너가 라벨 자리에 겹친다 — 라벨은 자리만 지켜 단추 너비가 흔들리지 않는다 */
+.image-bar__btn {
+  position: relative;
+  white-space: nowrap;
+}
+
+.image-bar__label--hidden {
+  visibility: hidden;
+}
+
+.image-bar__spin {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --spinner-size: var(--icon-size);
+}
+
+.image-bar__why {
+  color: var(--text-muted);
+  white-space: normal;
+}
+
+.image-bar__note {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  margin: 0;
+  white-space: normal;
+}
+
+.image-bar__note--warn {
+  padding: var(--space-1);
+  border-radius: var(--radius);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+}
+
+.image-bar__retry {
+  flex: none;
+}

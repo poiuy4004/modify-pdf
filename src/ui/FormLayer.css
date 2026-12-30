@@ -1,0 +1,116 @@
+/* 양식 칸 입력 층(5단계 C 과제 15). 쪽 상자를 꽉 채워 겹치고 층 자체는 포인터를 받지 않는다 — 칸 상자만 받는다.
+   입력 자리는 포커스가 없으면 투명(쪽 미리보기가 채운 값을 보인다), 포커스를 받으면 불투명(D21) */
+.form-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.form-group {
+  display: contents;
+}
+
+.form-box {
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: auto;
+  /* 양식 표시: 칸 테두리 */
+  outline: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  outline-offset: -1px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.form-box--blocked {
+  pointer-events: none;
+  outline-style: dashed;
+  background: none;
+}
+
+.form-box[data-unfilled] {
+  outline-color: var(--danger);
+}
+
+.form-box__hit {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: transparent;
+  caret-color: var(--text);
+  font-family: inherit;
+  cursor: text;
+}
+
+button.form-box__hit {
+  cursor: pointer;
+}
+
+.form-box__text {
+  resize: none;
+  overflow: hidden;
+}
+
+textarea.form-box__text {
+  padding-top: 2px;
+}
+
+.form-box__select {
+  opacity: 0;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* 포커스: 불투명한 입력 상자 + 굵은 강조 테두리(키보드 포커스가 보이게 — M14) */
+.form-box__text:focus,
+.form-box__select:focus {
+  z-index: 1;
+  opacity: 1;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.form-box__hit:focus-visible,
+.form-box__text:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+}
+
+/* 체크·라디오: 켠 모양은 엔진 미리보기가 그린다 — 여기서는 포커스 테두리만 보인다 */
+.form-box__tags {
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  display: flex;
+  gap: 2px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.form-box__tag {
+  padding: 0 3px;
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 14px;
+  box-shadow: 0 0 0 1px var(--border);
+  /* 필수·채우지 못함 말고는 칸에 마우스·포커스가 있을 때만 */
+  display: none;
+}
+
+.form-box:hover .form-box__tag,
+.form-box:focus-within .form-box__tag,
+.form-box__tag[data-mark="required"],
+.form-box__tag[data-mark="unfilled"] {
+  display: inline-block;
+}
+
+.form-box__tag[data-mark="unfilled"] {
+  background: var(--warn-bg);
+  color: var(--danger);
+}

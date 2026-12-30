@@ -1,0 +1,70 @@
+/* 찾기 창의 바꾸기 줄과 요약 자리(4단계 B 과제 11). 찾기 창(.find-bar) 안 아래쪽 */
+.replace-row {
+  display: block;
+}
+
+/* 알림 영역은 늘 붙어 있다 — 비어 있으면 자리를 차지하지 않게(display:none 이면 일부 낭독기가 바뀜을 읽지 않는다) */
+.replace-row > .find-bar__note:empty {
+  padding: 0;
+}
+
+.replace-row > .find-bar__note:not(:empty) {
+  margin-top: var(--space-1);
+}
+
+/* 단추 크기는 라벨이 정한다 — 스피너(.btn__spinner)는 겹쳐 떠 너비가 바뀌지 않는다. 스피너가 라벨을 가리지 않게 왼쪽 여백을 넉넉히 */
+.replace-row__btn {
+  flex: none;
+  padding-left: calc(var(--space-3) + var(--spinner-size) + var(--space-1));
+  white-space: nowrap;
+}
+
+.replace-row__btn[aria-disabled="true"] {
+  opacity: var(--busy-opacity);
+  cursor: default;
+}
+
+.replace-summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  padding: var(--space-2);
+  border-top: 1px solid var(--border);
+}
+
+.replace-summary__title {
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
+
+/* 대체 글꼴 칸(4단계 C 과제 12): 제목 아래 한 줄. 상자와 글이 함께 눌린다 */
+.replace-summary__option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+
+.replace-summary__option input {
+  margin: 0;
+}
+
+.replace-summary__lines {
+  margin: 0;
+  padding-left: var(--space-4);
+  font-size: var(--font-size-sm);
+}
+
+.replace-summary__buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.replace-summary__buttons .btn[aria-disabled="true"] {
+  opacity: var(--busy-opacity);
+  cursor: default;
+}
